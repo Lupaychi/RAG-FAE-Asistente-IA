@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F082",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Internacional)",
+  "titulo": "Professional quality of life of Australian Mockingbird Family foster carers: Compassion satisfaction, burnout, and secondary traumatic stress",
+  "autores": "McLaren, H., Patmisari, E. & Jones, M.",
+  "anio": "2024",
+  "pais": "Australia",
+  "doi": "10.1016/j.childyouth.2024.107453",
+  "url_original": "https://doi.org/10.1016/j.childyouth.2024.107453",
+  "url_final": "https://doi.org/10.1016/j.childyouth.2024.107453",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "API_Official_Abstract (Crossref/OpenAlex/EuropePMC)",
+  "licencia_o_condicion": "cc-by",
+  "idioma": "en",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 243,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Professional quality of life of Australian Mockingbird Family foster carers: Compassion satisfaction, burnout, and secondary traumatic stress\nAutor/Institución: McLaren, H., Patmisari, E. & Jones, M. (2024) | País: Australia\nSección: Autocuidado y Bienestar (Internacional)\nObjetivo / Aporte: Comparar ProQOL en cuidadores Mockingbird y cuidado habitual.\nMuestra y Metodología: Cuidadores australianos Mockingbird y comparación | Cuantitativo comparativo; ProQOL\nHallazgos y Bienestar: El modelo de red/colectivo muestra potencial para sostener cuidadores y estabilidad.\nBurnout / Trauma Secundario: Mide satisfacción por compasión, burnout y ETS.\nRecomendaciones Prácticas FAE: Desarrollar redes tipo hub, apoyo entre pares y respiro planificado.",
+  "texto_extraido": "Children’s behaviours and support system typology are potential predictors of foster carer compassion satisfaction, burnout, and secondary traumatic stress (i.e., Professional Quality of Life, ProQOL). Little is known about the ProQOL of Mockingbird FamilyTM foster carers compared to foster carers caregiving as usual. This study aimed to: Examine ProQOL of Mockingbird FamilyTM carers compared to other carers; Explain associations between ProQOL, demographic characteristics, and determinants of ProQOL. Participants and setting: Two groups were studied: Mockingbird FamilyTM carers (n= 27) and other carers (n= 89) of children <18yrs. The sample was drawn from a single registered foster care agency following implementation of the Mockingbird FamilyTM in Australia. Cross-sectional, comparative mixed method design. Participants completed self-report questionnaires incorporating demographic questions, ProQOL instrument developed by Stamm (2010), and qualitative questions, analysed using SPSS 28.01 and thematically. Pearson correlation, t-test and ANOVA showed Mockingbird FamilyTM carers had a better ProQOL compared to carers caregiving as usual, with associations identified between ProQOL and socio-demographic aspects including gender, ProQOL and foster caring experience, and ProQOL and carers’ engagement of the children in community activities. Qualitative data showed that communication, relevance of training, and the quality of statutory and agency supports to members of the Mockingbird FamilyTM were key determinants of ProQOL. Our findings showed that the Mockingbird FamilyTM model of foster care may improve the ProQOL of carers, compared to carers undertaking caregiving as usual. We recommend further research to examine associations with placement breakdown and carer attrition rates.",
+  "bibliografia_documento": ""
+}

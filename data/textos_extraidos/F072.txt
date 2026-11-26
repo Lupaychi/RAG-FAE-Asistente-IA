@@ -1,0 +1,16 @@
+=== FUENTE F072 | CATEGORÍA: CAT-02 | NIVEL: solo_metadatos | IDIOMA: es ===
+TÍTULO: Foster parent self-care: A conceptual model
+AUTOR: Miller, A. E., Green, T. D. & Lambros, K. M. (2019)
+DOI: 10.1016/j.childyouth.2019.01.014
+URL: https://doi.org/10.1016/j.childyouth.2019.01.014
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Foster parent self-care: A conceptual model
+Autor/Institución: Miller, A. E., Green, T. D. & Lambros, K. M. (2019) | País: EE.UU.
+Sección: Autocuidado y Bienestar (Internacional)
+Objetivo / Aporte: Proponer un modelo conceptual de autocuidado específico para familias de acogida.
+Muestra y Metodología: No aplica; artículo conceptual | Revisión conceptual/integrativa
+Hallazgos y Bienestar: El autocuidado surge de factores internos y externos; no debe reducirse a conductas individuales.
+Burnout / Trauma Secundario: Relaciona autocuidado con prevención de estrés, burnout y enfermedad.
+Recomendaciones Prácticas FAE: Agencias deben asumir responsabilidad en crear condiciones para autocuidado, respiro y apoyo.
+

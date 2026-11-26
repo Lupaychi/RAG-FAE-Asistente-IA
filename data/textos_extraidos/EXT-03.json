@@ -1,0 +1,17 @@
+{
+  "id_fuente": "EXT-03",
+  "titulo": "¿Te suena familiar? Guía para la familia: comunicación efectiva, historia familiar, resolución de conflictos sin violencia y crianza en niñez y adolescencia",
+  "autores": "UNICEF Chile",
+  "anio": "2020",
+  "doi": null,
+  "url_original": "https://www.unicef.org/chile/media/4761/file/Te%20suena%20familiar.pdf",
+  "url_fuente": "https://www.unicef.org/chile/media/4761/file/Te%20suena%20familiar.pdf",
+  "url_descarga": "https://www.unicef.org/chile/media/4761/file/Te%20suena%20familiar.pdf",
+  "fecha_acceso": "2026-11-11",
+  "licencia_o_condicion": "Publicación institucional de acceso abierto (UNICEF Chile)",
+  "nivel_contenido": "texto_completo",
+  "metodo_extraccion": "Fase4_Whitelist_PDF (PyMuPDF)",
+  "idioma": "es",
+  "num_paginas": 72,
+  "num_palabras": 14738
+}

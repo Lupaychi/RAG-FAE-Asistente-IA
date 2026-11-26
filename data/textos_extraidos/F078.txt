@@ -1,0 +1,510 @@
+=== FUENTE F078 | CATEGORÍA: CAT-02 | NIVEL: texto_completo | IDIOMA: en ===
+TÍTULO: What Mediates the Link Between Foster Parents' Sensitivity Towards Child Posttraumatic Stress Symptoms and Job Satisfaction? The Role of Compassion Fatigue and Foster Parent-Child Relationship
+AUTOR: Teculeasa, F., Golu, F. & Gorbănescu, A. (2023)
+DOI: 10.1007/s40653-022-00513-x
+URL: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9792932/fullTextXML
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: What Mediates the Link Between Foster Parents' Sensitivity Towards Child Posttraumatic Stress Symptoms and Job Satisfaction? The Role of Compassion Fatigue and Foster Parent-Child Relationship
+Autor/Institución: Teculeasa, F., Golu, F. & Gorbănescu, A. (2023) | País: Rumania
+Sección: Autocuidado y Bienestar (Internacional)
+Objetivo / Aporte: Analizar mediadores entre sensibilidad al PTSS infantil y satisfacción del cuidador.
+Muestra y Metodología: Padres/madres de acogida | Cuantitativo correlacional/mediación
+Hallazgos y Bienestar: La fatiga por compasión y calidad de relación cuidador-niño median procesos asociados a satisfacción.
+Burnout / Trauma Secundario: Mide fatiga por compasión directamente.
+Recomendaciones Prácticas FAE: Formación sobre trauma, apoyo relacional y prevención de fatiga por compasión.
+
+--- CONTENIDO EXTRAÍDO (TEXTO_COMPLETO) ---
+jcat
+Journal of Child & Adolescent Trauma
+J Child Adolesc Trauma
+Springer
+PMC9792932
+9792932
+10205953
+36590447
+10.1007/s40653-022-00513-x
+What Mediates the Link Between Foster Parents’ Sensitivity Towards Child Posttraumatic Stress Symptoms and Job Satisfaction? The Role of Compassion Fatigue and Foster Parent-Child Relationship
+Teculeasa
+Flavia
+✉
+#
+Golu
+Florinda
+#
+Gorbănescu
+Adrian
+Faculty of Psychology and Educational Sciences, University of Bucharest, 90 Panduri Street, 50663 Bucharest, Romania
+✉
+Corresponding author.
+#
+Contributed equally.
+309–320
+© The Author(s), under exclusive licence to Springer Nature Switzerland AG 2022, Springer Nature or its licensor (e.g. a society or other partner) holds exclusive rights to this article under a publishing agreement with the author(s) or other rightsholder(s); author self-archiving of the accepted manuscript version of this article is solely governed by the terms of such publishing agreement and applicable law.
+Abstract
+Purpose:
+It is very likely that many children who enter the foster care system have experienced at least one traumatic event, and can develop symptoms of PTSS. Consequently, foster parents’ level of sensitivity towards child symptoms of PTSS plays a significant role in child development, but the link between sensitivity and several professional characteristics is not well understood. The current study aims to explain the effect foster parents’ sensitivity towards child trauma exert on their job satisfaction, via foster parents’ compassion fatigue and the quality of their relationship with the children in care. This study is one of the few to investigate foster parents’ sensitivity towards child trauma, and the direct and indirect effects on other variables.
+Methods:
+Structural equation modeling was used to test a mediating model on this sample (
+N
+= 165) after using an online survey to collect the cross-sectional data.
+Results:
+The model produced good fit (RMSEA = 0.087; CFI = 0.899). The direct effects between variables are significant. The relationship between foster parents’ sensitivity towards trauma and their job satisfaction can be better understood with the contribution of compassion fatigue.
+Conclusion:
+Findings confirm the mediation effect of compassion fatigue and reveal more aspects of the sensitivity towards trauma concept. These results could be implemented by considering more accurate measurements for the caregiver’s sensitivity towards child trauma. The importance of considering interventions for increasing foster parents’ trauma knowledge and skills is highlighted.
+Keywords:
+Foster parent, Sensitivity towards child trauma, Foster parent-child relationship, Compassion fatigue, Job satisfaction, Mediation model, Structural equation modeling
+status
+released
+display-pdf
+yes
+is-olf
+no
+is-manuscript
+no
+is-preprint
+no
+is-journal-matter
+no
+is-scanned
+no
+is-retracted
+no
+Accepted 2022 Dec 20; Collection date 2023 Jun.
+Introduction
+Foster Children – a Vulnerable Population
+“Foster care” comprises situations where children are placed by a competent authority for the purpose of alternative care in the domestic environment of a family other than the children’s own family that has been selected, qualified, approved and supervised for providing such care (Petrowski et al.,
+). Foster care is the preferred type of out-of-home placement for children and youth when they are not able to live with their own parents (Konijn et al.,
+), and when kinship care placements with members of the child’s extended family are not possible (Pasalich et al.,
+).
+In comparison to the general population, youth in foster care are significantly more likely to have experienced violence and/or witnessed domestic violence and community violence, experienced especially abuse: child physical abuse, child sexual abuse and/or neglect (Hannah & Woolgar,
+). It is estimated that approximately 90% of children in foster care have experienced a traumatic event, with nearly half reporting exposure to four or more types of traumatic events (Fratto,
+). According to the National Child Abuse and Neglect Data System, childhood trauma represents one of the most serious and prevalent health issues in the U.S.A. (National Data Archive on Child Abuse and Neglect [NDACAN],
+).
+Theoretical and empirical data on foster children’s mental health combine evidence from developmental psychopathology models for children exposed to traumatic events (e.g., for maltreated or deprived children) and the specific challenges children face living in foster care (Tarren-Sweeney,
+). Children who enter foster care can have a high risk of developing symptoms of posttraumatic stress and can even meet the criteria to be diagnosed with posttraumatic stress disorder (PTSD) (Fusco & Cahalane,
+). Foster children often suffer from more complex traumatic symptoms, more disorganized attachment, and higher frequencies of clinical symptoms of disturbed attachment (Jonkman et al.,
+). The multiple effects of trauma and the understanding of the complexity of PTSD has been influenced by research indicating that childhood abuse and adversities contribute to impairments in a multitude of developmental processes (Dovran et al.,
+).
+Despite the prevalence of trauma among children in foster care, child welfare agencies rarely screen for a history of trauma exposure and associated symptoms (Kerker et al.,
+). One important finding from Dorsey et al. (
+) is the limited knowledge that treatment parents (treatment foster care) had about the child’s trauma exposure history, despite their role as both parents and treatment providers. Taking into consideration that such a high percentage of foster care children have experienced at least one type of trauma (Fratto,
+), it can be implied that an increased number of foster parents need to have knowledge about psychological trauma. Moreover, having a record of a child’s trauma exposure and delivering this information to the foster parent can effectively contribute to the foster parent’s understanding of the child’s vulnerabilities and needs. This is a highly delicate situation, hence child welfare professionals should take account of certain aspects when they consider delivering this information to foster parents, such as child’s age at placement, type of traumatic event, child’s age when the event occurred. In addition to this, it is vital to supply foster parents with necessary knowledge and skills for providing adequate care for chronically traumatized children, in order to reduce disruption of foster placements (Gigengack et al.,
+).
+Foster Parents’ Sensitivity Towards Child Trauma
+According to Ainsworth et al. (
+), caregiver’s sensitivity (or parental sensitivity, or maternal sensitivity) includes the perception of the child’s signals and their correct interpretation as well as the caregiver’s prompt and appropriate response to the child’s signals. As specified by the attachment theory, parental sensitivity is integral to the development of children’s attachment security. In the context of foster care, the capacity to be a sensitive parent is especially important (Gabler et al.,
+). Also, foster parents’ sensitivity towards children’s symptoms of trauma is a key component of sensitive parenting. A study performed by Gigengack et al. (
+) explored the effect of an intervention, The Resource Parent Curriculum (RPC), on resource parents’ recognition of child posttraumatic stress symptoms (PTSS), resource parents’ perceived upbringing stress in caring for their foster child, and child PTSS, and the findings suggest that the RPC increases resource parents’ trauma sensitivity. In order to conceptualize and measure foster parent’s sensitivity towards the child’s trauma and PTSS, the authors used two fundamental ideas: (1) the foster parent has sufficient knowledge about PTSS and is able to recognize most of the child’s PTSS, and (2) the foster parent is aware that the mental health problems of the child are a result of chronic traumatization.
+Traumatized children do not cognitively “choose” their behavior. Rather, it is an adaptive response which they do not understand (O’Hara,
+). When foster parents have trauma-informed attributions of child behaviors, they are more likely to respond to child behavior problems in a way that helps establish safety in relationships, so that children can learn skills and self-awareness to better modulate their affect and behavior (Sullivan et al.,
+).
+Harkness (
+) concluded their work with a set of therapeutic skills which foster parents can apply in their relationship with the foster child and which can represent components of foster parents’ sensitivity towards child’s trauma: listening, attentional awareness, seeking clarification, empathic responding and reflective functioning. Reflective functioning involves the ability of a parent to be aware of their own emotions and behavior while also allowing for, and being open to, understanding their children’s mental states and behaviors (Fonagy et al.,
+). Given the high proportion of relational trauma experienced by the children, a capacity for reflective functioning is likely to be particularly important for foster carers (Redfern et al.,
+). Reflective parenting has been significantly associated with good communication between carer and child, with increased parental satisfaction and positive parenting abilities (Adkins et al.,
+) and it is considered essential for a satisfactory carer-child relationship (Jacobsen et al.,
+). Although there is a growing expectation of fostering agencies that their foster parents work within a therapeutic framework, the skills and processes in which they should do so are not well understood (Harkness,
+). The clarification of the mechanisms which correspond to these relationships represents one of the aims of this study.
+Another aim of this study is to establish causality between the proposed processes, using a mediational research design. Therefore, temporal precedence is highlighted, because it is a standard criterion for establishing causality in clinical psychology (Winer et al.,
+). In order to understand what mediation means in this study, the authors explain how the proposed processes unfold over time: foster parents’ sensitivity towards child trauma is a capacity of a caregiver that can temporarily precede the relationship which is formed between the foster parent and the child in care. In addition to this, regardless of the development of foster parents’ sensitivity towards child trauma, through interventions, trainings or a more trauma-informed approach in the child protection system, it temporarily precedes foster parent job satisfaction.
+The Foster Parent-Child Relationship
+The relationship between a foster carer and a child with developmental trauma is foundational to therapeutic change. Because children with developmental trauma have lacked this relational experience in their biological families, they need to compensate this through the relationship which is formed with their foster parents (Harkness,
+). This relationship provides regular opportunities for new attachment experiences, to make meaning of behavior and basic needs, to provide co-regulation and support the child to take steps forward towards a new way of being (O’Hara,
+; Fergeus et al.,
+) stress that foster parents’ expertise in understanding the needs of the individual child makes them important agents of change when it comes to improving the emotional well-being of the child they care for, and emphasizes the value of the carer-child relationship itself.
+Social exchange theory proposes that relationships are maintained when the benefits of the relationship to the individual outweigh its costs. When a child has extreme behavior problems, for example, the costs of placement stability are high, so is the emotional cost to the foster parent (Timmer et al.,
+). These emotional difficulties are represented by symptoms of compassion fatigue (Hannah & Woolgar,
+), but also symptoms of depression (Mowbray et al.,
+) and anxiety (Blythe et al.,
+).
+Compassion Fatigue Among Foster Parents
+The job characteristics of foster parents can have a strong impact on their emotional wellbeing and their performance, which in turn can limit the quality of the services they provide, and can contribute to certain organizational problems, such as an increase in turnover rates. Professional quality of life (PQL) for those providing care has been a topic of growing interest over the past decades, and represents the quality one feels in relation to their work as a helper (Stamm,
+). Distinctions are usefully drawn between PQL concepts: compassion fatigue (CF) and compassion satisfaction (CS). CF is an umbrella term that refers to the negative consequences associated with working with traumatized individuals and vicariously experiencing the effects of their traumatic life event (La Mott & Martin,
+), and contains secondary traumatic stress (STS) and burnout (BO). The first, STS, can occur after a single exposure to someone’s traumatic experience and is characterized by symptoms similar to posttraumatic stress disorder, such as anxiety, fear, intrusive thoughts, panic attacks and sleep difficulties (Stamm,
+). The second, BO, includes feelings of extreme emotional and physical exhaustion, depersonalization, frustration, anger, hopelessness, loss of passion for one’s job and reduced personal accomplishment. It develops gradually over time in response to persistent and chronic emotionally demanding and stressful situations at work (Stamm,
+; Verheyden et al.,
+). CS is about the pleasure one derives from being able to help others through one’s work and doing the work well and it is understood as a protective factor against STS and BO (Stamm,
+).
+Research on foster parent experiences of CF, BO, and STS is relatively limited (Riggs,
+), and it is summarized below.
+Riggs (
+) conducted the first study on foster parent PQL in Australia (N = 85). The results shown that BO and STS were evident in this population. Carew (
+) noted that understanding the STS experiences of foster parents was critical to the successful recruitment, support, training and retention of a quality workforce. Among the studied sample of foster parents (N = 50), 20% reported moderate to severe secondary stress symptoms, and 12% met the PTSD criteria related to their exposure to the details of their children’s traumatic experiences while in the caregiving role. A survey by Whitt-Woosley et al., (
+) of 1213 foster parents in U.S.A. found that participants did not report experiencing high levels of BO, because they reported high levels of CS. However, participants reported experiencing high levels of STS that impaired their daily lives, and 15% of participants reported levels of STS akin to that expected within a diagnosis of PTSD. Hannah & Woolgar (
+) too, in their survey of 131 foster parents, found that 19.8% of participants reported levels of STS that would warrant clinical diagnosis. Bridger et al. (
+) researched professional vulnerability to STS in a population of british foster parents (N = 187), and concluded that the sample showed higher levels of STS and BO than in the study performed by Hannah & Woolgar (
+). In addition to this, BO mediated a negative effect of self-care on STS. CF and BO were identified as mediators in other studies, such as Hayuni et al. (
+), Meyer et al. (
+) and Hotchkiss & Lesher (
+). The mediation effect of CF was tested in the present study as well.
+Foster Parent Job Satisfaction
+In the foster care context, foster parents’ job satisfaction has positive psychological implications for the employee and for the child as well. Many foster parents leave child protection system primarily because they become dissatisfied with various agency policies and practices. This kind of attrition can be reduced if agencies identify the reasons for dissatisfaction and eliminate the causal factors (Sanchirico et al.,
+).
+Although several studies examined foster parent retention related to areas of satisfaction such as training or relationships, few researchers were directly addressing the connection between satisfaction and intent to continue to foster (Geiger et al.,
+). Foster parent satisfaction was related to factors, such as agency and social support, confidence with service agency professionals, communication, training, services, teamwork, parenting self-efficacy and locus of control (Geiger et al.,
+; Rhodes et al.,
+; Fees et al.,
+) identified through an exploratory factor analysis three factors that underlie satisfaction with foster parenting: (1) role demands satisfaction – the satisfaction connected to the foster parent roles, parenting (occupational) role and organizational role; (2) social service support satisfaction; (3) personal needs satisfaction – satisfaction pertaining to the psychosocial needs of the foster parent, including understanding the responsibilities, recognition and appreciation by others, payment, and relationship with the biological family.
+Concerning the relationship between job satisfaction and other variables which are studied in this research as well, the literature yields mixed results. Hannah & Woolgar (
+) concluded that foster carers with lower job satisfaction and intent to continue their professional activity had significantly higher compassion fatigue scores, and compassion satisfaction scores were higher for foster carers with higher intent to continue and job satisfaction. Between the factors which represent the professional quality of life and job satisfaction a temporal order can be established, more precisely, CS, BO and STS precede job satisfaction.
+On the other hand, a Danish child protection workers survey (N = 667) which investigated the relationship between STS, BO and job satisfaction concluded that both STS and BO were unrelated to job satisfaction (Louison Vang et al.,
+). Some studies have previously noted that high levels of emotional exhaustion do not impact the level of job satisfaction among a population of child protection workers, which might be explained by the buffering effect of organizational factors, such as job resources and support (Stalker et al.,
+). However, Bride & Kintzle (
+) found that STS indirectly influenced job commitment through job satisfaction in a population of substance abuse counsellors, hence studies employing a more elaborate assessment of job satisfaction are needed to further explore these findings.
+Understanding a foster parents’ level of job satisfaction and the mechanisms which explain this phenomenon represent some of the key components of reaching the aims of the foster care system. Thus, the aims of the present study line up with some of the goals of the child protection system.
+Gaps in the Scientific Literature and Aims of the Current Study
+As presented above, there is limited research on the concepts of BO and STS in the foster parent population, although these phenomena are common among professionals working
+with traumatized people (Meyers & Cornille,
+; Ottaway & Selwyn,
+).
+The studies conducted by Carew (
+) on STS, and by Hannah & Woolgar (
+) on CF and the association with job satisfaction and retention are the first to analyze these concepts in the foster parent population. In addition, the research of Gigengack et al. (
+) is the first to explore foster parents’ sensitivity towards child PTSS. They stressed that the therapeutic capacities of foster parents in their relationship with foster children represent important aims for future research.
+Taking this into consideration and the complexity of foster parents’ professional activity, it is necessary to continue investigating these concepts and the association with other variables, such as the quality of foster parent-child relationship and job satisfaction, because they represent a relevant contribution to the scientific literature in the field of foster care. Moreover, a review of the literature in the field of foster care revealed the essential requirement to update current models of foster parent stress and trauma. The results of this study can contribute to the continuous development of the trauma-informed approach in the child protection system.
+The authors identified several gaps in the studies which investigate the above presented concepts in foster care and in studies in which CF is considered a mediator, and some of these deficiencies are addressed in this research. Among the limitations declared by researchers in past studies and addressed in this work, the following can be highlighted: (a) small number of participants (Gigengack et al.,
+; Hannah & Woolgar,
+; Harkness,
+); (b) diversity concerning type of placement (foster care and kinship care). Although the total number of participants in this study was slightly higher than the final number of participants obtained by Hannah & Woolgar (
+), the sample in this study was consisted only of foster parents. Kinship foster parents were excluded, and thus a unitary sample was possible.
+The present study intends to analyze the relationships between foster parents’ sensitivity towards child trauma, the quality of foster parent-child relationship, compassion fatigue, and foster parent’s job satisfaction. Previous studies identified an association between the professional quality of life factors and job satisfaction among foster parents (Bridger et al.,
+; Hannah & Woolgar,
+), but the type of association between these variables, foster parents’ sensitivity towards child trauma, and the quality of the foster parent-child relationship are studied for the first time. Thus, the aim of this study is to determine if the indirect effect of foster parent sensitivity towards child trauma on job satisfaction is mediated by compassion fatigue, and by the quality of the relationship between foster parent and child in care, and to identify the size of this effect. Two major hypotheses were proposed:
+
+There is a significant positive association between sensitivity towards child trauma and job satisfaction.
+Compassion fatigue and the quality of the relationship between foster parent and child act as mediators in the link between foster parents’ sensitivity towards child trauma and job satisfaction variables. More specific, 2a. it is expected that the effect of foster parents’ sensitivity towards child trauma on job satisfaction mediated by compassion fatigue to be negative. 2b. It is expected that the effect of foster parents’ sensitivity towards child trauma on job satisfaction mediated by the quality of the relationship between foster parent and child to be positive.
+
+Method
+Procedure
+This study has a nonexperimental design and was conducted with the participation of 11 Child Protective Services Bureaus from several districts in Romania. Emails were sent to the management to ask for their unit’s contribution to the research by sending forward the necessary information to the employees. In addition to this, participants were recruited using social media platforms, and enrolled in the study via an online survey created with Survey AnyPlace (
+) software. Test items such as “Select item number three from this page” were included to control the possible tendency to offer random answers. Before completing the questionnaire, each participant was presented with a consent information screen informing participants of the purpose of the study and its voluntary nature. The institutional review board of the researchers’ institution approved the study.
+Participants
+The semTools package (Jorgensen et al.,
+) for the R software environment (R Core Team,
+) was used to compute the required sample size. Therefore, in order to reach
+α
+= 0.05, RMSEA = 0.08 and a power of 0.80, the sample size should have consisted of 408 participants. Initially, the online questionnaire was accessed by 327 foster parents, but 162 questionnaires were excluded because of the high number of unanswered items. In the end, 165 foster completed the questionnaire. Hence, the recommended sample size by the power analysis could not be reached.
+The demographic characteristics of foster parents are represented by the mean age, gender, level of education, foster carer experience, and intent to continue fostering. The mean age of the sample (
+N
+= 165) was 49.40 (
+SD
+= 8.03). The gender identification of the sample consisted of 94% female and 6% male. Regarding the level of education, 58.79% of foster parents were high school graduates. 57.58% of foster parents had a work experience in child welfare of more than 10 years, and 17.58% of foster parents had been working in the child protection services for more than 20 years. The majority of foster parents (96.25%) intended to continue fostering. Concerning the workload (the number of children in care simultaneously), it was observed that more than 20% of foster parents were looking after 3 or more children. The demographic characteristics of both foster parents and children in their care can be found in Table
+.
+Table 1
+Demographic characteristics of foster parents (FP) (N = 165) and of the children in their care
+Characteristics
+M
+(
+SD
+, min-max)
+
+N (%)
+
+FP age*
+FP gender
+Female
+Male
+50.10 (7.90, 24–74)
+150 (93.75)
+10 (6.25)
+FP level of education
+Middle school
+High school
+Vocational school
+Postsecondary education: non-degree programs
+Postsecondary education: bachelor degree
+5 (3.12)
+94 (58.75)
+49 (30.62)
+7 (4.37)
+5 (3.12)
+Work experience
+> 20 years
+> 10 years
+> 5 years
+> 3 years
+> 1 year
+< 1 year
+29 (18.12)
+63 (39.37)
+15 (9.37)
+10 (6.25)
+14 (8.75)
+29 (18.12)
+Intention to continue fostering
+Yes
+No
+154 (96.25)
+6 (3.75)
+No. children in care
+54 (33.75)
+72 (45)
+24 (15)
+10 (6.25)
+Child age*
+9.75 (5.30, 0.3–22)
+*age in years
+Measures
+Minnesota Satisfaction Questionnaire (MSQ)
+Minnesota Satisfaction Questionnaire (Weiss et al.,
+) is a scale used to collect information about employee’s job satisfaction. The short form of this questionnaire consists of 20 items on a Likert response format. The internal consistency coefficients varied from 0.84 to 0.91 for the Intrinsic subscale, from 0.77 to 0.82 for the Extrinsic subscale, and from 0.87 to 0.92 for the General Satisfaction scale. A General satisfaction score was used in the present study.
+Children’s Revised Impact of Event Scale (CRIES-13) parental version
+Foster parents’ sensitivity towards child posttraumatic symptoms was measured using CRIES-13 (Verlinden et al.,
+). Although this scale was not specifically designed to measure adult’s sensitivity towards child’s trauma, it was used to serve this purpose in this study, according to the model proposed by Gigengack et al., (
+), in the absence of an existing validated instrument. CRIES-13 is based on PTSD symptoms and consists of three scales on the symptom clusters intrusion, avoidance and hyperarousal. Initial psychometric properties of the CRIES parental version showed good reliability, validity and an internal consistency of 0.87 for the total score, 0.78 for the Intrusion and Avoidance subscales, and 0.71 for the Hyperarousal subscale (Verlinden et al.,
+).
+The unchanged version of the questionnaire offered a four-point Likert scale. In this study, another answer option was added: “I don’t know the answer”, in order to provide foster parents with the option to give an answer in the situation in which they did not know a certain answer in connection to the child’s PTSS. As such, the answer options were adapted: “I don’t know the answer” = 0, “Not at all” = 1, “Rarely” = 3, “Sometimes” = 5, “Often” = 7. The scoring method was adapted as explained above in the current study, so that the internal consistency coefficient can be calculated (0.86), and in order to maintain a good validity and fidelity. The total score, including the item “I don’t know the answer” was used as an indicator of foster parent sensitivity and varied between 0 and 91. A lower score (with a higher number of “I don’t know the answer” options) indicated a weak capacity of a foster parent to recognize the posttraumatic symptoms of his foster child, while a higher score represented an indicator of an increased foster parent sensitivity.
+Another adaptation of CRIES-13 scale was the extension of the period of time in which the children might “have had a frightening or highly distressing experience” from 7 days to 2 years. The purpose of this adaptation was not to identify children’s symptoms of posttraumatic stress, but the capacity of foster parents to identify the manifestation of the symptoms. If the period of time had not been extended, the possibility to identify the level of sensitivity would have been reduced.
+Professional Quality of Life Questionnaire
+The Professional Quality of Life (ProQOL) (Stamm,
+) is a 30-item self-report measure of the positive and negative aspects of helping professions. The ProQOL measures 3 components – discrete scales: compassion satisfaction, burnout, and secondary traumatic stress. In the present study, the last two subscales were used to assess compassion fatigue. This measure has good psychometric properties from a range of populations including social work and nurses (Hannah & Woolgar,
+). For this study, Cronbach’s alpha indicates good internal reliability for secondary trauma (0.75) and burnout (0.73).
+The authors extended the period of time in which the participants to the study could have experienced the events described in the ProQOL questionnaire from 30 days to 2 years. This action was decided because the purpose of using the ProQOL questionnaire in this study was to identify the presence of burnout and secondary traumatic stress among the employees throughout their activity, not only at the time of conducting the study. An analysis was performed on the components of the adapted ProQOL questionnaire, and no potentially negative effects on the results were identified.
+The quality of foster parent-child relationship
+This variable refers to foster parents’ perception of how good is the relationship between themselves and the child, and it was measured using an item which was constructed by the authors – “How would you describe the quality of the relationship between you and the children in your care?”. In order to bring more clarity to this concept, a Likert format was employed which includes the following answers: 4 = “very good”, 3 = “good”, 2 = “satisfactory”, 1 = “unsatisfactory”.
+Data Analysis
+The lavaan package (Rosseel,
+) for the R software environment (R Core Team,
+) was used to perform the statistical analysis through structural equation modeling. The descriptive analysis was conducted using the psych package (Revelle,
+), and the bias generated by common method variance was tested with Jasp software version 0.12.2 (Jasp,
+). The DWLS estimator (diagonally weighted least squares) was used instead of the ML estimator, because the model contains ordered categorical data.
+Considering the strong correlation between BO and STS and the fact that they are both dimensions of the negative component of ProQOL, they were both brought together to form the latent CF factor. Sensitivity towards trauma was also conceptualized as a latent factor consisting of intrusion (INTR), avoidance (AVOID) and arousal (ARS) components. The necessary correlations between variables were performed. The value of the internal consistency was determined and confirmatory factor analyses were performed for all instruments.
+The mediation model was proposed taking into consideration that examining mediation in cross-sectional data implicitly undermines the assumption that temporal ordering of variables in the causal chain of mediation is correct (Fairchild & McDaniel,
+). Structural equation modeling was used to test a latent variable path model of the study variables. The path model consisted of a set of linear relationships: foster parent sensitivity towards child trauma as an antecedent of the professional quality of life and the quality of foster parent-child relationship, which culminate in more or less job satisfaction.
+Method biases can significantly impact on the reliabilities, validities of items, and on the covariation among latent constructs as well (Tehseen et al.,
+). Hence, procedural and statistical remedies were applied in order to control method variance. The control of common method variance through procedural remedies consisted of: (1) protecting the anonymity of the respondents and minimizing the evaluation apprehension; (2) reducing the risk of using complicated syntax, avoiding vague concepts, keeping questions specific, simple, and concise. Harman’s Single-Factor Test was used as a statistical remedy to minimize the impact of common method variance. This method was implemented through the principal component analysis from Jasp software. The percentage of variance explained by the factor is 18.9%. Because this percentage is smaller than 50%, it can be concluded that common method variance is not a pervasive problem in this study.
+Results
+When the descriptive analyses were performed, it was observed that 65% of foster parents perceived themselves as having a very good relationship with the child in their care, and no foster parent considered their relationship with the child as being unsatisfactory. Foster parents reported a high level of job satisfaction (
+M
+= 82.19,
+SD
+= 10.24, min = 20, max = 99). They obtained high scores on the scale which measured the sensitivity towards child’s symptoms of posttraumatic stress (
+M
+= 26.67,
+SD
+= 16.2, min = 0, max = 71). Regarding compassion fatigue, most foster parents reported moderate to low burnout (
+M
+= 16.71,
+SD
+= 5.29, min = 10, max = 36) and secondary traumatic stress (
+M
+= 19.73,
+SD
+= 6.14, min = 10, max = 43), with higher levels of secondary traumatic stress than burnout. Overall, 35.8% (
+n
+= 59) of participants reported low levels of burnout, and no participant reported high levels of burnout. 7.3% (
+n
+= 12) of participants rated themselves as low for secondary traumatic stress, and only 2 participants reported high levels of secondary traumatic stress.
+An examination of the zero order correlations indicated that all variables correlated in the expected directions, except for the sensitivity variable (Table
+). SCT correlated in the opposite direction with all the variables in the model, contrary to what was expected. For example, a positive correlation between SCT, BO and STS was identified, meaning that high levels of sensitivity to trauma were associated with high levels of burnout and secondary traumatic stress, while the authors would have expected a negative correlation between these variables, meaning that high levels of sensitivity would have been associated with lower levels of burnout and secondary traumatic stress. There was a negative correlation between JS and burnout (
+r
+= − .46),
+p
+< .001, and between JS and the severity of STS among foster parents (
+r
+= − .30),
+p
+< .001. The correlation between FPCR and JS is significant and positive (
+r
+= .25),
+p
+< .01. The strongest association overall was found for the ProQol variables, between STS and burnout (
+r
+= .66),
+p
+< .001. This association is similar to what Bridger et al., (
+) detected on a sample of 187 foster parents, (
+r
+= .67),
+p
+< .001, and with the association detected by Hannah & Woolgar (
+).
+Table 2
+Correlations between variables and internal consistency coefficients (N = 165)
+1 JS
+(0.91)
+2 INTR
+− 0.08
+(0.78)
+3 AVOID
+0.04
+0.66***
+(0.78)
+4 ARS
+− 0.14
+0.59***
+0.33***
+(0.71)
+5 SCT
+− 0.08
+0.89***
+0.79***
+0.80***
+(0.86)
+6 BO
+− 0.46***
+0.31***
+0.14
+0.38***
+0.34***
+(0.73)
+7 STS
+− 0.30***
+0.36***
+0.22**
+0.38***
+0.39***
+0.66***
+(0.75)
+8 FPCR
+0.25**
+− 0.16*
+− 0.07
+− 0.19*
+− 0.16*
+− 0.32***
+− 0.20*
+-
+
+M
+
+82.18
+7.49
+6.49
+12.70
+26.67
+16.71
+19.73
+3.62
+
+SD
+
+10.24
+5.74
+6.62
+7.34
+16.20
+5.28
+6.14
+0.55
+Note
+. The values in the table represent Pearson’s correlations (
+r
+). The internal consistency coefficients (Cronbach alpha
+α
+) are across the diagonal. JS = job satisfaction, SCT = sensitivity towards child trauma, INTR = intrusion, AVOID = avoidance, ARS = hyperarousal, BO = burnout measured with ProQOL, STS = secondary traumatic stress measured with ProQOL, FPCR = quality of the relationship between foster parent and child,
+M
+= mean,
+SD
+= standard deviation
+*
+p
+< .05, **
+p
+< .01, ***
+p
+< .001
+Upon running the first DWLS estimation of model fit, the results indicated that the model produced good fit (RMSEA = 0.087 [90% CI: 0.055, 0.134]; CFI = 0.899, SRMR = 0.098). The
+full model can be seen in Fig.
+. The slightly elevated RMSEA can be explained by the fact that the number of foster parents who participated in this study and completed the questionnaires is relatively small.
+Fig. 1
+SEM for mediation analysis of foster parent’s sensitivity towards child trauma as a driver of job satisfaction via compassion fatigue and quality of foster parent-child relationship
+When performing the SEM analysis to test the mediating effect of compassion fatigue and FPCR on the relationship between SCT and the JS, the following direct effects were extracted:
+SCT has a significant direct effect on CF (
+β
+= 0.48,
+p
+= .000) and a negative direct effect on FPCR
+(
+β
+= − 0.19,
+p
+= .032); CF has a negative direct effect on JS (
+β
+= − 0.55,
+p
+= .000). FPCR has a positive
+direct effect on JS (
+β
+= 0.24,
+p
+= .018), meaning that a good relationship between foster parent and child predicted a higher job satisfaction. In this model SCT was found to have a positive effect on JS (
+β
+= 0.22,
+p
+= .02), despite the negative correlation between these variables (
+r
+= − .08),
+p
+> .05. When the path coefficient and the correlation between latent constructs do not have the same sign, the original relationship between the two has been suppressed, and in this case the correct sign interpretation is that given by the path coefficient (Falk & Miller,
+), thus confirming the first hypothesis.
+The indirect effect of SCT on JS mediated by compassion fatigue was statistically significant and negative (
+β
+= − 0.26,
+p
+= .000), and it was evaluated as a small to medium effect. As such, the hypothesis regarding the indirect effect of SCT on JS mediated by the PQL factor is confirmed. There was no indirect effect of SCT on JS via FPCR. Thus, the hypothesis regarding the effect of foster parents’ sensitivity towards child trauma on job satisfaction mediated by the quality of the relationship between foster parent and child could not be confirmed.
+Discussion
+The purpose of the current study was to examine the role of compassion fatigue and
+perceived quality of foster parent-child relationship in linking foster parents’ sensitivity towards child symptoms of posttraumatic stress and their job satisfaction, in a sample of 165 foster parents.
+Regarding the presence of compassion fatigue in this population, results indicate that no participant reported high levels of burnout and only two participants reported high levels of secondary traumatic stress. Most participants rated themselves as having a low to moderate level of burnout and secondary traumatic stress. The scores appear to be significantly lower than those reported by Hannah & Woolgar (
+) – 25.2% of foster parents presented a high risk for secondary trauma and 30.5% for burnout, measured with the same questionnaire, ProQoL. These results could be explained by looking at what could be considered as protective factors, such as compassion satisfaction, the perceived quality of the relationship between foster parent and child, the perceived closeness in the foster parent-child relationship. Even though the results in the current study are more positive, they still indicate the presence of burnout and secondary traumatic stress among foster parents.
+The results on job satisfaction are consistent with previous work with foster carers. Hannah & Woolgar (
+) concluded that foster parents with lower job satisfaction had significantly higher compassion fatigue scores. In the current study, the authors also identified that compassion fatigue had a negative direct effect on job satisfaction. The association between compassion fatigue and job satisfaction enhances the necessity to increase awareness regarding this phenomenon and support for foster carers as symptoms may have negative implications to placement stability and overall retention. In addition to this, it was identified that foster parents’ job satisfaction could be predicted by their sensitivity towards child trauma. Moreover, after performing the mediation model it was concluded that the indirect effect of the caregiver’s sensitivity towards child trauma on their job satisfaction can be better explained through compassion fatigue. The less compassion fatigue foster parents perceive, the more satisfied they will be with their profession, in connection to their sensitivity towards children’s symptoms of trauma. Considering that burnout and secondary traumatic stress represent mechanisms which explain the link between sensitivity and job satisfaction, they could be targeted in periodic screenings and interventions designed or adapted for the foster parent population. Although having a positive direct effect on job satisfaction, the perceived quality of the foster parent-child relationship did not contribute to the link between foster parent sensitivity and job satisfaction.
+Sensitivity towards child’s symptoms of posttraumatic stress is a relatively new concept in foster care, and it is currently understudied. Gigengack et al. (
+) are the only researchers who studied this concept before, with the aim of exploring the effect of an intervention designed to increase foster parents’ sensitivity towards child PTSS. As such, the chosen method to understand and evaluate the sensitivity to child trauma in this study was the same as the one Gigengack et al. (
+) applied, by adapting the CRIES questionnaire to represent an indicator of the foster parents’ recognition of PTSS in their foster child. In line with the previous study, the authors considered the capacity of foster parents to recognize child PTSS as an indicator of their sensitivity.
+After performing the correlations between variables and examining the effects of foster parents’ sensitivity towards trauma on the mediator variables, which were in the opposite direction than expected, it can be concluded that sensitivity towards trauma is an umbrella term, and that the capacity to recognize child PTSS is one of the factors contained under this umbrella term. Therefore, an increased necessity to better conceptualize foster parents’ sensitivity towards child PTSS emerges from this study. It is possible that this umbrella term could be better conceptualized by adding other factors, such as knowledge on trauma-informed parenting, and reflective functioning/parenting. Moreover, considering that a questionnaire on caregiver’s sensitivity towards child trauma could not be identified, the development of such a scale could be a valuable contribution to the scientific literature. It would be especially necessary to detect caregivers’ level of sensitivity towards child trauma, since the majority of children in foster care have experienced a traumatic event (Fratto,
+), that could lead to posttraumatic stress symptoms. Gigengack et al. (
+) also recommend that future studies included more targeted measures to assess foster parents’ sensitivity towards child PTSS. In addition to this, foster parents’ increased trauma sensitivity after an intervention might have a positive effect on the parent-child interaction, which in turn might indirectly lead to a reduction in child PTSS (Gigengack et al.,
+).
+For children who are removed from the homes of their biological families, it is incumbent upon the child welfare system to ensure that the caregivers selected to care for them are prepared to provide trauma-informed parenting and facilitate trauma-informed care across child-serving systems (Sullivan et al.,
+).
+This study has clear limitations. Considering that the study design is cross-sectional, the data interpretation must be made with caution, because of potential difficulties in performing causal inferences.
+Another limitation is connected to the sample size. Unfortunately, from the total number of people who accessed the online questionnaire, only half of the respondents finalized it. The insufficient number of participants led to the inability to reach a power of 0.8. A possible explanation for this is the limited collaboration between the targeted population and the researchers, because of safety reasons in the Covid 19 pandemic. Another explanation could be the insufficient time foster parents have, considering that some of them have infants and toddlers in their care.
+As explained above, even though CRIES questionnaire was adapted to better fit the purpose of this study, the authors of the present research considered the actual form to be more a measurement of the capacity of foster parents to detect child PTSS, not to detect their sensitivity to child trauma, even though the capacity to detect child PTSS could be considered a factor of the more comprehensive term which is sensitivity towards child PTSS.
+Last but not least, the risk for common method variance could not be controlled through more procedural actions, such as, measuring independent and dependent variables with multiple methods; temporal, psychological or methodological separation of items which are correspondent to the independent and dependent variables (Tehseen et al.,
+).
+However, this study intended to overcome some of the limitations of other studies that had overlapping ideas, such as the limitation concerning representativeness in the study conducted by Hannah & Woolgar (
+). The current sample consists of foster parents recruited from several districts in Romania.
+Conclusion
+This study is the first to propose the mediating potential of compassion fatigue and quality of the relationship between foster parent and child in the link between foster parents’ sensitivity towards child trauma and their job satisfaction, and test it with a structural equation model. The most important contribution of this study’s results to the scientific literature is the opportunity to understand that the effect of sensitivity towards child trauma on foster parents’ job satisfaction can be better explained through the indirect effect of compassion fatigue, represented by burnout and secondary traumatic stress. This research emphasizes that higher levels of burnout and secondary traumatic stress can represent risk factors for foster parents regarding their sensitivity towards child trauma and how these affect their job satisfaction. Future research is needed to increase the mediation effect, and to identify other risk, but also protective factors which link foster parents’ sensitivity towards child trauma and their job satisfaction. To promote placement stability, child growth, employee retention and satisfaction, child protection services should pay attention to foster parents’ sensitivity towards child trauma, as a mechanism to better support traumatized children, as well as to the well-being of foster parents, particularly to the recognition of compassion fatigue as a threat to professional quality of life.
+Regarding foster parents’ sensitivity and their capacity to detect children’s symptoms of PTSS, the present study addresses some important issues, such as the need for a better conceptualization of this umbrella term, and the clear need to develop a suitable questionnaire for the adequate assessment of this concept. The correct identification of sensitivity level is a key aspect in caring for traumatized children, as it can positively contribute to the child’s development and foster parent job satisfaction and retention. Furthermore, the child protection system should use methods to supply foster parents with the necessary knowledge and skills for providing adequate care for traumatized children, and address foster children’s PTSS with trauma-focused treatments in addition to the intervention for foster parents.
+The authors believe that in order to better support this vulnerable population, children and foster parents, child welfare professionals need to look at the best complementary practices in their effort to build a trauma-informed approach.
+Author Contributions Statement Using CRediT
+Conceptualization:
+Flavia Teculeasa and Florinda Golu;
+Methodology:
+Flavia Teculeasa and Adrian Gorbănescu;
+Data curation:
+Flavia Teculeasa and Adrian Gorbănescu;
+Formal analysis and Investigation:
+Flavia Teculeasa and Adrian Gorbănescu;
+Writing – original draft preparation:
+Flavia Teculeasa;
+Writing – Review & Editing:
+Florinda Golu;
+Supervision:
+Florinda Golu;
+Project Administration:
+Florinda Golu;
+Validation:
+Flavia Teculeasa;
+Visualisation:
+Flavia Teculeasa; Funding acquisition: -; Resources: Flavia Teculeasa.
+Funding
+No funding was received for conducting this study.
+Declarations
+Conflict of Interest
+The authors have no relevant financial or non-financial interests to disclose.
+Ethics Approval
+This study was performed in line with the principles of the Declaration of Helsinki. Approval was granted by the Ethics Committee of University of Bucharest, (23.04.2020/No. 22).
+Consent to Participate
+Informed consent was obtained from all individual participants included in this study.
+Footnotes
+Publisher’s Note
+Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+Contributor Information
+Flavia Teculeasa, Email: flavia.teculeasa@drd.unibuc.ro.
+Florinda Golu, Email: florinda.golu@fpse.unibuc.ro.
+Adrian Gorbănescu, Email: adrian.gorbanescu@unibuc.ro.

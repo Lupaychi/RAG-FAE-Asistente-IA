@@ -1,0 +1,16 @@
+=== FUENTE F066 | CATEGORÍA: CAT-02 | NIVEL: solo_metadatos | IDIOMA: en ===
+TÍTULO: Enhancing Foster Parent Training with Parent-Child Interaction Therapy: Evidence from a Randomized Field Experiment
+AUTOR: Mersky, J. P. et al. (2015)
+DOI: 
+URL: https://pmc.ncbi.nlm.nih.gov/articles/PMC4788597/
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Enhancing Foster Parent Training with Parent-Child Interaction Therapy: Evidence from a Randomized Field Experiment
+Autor/Institución: Mersky, J. P. et al. (2015) | País: EE.UU.
+Sección: Autocuidado y Bienestar (Internacional)
+Objetivo / Aporte: Evaluar PCIT adaptada como complemento a formación habitual.
+Muestra y Metodología: 129 díadas cuidador-NNA | Ensayo aleatorizado de campo
+Hallazgos y Bienestar: PCIT breve y extendida redujeron significativamente estrés parental y mejoraron prácticas de crianza.
+Burnout / Trauma Secundario: No mide burnout/ETS; reduce estrés parental.
+Recomendaciones Prácticas FAE: Incluir entrenamiento experiencial basado en evidencia y herramientas de regulación/parentalidad.
+

@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F053",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Chile)",
+  "titulo": "Familias de Acogida: apoyos y funcionamiento del programa",
+  "autores": "Servicio Nacional de Protección Especializada a la Niñez y Adolescencia",
+  "anio": "2026",
+  "pais": "Chile",
+  "doi": "",
+  "url_original": "https://servicioproteccion.gob.cl/portal/Familias-de-Acogida/Preguntas-frecuentes/",
+  "url_final": "https://servicioproteccion.gob.cl/portal/Familias-de-Acogida/Preguntas-frecuentes/",
+  "tipo_acceso": "PDF_OFICIAL",
+  "metodo_extraccion": "Ficha_Resumen_PDF_OFICIAL (trafilatura)",
+  "licencia_o_condicion": "Ficha Pública Institucional",
+  "idioma": "es",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 297,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Familias de Acogida: apoyos y funcionamiento del programa\nAutor/Institución: Servicio Nacional de Protección Especializada a la Niñez y Adolescencia (2026) | País: Chile\nSección: Autocuidado y Bienestar (Chile)\nObjetivo / Aporte: Informar requisitos, apoyos y funcionamiento actual del acogimiento familiar.\nMuestra y Metodología: Documento institucional vigente | Lineamiento/guía institucional\nHallazgos y Bienestar: Establece apoyo psicosocial y material para familia acogedora y NNA durante el acogimiento.\nBurnout / Trauma Secundario: No aborda burnout/ETS explícitamente.\nRecomendaciones Prácticas FAE: Operacionalizar el apoyo psicosocial también como prevención de sobrecarga, crisis y desgaste del cuidador.",
+  "texto_extraido": "Hay dos tipos de apoyo:\n- Psicosocial: para la familia que acoge y para el niño, niña y adolescente.\n- Monetario: varía entre los 100 y 200 mil pesos. Hay algunos programas de Familias de Acogida que entregan aporte en especies y no recursos monetarios.\nAmbos apoyos se entregan por el tiempo que dure el acogimiento.\nDurante el proceso de evaluación las familias pueden informar su preferencia de rango etario y, además, los equipos evaluadores sugieren el rango de edad que consideran más apropiado según las características de cada familia.\nEl tiempo que puede estar un niño, niña o adolescente en una familia de acogida, depende del tipo acogimiento. Según los lineamientos técnicos, pueden estar máximo 18 meses, pero depende de la situación de cada niño, niña o adolescente, por lo que puede extenderse.\nExisten otros casos como:\n- Familia de Acogida de emergencia, que pueden acoger por un máximo de 6 meses.\n- Y casos excepcionales de Familias de Acogida permanente que reciben niños, niñas y adolescentes mayores, generalmente sobre los 7 años, que no tienen posibilidad de volver con su familia de origen o ir con una familia de adopción.\nEs una familia que se activa en situaciones de extrema urgencia de vulneración a niños, niñas y adolescente (en cualquier día y horario). Por ejemplo, un recién nacido que fue abandonado en un hospital, o cuando deben ser separados rápidamente de sus familias.\nLo ideal es que exista una pieza exclusiva en el lugar donde van a vivir los niños, niñas o adolescentes que son acogidos, sin embargo, lo que se busca garantizar es que exista una cama de uso personal. Esto significa que pueden compartir habitación con otro niño o niña.\nEs importante considerar, que los casos y situaciones se evalúan de manera particular.",
+  "bibliografia_documento": ""
+}

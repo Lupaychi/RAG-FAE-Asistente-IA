@@ -1,0 +1,1894 @@
+ID_FUENTE: EXT-06
+TITULO: Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Familiar (Resolución Exenta N.° 364)
+AUTORES: Servicio Nacional de Protección Especializada a la Niñez y Adolescencia (Mejor Niñez)
+ANIO: 2024
+URL_FINAL: https://servicioproteccion.gob.cl/601/articles-4963_archivo_01.pdf?ts=1786722117
+NIVEL_CONTENIDO: texto_completo
+IDIOMA: es
+
+=== TEXTO EXTRAÍDO ===
+
+[Página 1]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+
+ACOMPAÑAMIENTO RESPETUOSO
+A LAS TRANSICIONES DE CUIDADO
+DE NIÑOS, NIÑAS Y ADOLESCENTES EN
+PROTECCIÓN ESPECIALIZADA HACIA
+FAMILIAS ADOPTIVAS
+Lineamiento técnico
+
+[Página 2]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+Contenido
+I.
+Introducción ................................................................................................................................ 3
+II.
+Marco Normativo ......................................................................................................................... 4
+III.
+Objetivo y Alcance ....................................................................................................................... 5
+Objetivo General: ...........................................................................................................................................5
+Objetivos Específicos: ....................................................................................................................................5
+Alcance: ...........................................................................................................................................................5
+IV.
+Conceptualización ....................................................................................................................... 6
+1.
+¿Qué son las Transiciones? ...................................................................................................................6
+2.
+Transiciones de cuidado de niños, niñas y adolescentes entre programas de cuidado
+alternativo, y hacia la adopción.....................................................................................................................8
+V.
+Lineamientos Técnicos para el Acompañamiento Respetuoso en los procesos de transición de
+niños, niñas y adolescentes en protección especializada desde programas de cuidado alternativo
+hacia familias adoptiva. ......................................................................................................................... 11
+1.
+Pilares fundamentales en los procesos de transición. ................................................................. 11
+2.
+Condiciones y acciones clave para la implementación. ............................................................. 11
+3.
+Acciones para propiciar la permanencia relacional del niño/a o adolescente con sus
+personas significativas. ............................................................................................................................ 12
+4.
+Orientaciones para el proceso de transición de niños, niñas y adolescentes desde el
+cuidado alternativo hacia la adopción. ................................................................................................. 13
+VI.
+Referencias ................................................................................................................................ 27
+ANEXO .......................................................................................................................................................... 29
+
+[Página 3]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+I. Introducción
+
+Las transiciones que atraviesan los niños, niñas y adolescentes durante su permanencia en el sistema de
+cuidado alternativo se reﬁieren a los cambios y movimientos que experimentan al estar ﬁuera de su hogar
+ﬁamiliar de origen. Estos pueden incluir el ingreso a una ﬁamilia de acogida o residencia, y posteriormente,
+el traslado hacia una nueva ﬁamilia de acogida o residencia, la reuniﬁicación ﬁamiliar o, cuando esta no sea
+posible, la integración a una ﬁamilia adoptiva como alternativa permanente que garantice el derecho a vivir
+en ﬁamilia.
+
+Estos procesos de tránsito constituyen momentos especialmente sensibles en la trayectoria vital de los
+niños, niñas y adolescentes, independientemente de si el cuidado previo se ejerce en el marco de una
+ﬁamilia de acogida o de un dispositivo residencial. En el caso del cuidado alternativo ﬁamiliar, el vínculo con
+la ﬁamilia de acogida es el reﬁerente central del proceso; en el contexto residencial, el vínculo suele
+distribuirse entre el equipo proﬁesional y los pares que conviven, lo que exige identiﬁicar personas de
+reﬁerencia signiﬁicativas y considerar el impacto en el grupo residencial.
+
+Las transiciones respetuosas constituyen un proceso de acompañamiento sensible, progresivo y centrado
+en el niño, que busca resguardar la continuidad de sus vínculos y su historia de vida, evitando nuevas
+experiencias de pérdida y ﬁavoreciendo la integración a un nuevo sistema de cuidado (Salvo y Robinson,
+2022). Desde esta perspectiva, una transición no puede reducirse a un procedimiento administrativo de
+cambio de modalidad; es, en esencia, un proceso que involucra la gestión cuidadosa del vínculo, del tiempo
+y de las emociones de todos los actores que participan en él.
+
+El presente lineamiento tiene como propósito central resguardar la integridad y el bienestar de los niños,
+niñas y adolescentes que atraviesan un proceso de tránsito, asegurando que la gestión administrativa
+inherente a dicho proceso no se constituya en una experiencia adversa o de vulneración. Desde un enﬁoque
+de derechos, el tránsito debe ser concebido como una oportunidad para ﬁortalecer la red de protección y
+cuidado del niño, niña o adolescente, y para consolidar los vínculos signiﬁicativos que ﬁorman parte de su
+trayectoria vital.
+
+En este marco, el interés superior del niño, niña o adolescente es el criterio rector que debe orientar cada
+decisión del proceso de tránsito. Cuando los tiempos del sistema no se ajustan a los tiempos del niño o
+niña, cuando se interrumpen vínculos signiﬁicativos sin el debido acompañamiento, o cuando la eﬁiciencia
+procedimental se impone sobre el bienestar emocional, el sistema reproduce —desde adentro— el mismo
+daño que pretende reparar. Esta ﬁorma de daño, que puede denominarse revictimización institucional, es
+incompatible con el enﬁoque de derechos y con la misión reparatoria que sustenta la existencia del sistema
+de protección especializada.
+
+La neurociencia del desarrollo y la teoría del apego coinciden en señalar que las experiencias tempranas de
+ruptura vincular sin acompañamiento adecuado tienen consecuencias duraderas sobre el desarrollo
+cerebral, aﬁectivo y social de los niños y niñas. Por ello, el Estado tiene una responsabilidad reparatoria que
+trasciende la resolución judicial: debe garantizar que cada tránsito sea una experiencia sostenida,
+predecible y cuidadosa. Las ﬁamilias de acogida y adoptivas, los equipos residenciales y los proﬁesionales
+intervinientes son, en este sentido, co-garantes del bienestar del niño, niña o adolescente durante el
+proceso, y su rol no puede limitarse al cumplimiento de procedimientos.
+
+El presente lineamiento surge de la necesidad de establecer un marco técnico común y orientador que guíe
+las prácticas de los equipos en la ejecución de transiciones respetuosas hacia la adopción, con especial
+énﬁasis en los procesos que se originan desde el cuidado alternativo —tanto ﬁamiliar como residencial—.
+Su propósito es doble: por una parte, garantizar que los procesos de tránsito se desarrollen con los
+estándares técnicos y éticos que el interés superior del niño exige; por otra, instalar en el sistema de
+protección una cultura de acompañamiento que ponga en el centro la experiencia del niño o niña, y no la
+lógica del trámite. Dado ello, este lineamiento ﬁue elaborado en base a estudios nacionales e
+
+[Página 4]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+internacionales en materia de transiciones en protección especializada, cuidado alternativo y adopción, en
+la literatura especializada y tomando en consideración las recomendaciones para el Fortalecimiento de
+Familias de Acogida presentadas por el Grupo de expertos de alto nivel convocado por el Servicio de
+Protección Especializada a la niñez y Adolescencia 2024-2025. Además, contó con el valioso aporte de
+proﬁesionales especializados en materia de transiciones, acogimiento ﬁamiliar y adopción, destacándose a
+la Dra. Irene Salvo Agoglia por su orientación experta en el desarrollo de la versión inicial del documento, a
+partir de su trabajo en las guías para la transición desde ﬁamilias de acogida a ﬁamilias adoptivas en Chile y
+su conocimiento de las líneas de cuidado alternativo y adopción y a quienes participaron de los procesos
+de consulta del documento de los equipos de las Direcciones Regionales del Servicio y desde la sociedad
+civil a la Fundación ProAcogida y a la Asociación de Familias de Acogida de Chile-AFAC por sus aportes.
+
+[1] Ley que entrará en vigencia transcurrido tres meses desde que el reglamento y todas las actualizaciones
+reglamentarias señaladas en el artículo segundo transitorio se publiquen en el Diario Oﬁicial, y haya
+transcurrido un mes desde el término del período de acreditación al que alude el artículo cuarto transitorio,
+en conﬁormidad a su artículo primero transitorio.
+II. Marco Normativo
+
+Este lineamiento se ﬁundamenta, en primer lugar, en los principios establecidos en la Convención sobre los
+Derechos del Niño, Niña y Adolescente (CDN), y sus principios rectores de no discriminación, interés
+superior del niño/a, derecho a la vida, la supervivencia y el desarrollo y, ﬁinalmente, de participación.
+
+Según la mencionada Convención, la ﬁamilia es entendida como "el grupo fundamental de la sociedad y
+medio natural para el crecimiento y el bienestar de todos sus miembros, y en particular los niños", por tanto,
+juega un papel crucial en el desarrollo integral de la inﬁancia y de la adolescencia. Sin embargo, cuando el
+entorno ﬁamiliar primario ﬁalla en proporcionar la protección y cuidado necesarios, el Estado debe intervenir
+para garantizar el bienestar de los niños, niñas y adolescentes a través de medidas de protección, tales
+como el cuidado alternativo residencial o el acogimiento ﬁamiliar. Para, aquellos en que no ha sido posible
+su reuniﬁicación ﬁamiliar, surge la adopción como la alternativa subsidiaria para que puedan restituir de
+manera deﬁinitiva su derecho a vivir en ﬁamilia.
+
+También son parte del marco normativo que sustenta este lineamiento los siguientes documentos:
+
+1. Decreto Supremo Nº830, de 1990, del Ministerio de Relaciones Exteriores, que promulga la
+Convención sobre los Derechos del Niño, Niña y Adolescente.
+
+2. Decreto Supremo N°1215, de 1999, del Ministerio de Relaciones Exteriores, que promulga el
+Convenio de La Haya, relativo a la Protección del Niño y a la Cooperación en Materia de Adopción
+Internacional.
+
+3. Resolución 64/142, de 2010, de la Asamblea General de la Organización de Naciones Unidas,
+Directrices sobre las modalidades alternativas de cuidado de los niños.
+
+4. El Acuerdo Nacional por la Infancia, de 2018, del Ministerio de Desarrollo Social y Familia.
+
+5. La ley N°21.430, sobre Garantías y Protección Integral de los Derechos de la Niñez y Adolescencia.
+
+6. La ley N°21.302, que crea el Servicio Nacional de Protección Especializada a la Niñez y
+Adolescencia y modiﬁica normas legales que indica.
+
+7. La ley N°19.620, que dicta normas sobre Adopción de Menores y su Reglamento.
+
+8. La Ley N°21.760, de Adopción.
+
+[Página 5]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+9. La Resolución exenta N°605, de 2023, de esta Dirección Nacional que aprueba los Enﬁoques
+transversales del Servicio Nacional de Protección Especializada a la Niñez y Adolescencia.
+10. La Resolución exenta N°364, de 2022, de esta Dirección Nacional, que aprueba las Orientaciones
+Técnicas para el ﬁuncionamiento de la modalidad Familias de Acogida de la línea de acción Cuidado
+Alternativo.
+
+11. La Resolución exenta N°226, de 2026, que aprueba Lineamientos complementarios a las
+Orientaciones Técnicas del Programa Familias de Acogida, aprobadas mediante la resolución
+exenta N°364, de 2022, de esta Dirección Nacional.
+
+12. Las Resoluciones Exentas N°730, 791 y 994 todas del año 2024 y las Resoluciones Exentas
+N°1498, 1499 y 1509, todas del 2025, que aprueban las Bases Técnicas para el ﬁuncionamiento de
+las Residencias de Tipo Familiar por Curso de Vida (Segunda Inﬁancia, Adolescencia, Adolescencia
+Temprana), todas de esta Dirección Nacional.
+
+13. Las Resoluciones exentas N°362, 363, 365, 368 y 496, todas de 2022; y N°726 de 2023, que
+aprueban las Orientaciones Técnicas para: Residencias de protección para mayores, Residencias
+para adolescentes con discapacidad, Residencias de protección para lactantes y preescolares, y
+Residencias de protección para madres adolescentes y las rectiﬁican, todas de esta Dirección
+Nacional.
+
+14. La Resolución exenta N°759, de 2023, del Servicio Nacional de Protección Especializada a la Niñez
+y Adolescencia, que aprueba la Normativa Técnica de la línea de acción de adopción, ﬁijando las
+actividades relativas a las intervenciones necesarias para niños, niñas y adolescentes durante la
+tramitación de los procedimientos previos a la adopción.
+
+15. La Resolución exenta N°120, de 2018, del Servicio Nacional de Menores, que aprueba la Normativa
+Técnica de evaluación de solicitantes y su preparación como ﬁamilia adoptiva.
+
+III. Objetivo y Alcance
+
+Objetivo General:
+
+Establecer las orientaciones técnicas que guíen los procesos de transición de niños, niñas y
+adolescentes desde el cuidado alternativo -ﬁamiliar y residencial- hacia la adopción, garantizando
+que dichos procesos se desarrollen de manera planiﬁicada, progresiva y centrada en el bienestar
+emocional del niño, niña o adolescente.
+Objetivos Específicos:
+
+Orientar a los equipos técnicos intervinientes en la planiﬁcación y ejecución de procesos de tránsito
+respetuosos, con base en evidencia y enfoque de derechos.
+Establecer los roles, responsabilidades y articulaciones institucionales requeridas para garantizar una
+transición segura y acompañada.
+Promover prácticas de permanencia relacional que resguarden la continuidad vincular y biográﬁca del niño,
+niña o adolescente a lo largo del proceso.
+Orientar el acompañamiento diferenciado a los distintos actores del proceso: niño, niña o adolescente; familia
+de acogida o equipo residencial de origen; y familia adoptiva.
+
+Alcance:
+
+El presente documento está dirigido a los equipos técnicos que se desempeñan en programas de
+las líneas de acción de cuidado alternativo y de adopción del Servicio Nacional de Protección
+Especializada a la Niñez y Adolescencia, en adelante e indistintamente el “Servicio” o “Servicio de
+Protección”. Particularmente, está destinado a proﬁesionales de programas de ﬁamilias de acogida,
+
+[Página 6]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+Residencias de protección, Unidades de Adopción y Unidades de Evaluación Formativa para la
+Adopción y el Acogimiento, incorporando también a proﬁesionales de los proyectos de Programa de
+Intervención con Niños y niñas Institucionalizados y su Preparación para la Integración a Familia
+Adoptiva (PRI), cuando corresponda, dado que estos equipos realizan procesos terapéuticos y
+acompañan las distintas transiciones por las que atraviesan los niños, niñas y adolescentes en su
+paso por la protección especializada hacia una solución ﬁamiliar estable.
+
+IV. Conceptualización
+
+Los procesos de transición de niños, niñas y adolescentes que han sido separados de su ﬁamilia de origen
+por medio de una medida judicial de última ratio, e ingresados a los proyectos de cuidado alternativo,
+conllevarán una serie de cambios signiﬁicativos en su vida. Estos cambios comienzan con la propia
+separación de su medio natural y el ingreso a un sistema cotidiano de cuidado muy diﬁerente, como puede
+ser una ﬁamilia de acogida, una residencia de protección o, una vez agotada la posibilidad de reuniﬁicación
+ﬁamiliar, una ﬁamilia adoptiva como medida subsidiaria.
+
+Sumado a lo anterior, puede suceder que durante el proceso el niño/a o adolescente deba experimentar
+otras transiciones, tales como, pasar de una residencia de protección a otra o de una ﬁamilia de acogida a
+otra, por razones ajenas a él/ella. Estas pueden incluir quiebres en el acogimiento, determinaciones
+judiciales, u otras razones técnicas o administrativas que exceden su capacidad de elección y participación
+en la toma de decisiones. A ello hay que sumar las transiciones propias de los procesos de desarrollo
+normativo en la niñez y adolescencia, cuyos cambios requieren de apoyo y comprensión por parte del
+entorno, a ﬁin de ayudarlos a integrar dichos procesos y sus implicancias.
+
+Estos cambios no sólo aﬁectan a los niños, niñas y adolescentes, sino que también se tornan en un proceso
+trascendental, especialmente a nivel emocional, para todas las personas implicadas: la ﬁamilia de origen,
+la ﬁamilia acogedora, los tutores y proﬁesionales de la residencia y/o ﬁamilia adoptiva, según corresponda,
+puesto que hay vínculos aﬁectivos involucrados (CORA-ASEAF, 2021).
+
+Una vez que se avanza en el camino de la protección especializada, pueden presentarse otras transiciones
+hacia la búsqueda de una alternativa ﬁamiliar estable para el niño, niña o adolescente, tales como la
+reuniﬁicación ﬁamiliar (retorno a su ﬁamilia de origen) o, cuando ello no es posible, la adopción como medida
+subsidiaria, para restituir de manera deﬁinitiva su derecho a vivir en ﬁamilia. Todo esto implica una adecuada
+preparación para el egreso, así como procesos de vinculación y desvinculación progresiva y respetuosa,
+centrados en las necesidades del niño/a o adolescente, su bienestar e integración ﬁavorable al nuevo
+entorno de cuidado.
+1. ¿Qué son las Transiciones?
+
+Para eﬁecto del presente documento, las transiciones serán deﬁinidas como un proceso planificado,
+participativo y acompañado frente a los cambios y movimientos que experimentan los niños,
+niñas y adolescentes durante su paso por el sistema de cuidado alternativo y de éste hacia la
+adopción, para resguardar el derecho a la identidad biológica, la continuidad biográfica,
+estabilidad emocional y el interés superior del niño, niña o adolescente.
+
+Acompañar dichas transiciones es un aspecto crucial en la protección especializada, ya que, busca
+garantizar que el niño o niña o adolescente reciba el apoyo y acompañamiento pertinente a su etapa
+de desarrollo y las circunstancias que les toca vivir, privilegiando su bienestar, la continuidad de la
+atención, su desarrollo integral, y preparándolo/la para el ﬁuturo que está por venir. Debido a ello, el
+proceso de transición debe ser planiﬁicado cuidadosamente, involucrando al niño, niña o
+adolescente, su ﬁamilia de origen (si es posible), las ﬁamilias de acogida, las ﬁamilias adoptivas, los
+adultos signiﬁicativos de residencias (según corresponda) y los equipos que lo atienden, a ﬁin de
+minimizar el posible impacto negativo de estos cambios y asegurar un proceso respetuoso, sensible
+a sus necesidades y que ﬁavorezca transiciones exitosas.
+
+[Página 7]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+
+Para comprender bien el concepto de transición es necesario recurrir como marco al ‘Enfoque de
+Curso de Vida’ (Elder y Shanahan, 2007), cuyos términos de: trayectoria, transición y turning point,
+son claves desde esta perspectiva para otorgar una mirada comprensiva y de largo plazo en la
+vida de las personas. El primero (trayectoria) hace reﬁerencia “al itinerario de vida de los sujetos;
+el proceso que marca el comienzo y fin de un ciclo entendido como un todo unitario” (por ejemplo,
+las trayectorias abarcan distintos ámbitos: laboral, educacional, de pareja, entre otros). El último
+(turning point o puntos de quiebre), se reﬁiere a eventos que provocan ﬁuertes modiﬁicaciones
+e incluso virajes en la dirección del curso de vida, tales como la muerte de un ﬁamiliar cercano, el
+ingreso al sistema de protección o una experiencia subjetiva que haya sido amenazante o
+traumática. En cualquier caso, se trata de eventos que cambian cualitativamente el curso de vida
+en el largo plazo (Blanco, 2011).
+
+En cuanto a las transiciones, el enﬁoque de curso de vida las deﬁine como los “diversos episodios
+en que se desagrega esa trayectoria, no necesariamente predeﬁinidos o predeterminados, pero que
+marcan cambios en el estado, posición o situación de los individuos al interior de la sociedad”.
+Ejemplos de ello podrían ser entradas y salidas del sistema educativo, del sistema de protección
+o del sistema residencial; cambios en el sistema de cuidado, como pasar de una ﬁamilia de
+acogida a otra o pasar de una residencia a otra; o cambios del sistema de cuidado alternativo a la
+adopción, entre otros (Sepúlveda 2010, p.34; Blanco, 2011).
+
+Así, las transiciones implican un punto intermedio entre un estado y otro, así como un proceso que
+debe ser acompañado por un soporte disponible, personalizado y ﬁlexible, comprendiendo a los
+niños/as como parte de un proceso continuo que puede tener avances y retrocesos, y al que se
+deben proveer espacios de acompañamiento y guía que brinden continuidad vital y la mayor
+estabilidad posible (Sename, 2021).
+
+En este contexto, resulta ﬁundamental reconocer que las estadías prolongadas en cuidado
+alternativo generan vínculos signiﬁicativos entre los niños, niñas y adolescentes y sus cuidadores,
+por lo que las separaciones pueden provocar suﬁrimiento y dolor (García – Quiroga et al., 2021),
+haciendo imprescindible un proceso de transición cuidadoso y respetuoso que considere estos
+vínculos aﬁectivos. La permanencia vincular se reﬁiere al derecho del niño, niña o adolescente a
+mantener conexiones signiﬁicativas con las personas que han sido importantes en su trayectoria
+vital, reconociendo que estos vínculos constituyen parte integral de su identidad y desarrollo
+emocional. Las rupturas abruptas o no acompañadas de estos vínculos pueden generar
+experiencias de pérdida y duelo que, sumadas a experiencias previas de separación, pueden
+reactivar traumas y aﬁectar negativamente la capacidad del niño o niña para establecer relaciones
+de conﬁianza en el ﬁuturo. Por el contrario, cuando las transiciones respetan y preservan la
+continuidad relacional, se ﬁavorece el bienestar emocional, se ﬁortalece el sentido de continuidad
+biográﬁica y se promueve la construcción de una identidad integrada que valora todas las
+experiencias y relaciones que han contribuido a su desarrollo.
+
+Por otra parte, considerando la población atendida en el Servicio, el “Enfoque Informado sobre el
+Trauma” es un paradigma que ha de tenerse en cuenta en los procesos de transición, en tanto
+promueve la comprensión integral a las respuestas del impacto del trauma, enﬁatizando la seguridad
+ﬁísica, emocional y psicológica, tanto de los aﬁectados, como de los interventores (Vitriol et al.,
+2020). Este enﬁoque aplica como principio las “Cuatro R”, esto es: Recordar que el trauma es
+frecuente y puede producir impactos profundos, Reconocer las señales del trauma, Responder
+con los apoyos adecuados, y Resistir la re-traumatización, evitando las prácticas que pueden
+dañar a las personas con antecedentes traumáticos (SAMSHA, 2014).
+
+Lo anterior implica que los equipos vinculados a los procesos de transición deben estar capacitados
+y recibir ﬁormación especializada para comprender de manera integral las respuestas que se
+presentan como impacto del trauma en los niños, niñas y adolescentes y cómo éstas repercuten en
+
+[Página 8]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+los distintos contextos de cuidado. Por un lado, este enﬁoque reconoce dichas experiencias y, por
+otro, responde de manera sensible a ellas, incluyendo también el impacto de los propios miembros
+del equipo, en tanto acompañantes de los procesos de cambio (SAMHSA, 2014, 2023; Vitriol et al.,
+2020; Sheldon, 2022).
+
+El enﬁoque se operativiza en la práctica inﬁormada por el trauma, la que reconoce la prevalencia de
+las experiencias adversas vividas por los niños y niñas desde temprana edad, asumiendo que el
+suceso traumático ha condicionado su desarrollo vital, determinando sus creencias, ideas y
+concepción de la realidad (Levenson, 2017). Incorpora la comprensión y sensibilidad ﬁrente al
+impacto de las experiencias de violencia, promoviendo la generación de un vínculo aﬁectivo y
+emocional con cada niño y niña, brindando entornos enriquecedores, seguros, predecibles y
+sensibles al trauma para que puedan crecer y desarrollarse de manera plena, aprendiendo a superar
+las adversidades y desplegar nuevas habilidades para la vida (Whittaker et al., 2017).
+
+Lo anterior debe traducirse en un accionar sensible durante todo el proceso de acompañamiento:
+hacia los niños, niñas y adolescentes y sus ﬁamilias, en el alcance a las redes con las que se trabaja,
+y en el actuar del propio equipo a nivel interno (entre sus integrantes) y externo (entre el equipo y los
+niños/as y ﬁamilias). En este sentido, es ﬁundamental enﬁatizar que todo proceso de transición debe
+estar centrado en el niño, niña o adolescente, reconociéndolo como el sujeto principal cuyas
+necesidades, intereses y bienestar deben orientar cada decisión y acción. Esto implica que las
+consideraciones, tiempos y preﬁerencias de los adultos —ya sean equipos proﬁesionales, ﬁamilias
+de acogida o ﬁamilias adoptivas— deben supeditarse al interés superior del niño, niña o
+adolescente, asegurando que el proceso responda a sus necesidades especíﬁicas de desarrollo,
+vinculación y estabilidad emocional, y no a las conveniencias, urgencias o ansiedades del mundo
+adulto.
+
+2. Transiciones de cuidado de niños, niñas y adolescentes entre programas de cuidado
+alternativo, y hacia la adopción.
+
+La integración de los niños, niñas y adolescentes a una nueva ﬁamilia como un espacio de cuidado
+alternativo prioritario, releva la importancia de los vínculos aﬁectivos en la vida cotidiana,
+destacando el rol de las ﬁamilias como promotoras del apego en niños, niñas y adolescentes
+privados del cuidado ﬁamiliar primario, donde “la solución a un apego dañado tiene que ser un apego
+de la mejor calidad posible y cuanto antes” (Palacios, 2019). Esto es consistente con los postulados
+de la teoría del apego, la cual postula que cuando se mejora la calidad relacional y la calidad de los
+vínculos, éstos se trasladan a las posteriores relaciones emocionales, siendo la relación de apego
+de un niño con sus cuidadores primarios un elemento crítico para su supervivencia, desarrollo y
+adultez (Bowlby, 1980).
+
+Las relaciones de cuidado amorosas y de conﬁianza establecidas en el entorno de acogida ﬁamiliar
+o residencial ayudarán al niño, niña o adolescente no sólo a recuperarse de su experiencia de
+adversidad temprana y promover un desarrollo saludable, sino también a construir nuevas
+relaciones de apego, ﬁormando una base sólida para generar conﬁianza (Lara et al., 2000), por
+ejemplo, con una nueva ﬁamilia (adoptiva), cuando no sea posible su reuniﬁicación con su ﬁamilia de
+origen.
+
+Aunque las experiencias positivas de vínculo actúan como un ﬁactor protector que ﬁacilita que el
+niño, niña o adolescente establezca y se abra a nuevas personas de apego, toda transición desde un
+entorno de cuidado y otro conlleva inevitablemente estrés, inestabilidad e incertidumbre.
+
+Por otra parte, la evidencia actual muestra la relevancia e impacto positivo de lo que se ha
+denominado como “andamios sociales” (social scaﬀolding) en términos de un sistema de
+acompañamiento basado en una persona que brinda apoyo a niños/as y jóvenes con una ﬁrágil red
+de apoyo ﬁamiliar y social, tal como puede ser un/a mentor/a, tutor/a, o una ﬁamilia de acogida
+
+[Página 9]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+(Muñoz, 2022). Al respecto, la literatura señala que estas personas cumplen “roles duales” puesto
+que, por una parte, cumplen roles de ﬁamilia de acogida, mentores, tutores, educadores, proﬁesores,
+entre otros, pero a la vez cumplen un rol de persona materna o paterna que se extiende más allá del
+ﬁin del cuidado ﬁormal, siendo ﬁundamentales para los procesos de transición de los niños, niñas y
+adolescentes que se encuentran en protección especializada (Samuels, 2008, en Muñoz, 2022).
+
+Si bien, tradicionalmente se consideraba que un vínculo cercano entre un niño, niña o adolescente
+que se siente amado y plenamente incluido en su ﬁamilia de acogida podría ser un elemento que
+diﬁicultaría la construcción de un nuevo vínculo con un nuevo sistema de cuidado, la evidencia es
+clara en señalar que esto no interferirá de manera negativa. Por el contrario, las relaciones
+positivas con los integrantes de la ﬁamilia de acogida proporcionarán una base segura a partir de la
+cual el niño, niña o adolescente asumirá gradualmente el riesgo de conﬁiar en una nueva ﬁamilia y,
+de esta ﬁorma, construir nuevas relaciones de apego (Neil, Beek & Schoﬁield, 2020). En tanto, la
+interrupción o aislamiento del niño, niña o adolescente de sus relaciones anteriores,
+paradójicamente, podría actuar en contra del nuevo vínculo y estabilidad relacional (Neil et al.,
+2018).
+
+Por su parte, la experiencia de adopción implica un nuevo desaﬁío y un gran cambio para un niño/a o
+adolescente que ha sido cuidado temporalmente, ya sea por una ﬁamilia de acogida o por
+cuidadores dentro de una residencia, en la cual se ha sentido seguro, amado y ha aprendido rutinas
+dentro de un entorno ﬁamiliar conocido. Muchas veces resulta diﬁícil para un niño/a o adolescente
+comprender la diﬁerencia entre una medida de cuidado transitorio (ﬁamilia de acogida o residencia)
+y una medida de cuidado deﬁinitivo (adopción). Este proceso de cambio o transición puede reactivar
+recuerdos negativos de separaciones y pérdidas anteriores vividas de manera traumática, o reavivar
+sensaciones de abandono, por lo que es común que los procesos de transición estén cargados de
+emociones muy diversas, intensas, ambivalentes e incluso contradictorias para cada niño, niña o
+adolescente (Salvo y Robinson, 2021).
+
+La transición desde un sistema de acogimiento transitorio hacia la adopción es un proceso
+complejo que requiere una atención cuidadosa para asegurar el bienestar de cada niño, niña y
+adolescente, reconociéndose la importancia de establecer continuidades biográﬁicas y relacionales
+desde etapas tempranas que permitan preservar la identidad y los vínculos signiﬁicativos (Salvo,
+2025).
+
+La literatura cientíﬁica sugiere que una planiﬁicación meticulosa y un acompañamiento
+especializado continuo son esenciales para ﬁacilitar estos cambios, requiriéndose distintas etapas
+en el proceso, como lo son la ﬁormación, preparación, colaboración y acompañamiento (CORAASEAF, 2021). Las transiciones bien preparadas y acompañadas buscarán propiciar ﬁlujos y
+continuidades que preserven y den continuidad a la identidad del niño, niña o adolescente y su
+historia vincular, brindándole un sentido de permanencia relacional y multipertenencia (Salvo y
+Robinson, 2022).
+
+Los períodos de transición hacia la adopción suelen ser muy desaﬁiantes para todos los
+involucrados, incluidos los equipos proﬁesionales, en tanto deben mediar -entre otros- con
+ansiedades, procesos de duelo, despedidas y nuevos encuentros. Resulta comprensible que los
+adultos también experimenten emociones genuinas ante la separación y la ansiedad del proceso de
+integración que están atravesando. En este contexto, al lidiar con sus propias ansiedades y
+emociones conﬁlictivas, en ocasiones, pueden producirse “puntos ciegos” respecto de las
+necesidades emocionales del niño/niña, interpretando su comportamiento tranquilo y ﬁalto de
+expresiones de angustia, por ejemplo, como si estuviera bien, en lugar de cuestionar lo que podría
+estarle pasando a un nivel más proﬁundo (Boswell & Cudmore, 2017).
+
+Considerando esto, los procesos de tránsito deben ser evaluados permanentemente en su
+ejecución para ir realizando los ajustes necesarios en ﬁunción de las necesidades del niño, niña o
+
+[Página 10]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+adolescente. Es importante señalar que estos procesos no se desarrollan de ﬁorma estrictamente
+lineal ni siguen una secuencia rígida e inamovible, sino que requieren ﬁlexibilidad para adaptarse a
+las respuestas emocionales, los ritmos de adaptación y las necesidades cambiantes de cada niño,
+niña o adolescente. Esto implica que puede ser necesario retroceder a etapas previas, extender o
+acortar determinadas ﬁases, o ajustar las estrategias de acompañamiento según lo que la
+observación atenta y la evaluación continua del proceso indiquen como más pertinente para el
+bienestar del niño, niña o adolescente.
+
+Cuando los adultos priorizan sus propias necesidades, pueden proyectar sus sentimientos de
+agobio en el proceso o perder de vista cómo la experiencia de separación y transición a un nuevo
+espacio aﬁectivo puede impactar al niño, niña o adolescente, pudiendo poner en riesgo la eﬁectividad
+del proceso (Selwyn et al., 2014). En este escenario, todas las personas involucradas en una
+transición deben estar apropiadamente acompañadas por los equipos proﬁesionales para lograr
+manejar de ﬁorma apropiada estas emociones sin sentirse abrumados, poniendo siempre en primer
+plano el interés superior del niño (CORA-ASEAF, 2021; Salvo y Robinson, 2022). Dado todo el cúmulo
+de emociones movilizadas tanto desde el niño, niña o adolescente (o sus hermanos/as de acogida)
+como de los adultos implicados en las transiciones hacia la adopción (ﬁamilia de origen si
+corresponde, de acogida, equipos residenciales, adulto signiﬁicativo), los procesos respetuosos,
+acompañados y centrados en las necesidades de cada niño, niña o adolescente son el mejor modo
+de comenzar la adopción (CORA-ASEAF, 2021).
+
+En línea con la evidencia en esta materia, a saber: los planteamientos del “Protocolo de Transición
+de Acogimiento Familiar o Residencial a Adopción para niños, niñas y adolescentes” de la
+Coordinadora de Asociaciones de Adopción y Acogimiento (CORA) y la Asociación estatal de
+Acogimiento Familiar (ASEAF) de España (CORA-ASEAF, 2021), el Modelo “ Moving to Adoption”,
+desarrollado por el Centro de Investigación sobre Niños y Familias de la Universidad de East Anglia,
+Reino Unido (Neil, Beek, & Schoﬁield, 2020), las Guías “Caminando hacia la adopción. Orientaciones
+para apoyar las transiciones y contactos entre ﬁamilias de acogida y ﬁamilias adoptivas”, en sus 3
+versiones: para Familias de Acogida, Familias Adoptivas y Niños, Niñas y Adolescentes (Salvo y
+Robinson, 2022), así como la experiencia acumulada en el trabajo con niños, niñas y adolescentes
+en el ámbito de la protección especializada, el cuidado alternativo y la adopción, son claves para
+comprender que las relaciones amorosas y de conﬁianza con los integrantes del sistema de cuidado
+transitorio suman un ﬁactor protector al proceso adoptivo, avanzando a que el niño, niña o
+adolescente pueda:
+
+Verse a sí mismo como digno de un cuidado amoroso constante, es decir, sentirse seguro,
+amado y digno de ser amado, lo cual le ayudará a aceptar y disﬁrutar de su nueva ﬁamilia.
+
+Esperar que su ﬁamilia adoptiva también pueda ser conﬁiable y que estará allí para satisﬁacer sus
+necesidades, lo que hará más probable que se arriesgue a construir nuevos vínculos.
+
+Promover su desarrollo y bienestar socioemocional, y apoyar su proceso de recuperación de las
+experiencias de adversidad y trauma experimentado (mejoran habilidades sociales, la
+interacción con compañeros, su proceso educativo y bienestar ﬁísico), lo que será útil para
+construir nuevas relaciones positivas.
+
+Contribuir a la continuidad identitaria, a pesar de las experiencias adversas vitales y las
+constantes transiciones que experimentan, manteniendo un selﬁ (sentido de “sí mismo”)
+estable.
+
+Disminuir sentimientos de abandono que pueda experimentar el niño, niña o adolescente tras
+la salida de su cuidado alternativo en residencia o ﬁamilia de acogida hacia su ﬁamilia deﬁinitiva,
+contribuyendo positivamente a la construcción de vínculos de apego más saludables.
+
+[Página 11]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+V. Lineamientos Técnicos para el Acompañamiento Respetuoso en los
+procesos de transición de niños, niñas y adolescentes en protección
+especializada desde programas de cuidado alternativo hacia familias
+adoptiva.
+
+1. Pilares fundamentales en los procesos de transición.
+
+Los procesos de transición respetuosa se sostienen sobre cuatro pilares que deben orientar la
+práctica de todos los actores institucionales involucrados:
+
+◼ Centralidad del niño, niña o adolescente: toda decisión, acción y comunicación del proceso
+debe organizarse en ﬁunción del bienestar, los tiempos y las necesidades del niño o niña,
+evitando que los requerimientos administrativos o institucionales se impongan sobre su
+experiencia.
+
+◼ Continuidad vincular y biográfica: el proceso de tránsito debe proteger activamente los
+vínculos signiﬁicativos del niño o niña y su sentido de continuidad personal, incluyendo su
+historia, sus recuerdos y sus reﬁerentes aﬁectivos, con independencia de la modalidad de
+cuidado de origen.
+
+◼ Planificación y progresividad: el tránsito debe ser planiﬁicado con anticipación suﬁiciente,
+desarrollarse de manera gradual y contar con hitos veriﬁicables que permitan ajustar el proceso
+en ﬁunción de las señales del niño o niña.
+
+◼ Trabajo colaborativo e intersectorial: la calidad del proceso de tránsito depende de la
+articulación eﬁectiva entre todos los actores involucrados: el niño, niña o adolescente, la ﬁamilia
+de acogida o el equipo residencial, la ﬁamilia adoptiva, los equipos técnicos intervinientes, el
+organismo de representación jurídica y las instituciones del poder judicial respectivas.
+
+La permanencia prolongada de un niño, niña o adolescente en el sistema de cuidado alternativo
+conlleva la construcción de vínculos con las personas que lo cuidan, ya sean en ﬁamilias de acogida,
+personas del contexto residencial o adulto signiﬁicativo. Estos vínculos son parte constitutiva de su
+historia personal y tienen valor en sí mismos, con independencia de su carácter transitorio desde el
+punto de vista institucional. El reconocimiento explícito de estos vínculos por parte de todos los
+actores del proceso es una condición básica de respeto a la dignidad del niño, niña o adolescente.
+
+2. Condiciones y acciones clave para la implementación.
+
+La implementación de un proceso de tránsito respetuoso requiere que los equipos técnicos
+aseguren las siguientes condiciones mínimas:
+
+◼ Contar con inﬁormación completa y actualizada sobre la historia de vida, los vínculos, las
+necesidades y las capacidades del niño, niña o adolescente, sistematizada en el Plan de Enlace.
+
+◼ Disponer de tiempo suﬁiciente para la planiﬁicación del proceso, evitando transiciones
+apresuradas motivadas por presiones administrativas o judiciales.
+
+◼ Asegurar la participación activa del niño, niña o adolescente en el proceso, con inﬁormación
+adecuada a su edad y nivel de desarrollo, y considerando sus opiniones y emociones como
+insumo para la toma de decisiones.
+
+[Página 12]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+◼ Preparar técnicamente a la ﬁamilia adoptiva con los antecedentes relevantes del niño o niña,
+promoviendo una disposición empática y ﬁlexible ante las señales de adaptación y duelo.
+
+◼ Coordinar entre los equipos intervinientes (proyecto de ﬁamilia de acogida especializada o
+residencia, proyecto de Intervención con Niños y niñas Institucionalizados y su Preparación para
+la Integración a Familia Adoptiva (PRI), Unidad de Evaluación Formativa para la Adopción y el
+Acogimiento, Unidad de Adopción Regional) desde el inicio del proceso, con roles y
+responsabilidades claramente deﬁinidos.
+
+3. Acciones para propiciar la permanencia relacional del niño/a o adolescente con sus
+personas significativas.
+
+La idea de la permanencia relacional en este documento recurre a la noción de sentido de
+pertenencia, el cual se construye en el contexto de relaciones aﬁectivas y cuidado activo (Selwyn,
+2010; Biehal, 2014). Teniendo presente dicha asociación, la permanencia relacional reﬁiere a
+mantener los lazos aﬁectivos con personas del medio ﬁamiliar, de la comunidad y de la propia cultura
+que para el niño, niña o adolescente se constituyen como signiﬁicativos (Bennet, 2021, en Salvo,
+2025), aportando al sentido de pertenencia y continuidad biográﬁica.
+
+Estas acciones apuntan a preservar los vínculos signiﬁicativos y apoyar al niño, niña o adolescente
+en su desarrollo emocional y social antes, durante y después de la transición a su nuevo sistema de
+cuidado, especialmente, en caso de adopción, considerando que los contactos posteriores a la
+adopción deberán ser regulados a través de un Plan de contactos post adoptivos (según sea el caso),
+presentado por el Programa de Adopción en coordinación con programa PRI (según corresponda) al
+Tribunal de Familia o con competencia en la materia.
+
+Entre las acciones se considera:
+
+◼ Registro de historias y recuerdos: Documentar y revisar momentos signiﬁicativos del niño/a o
+adolescente con personas importantes en su vida para ﬁortalecer su identidad personal,
+utilizando herramientas como el libro de vida, vídeos y cartas (u otro elemento que sea
+signiﬁicado por el/ella como un recuerdo o parte de su historia).
+
+◼ Apoyo emocional: Proporcionar espacios seguros y de apoyo donde el niño, niña o adolescente
+pueda expresar sus sentimientos y preocupaciones sobre los cambios en su vida.
+
+◼ Establecimiento de una red de apoyo: Crear una red de apoyo continua que incluya tanto
+proﬁesionales como personas cercanas al niño, niña o adolescente, garantizando un
+acompañamiento comprensivo y duradero. Es importante mantener conexiones con amigos y
+otros pares para preservar su círculo social primario.
+
+◼ Apoyo durante otras transiciones: Proporcionar apoyo especíﬁico adicional durante otros
+procesos de transición, como cambios de escuela, de barrio o mudanzas, de etapa del
+desarrollo, entre otros, para minimizar el impacto en la estabilidad emocional y relacional del
+niño, niña o adolescente.
+
+◼ Continuidad del Libro de Vida: Asegurar que el Libro de Vida elaborado durante la permanencia
+en proyecto Familia de Acogida Especializada o residencias tenga continuidad en el contexto de
+la ﬁamilia adoptiva, integrando las nuevas experiencias, vínculos y momentos signiﬁicativos.
+Permitiendo al niño, niña o adolescente construir una narrativa coherente e integrada de su
+historia, conectando su pasado con su presente y ﬁuturo.
+
+[Página 13]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+◼ Ritualización de la transición: Crear rituales signiﬁicativos que marquen las transiciones entre
+etapas de cuidado, permitiendo al niño, niña o adolescente procesar simbólicamente los
+cambios en sus vínculos sin implicar ruptura o desvinculación absoluta.
+
+◼ Validación de la ambivalencia afectiva: Reconocer y normalizar los sentimientos
+contradictorios (tristeza/alegría, culpa/esperanza) que surgen durante las transiciones, sin
+presionar al niño, niña o adolescente a "elegir" entre vínculos pasados y ﬁuturos.
+
+◼ Transferencia gradual de la base segura: La transición hacia la ﬁamilia adoptiva requiere una
+transﬁerencia progresiva de las ﬁunciones de contención y regulación emocional desde los
+cuidadores previos (ﬁamilias de acogida, cuidadores de reﬁerencia en residencias o adulto
+signiﬁicativo) hacia los adoptantes. Los cuidadores previos deben asumir un rol técnico como
+guías de aprendizaje, modelando estrategias de regulación y ﬁacilitando gradualmente que el
+niño, niña o adolescente recurra a los adoptantes ante situaciones de desregulación. Es
+ﬁundamental integrar activamente tanto a ﬁamilias de acogida como a cuidadores de reﬁerencia
+residenciales en el plan de transición de cuidados, reconociendo su rol clave en la transﬁerencia
+vincular.
+
+◼ Comunicación constante[1]: Estimular la comunicación del niño, niña o adolescente con la o
+las personas signiﬁicativas con quienes haya mantenido vínculos durante su permanencia en el
+sistema de cuidados alternativos, mediante llamadas teleﬁónicas, videollamadas, cartas o
+mensajes electrónicos para mantener una conexión emocional activa.
+
+◼ Encuentros periódicos: Facilitar encuentros regulares y anticipados con personas
+signiﬁicativas como cuidadores del periodo de acogimiento (ﬁamiliar o residencial), abuelos,
+hermanos y mascotas para reﬁorzar los lazos de apego y proporcionar continuidad vincular.
+
+◼ Participación en celebraciones familiares: Permitir que la ﬁamilia de acogida o personas
+signiﬁicativas del cuidado residencial participen en actividades importantes del niño, niña o
+adolescente (cumpleaños, navidades, graduaciones, entre otros) oﬁreciendo soporte y
+actuando como una red de emergencia si es necesario.
+
+◼ Disponibilidad emocional y física: Asegurar que ambas ﬁamilias o entornos de cuidado estén
+disponibles para responder a las necesidades del niño, niña o adolescente, ya sea para
+actualizar inﬁormación sobre su bienestar o para proporcionar acompañamiento en situaciones
+especíﬁicas que lo requieran.
+
+4. Orientaciones para el proceso de transición de niños, niñas y adolescentes desde el
+cuidado alternativo hacia la adopción.
+
+El proceso de transición desde el cuidado alternativo hacia la adopción exige de los equipos
+técnicos una actuación articulada, planiﬁicada y sensible a las necesidades del niño, niña o
+adolescente. Para que este proceso se desarrolle de manera respetuosa, es necesario que todos los
+actores institucionales conozcan con precisión sus responsabilidades, los contenidos de cada
+etapa y las condiciones técnicas que deben asegurarse antes, durante y después de la transición.
+
+Las orientaciones que se desarrollan en este apartado están organizadas en cuatro subsecciones:
+los intervinientes y sus ámbitos de responsabilidad; las condiciones y el rol de los equipos técnicos;
+las etapas del proceso con sus acciones e hitos; y el acompañamiento diﬁerenciado a cada actor.
+
+a. Intervinientes y ámbitos de responsabilidad.
+
+Los programas, unidades e instituciones que participan activamente en alguna o varias etapas del
+proceso de transición desde el cuidado alternativo hacia una ﬁamilia adoptiva son los que se
+
+[Página 14]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+detallan a continuación. La articulación entre todos ellos es condición indispensable para asegurar
+que el proceso se desarrolle de manera coherente, centrada en el interés superior del niño, niña o
+adolescente.
+
+◼ Unidad de Adopción Regional: Es la unidad operativa de la línea de acción de adopción
+instalada en cada Dirección Regional del Servicio. Lidera todas las acciones de transición del
+niño, niña o adolescente. Para ello mantiene un estrecho trabajo con el abogado/a de la unidad
+y el Proyecto de Intervención con niños, niñas y adolescentes institucionalizados y su
+preparación para la integración a ﬁamilia alternativa a la de origen, y una coordinación
+permanente con los proyectos de programas de cuidado alternativo y la curaduría ad-litem.
+
+Las ﬁunciones asociadas al quehacer de la Unidad de Adopción Regional en el proceso de tránsito
+son las siguientes:
+
+•
+Coordinar a todos los proﬁesionales involucrados en el proceso de transición, asegurando
+su participación y la elaboración participativa del Plan de Enlace[2].
+
+•
+Convocar la reunión de articulación entre los equipos intervinientes al inicio del proceso,
+y mantener la coordinación durante todas las etapas.
+
+•
+Incorporar el Plan de Enlace en la causa de adopción a través del abogado/a de la Unidad
+de Adopción Regional, respetando la reserva legal establecida en el artículo 28 de la Ley
+N°19.620.
+
+•
+Liderar la gestión del ﬁlujo de comunicación entre equipos, y convocar reuniones
+extraordinarias ante situaciones que requieran decisiones colectivas de mayor alcance.
+
+•
+Contactar a la ﬁamilia de acogida o a la persona signiﬁicativa del equipo residencial para
+inﬁormar el estado del niño, niña o adolescente con la ﬁamilia adoptiva y coordinar la
+necesidad de nuevos encuentros de transición al nuevo sistema de cuidado, una vez
+producido el egreso del programa de cuidado alternativo.
+
+◼ Unidad de Evaluación Formativa para la Adopción y el Acogimiento: Según lo establecido por
+la resolución exenta n°705/2026 que aprueba lineamientos técnicos para estas Unidades, y que
+indica como propósito de las mismas, las acciones asociadas a la diﬁusión, evaluación,
+ﬁormación y gestión de ﬁamilias interesadas en constituirse como ﬁamilias de acogida o
+adoptivas. Su participación en el proceso de transición se centra en el acompañamiento a las
+ﬁamilias —de acogida y adoptiva—, sin intervenir directamente con el niño, niña o adolescente
+durante el proceso.
+
+Sus ﬁunciones especíﬁicas en el proceso de tránsito son:
+
+•
+Incorporar en la ﬁormación y evaluación de ﬁamilias de acogida y adoptivas las temáticas
+relativas a los procesos de transición, desde un enﬁoque de derechos y como parte de la
+valoración de idoneidad.
+
+•
+Participar activamente en la planiﬁicación del proceso de transición, aportando el
+conocimiento integral de las características, recursos y necesidades de las ﬁamilias que ha
+evaluado y ﬁormado.
+
+•
+Establecer las bases para que las ﬁamilias integren la relevancia del proceso de transición y
+se dispongan colaborativamente desde el interés superior del niño, niña o adolescente.
+
+[Página 15]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+•
+En la planiﬁicación de talleres de espera activa, calendarizar sesiones entre ﬁamilias de
+acogida y adoptivas que aborden las temáticas vinculadas al tránsito y la permanencia
+relacional.
+
+•
+Proporcionar acompañamiento especializado a ﬁamilias de acogida que han concluido un
+período de acogimiento ﬁamiliar (post acogimiento), a ﬁin de trabajar el duelo o estrés por la
+separación del niño/a o adolescente, ﬁortalecer su experiencia como ﬁamilia de acogida y
+evaluar su motivación para nuevos acogimientos.
+
+◼ Programa de Intervención con niños/as institucionalizados y su preparación para la
+integración a una familia alternativa a la origen - PRI: Programa ambulatorio, dirigido a niños,
+niñas preﬁerentemente mayores de 3 años y adolescentes declarados susceptibles de ser
+adoptados. Oﬁrece apoyo terapéutico preadoptivo que continúa durante la trayectoria adoptiva,
+acompañando los procesos de transición, integración y post adopción.
+
+Sus ﬁunciones especíﬁicas en el proceso de tránsito son:
+
+•
+Desarrollar la intervención terapéutica con el niño, niña o adolescente orientada a los
+objetivos establecidos en la Resolución Exenta N°759 de 2023 y en las Orientaciones
+Técnicas del programa o aquellas que las reemplacen, acercándolo gradualmente a la
+ﬁamilia adoptiva y a los cambios que se avecinan.
+
+•
+Validar que el niño, niña o adolescente está en condiciones para su primer encuentro
+presencial con los adoptantes, condición que debe cumplirse antes de iniciar la Etapa 3.
+•
+Participar en la reunión de matching convocada por la Unidad de Adopción Regional,
+aportando su conocimiento del niño, niña o adolescente para la selección de la ﬁamilia
+adoptiva.
+
+•
+Preparar a la ﬁamilia adoptiva, en coordinación con la Unidad de Adopción Regional,
+con ﬁoco en las necesidades particulares del niño, niña o adolescente concreto que
+adoptarán.
+
+•
+Monitorear el avance del niño, niña o adolescente durante la transición, comunicar
+oportunamente a los equipos involucrados y realizar los ajustes necesarios.
+
+En regiones donde no exista esta oﬁerta, la intervención con el niño, niña o adolescente debe ser
+realizada por el equipo del programa de cuidado alternativo, con orientación técnica de la
+Unidad de Adopción Regional.
+
+◼ Proyecto de Familia de Acogida Especializada: Perteneciente a la línea de acción de Cuidado
+Alternativo. Se encarga del acompañamiento del niño, niña o adolescente en acogimiento y de
+la ﬁamilia que ejerce el cuidado transitorio. Participa en la reunión de matching convocada por
+la Unidad de Adopción Regional, cuyo objetivo es seleccionar la ﬁamilia adoptiva que mejor
+pueda responder a las necesidades del niño, niña o adolescente.
+
+Sus ﬁunciones especíﬁicas en el proceso de tránsito son:
+
+•
+Preparar técnicamente a la ﬁamilia de acogida para el proceso de transición: trabajar
+sobre el duelo, orientación sobre cómo acompañar al niño, niña o adolescente y
+planiﬁicación del proceso de despedida.
+
+•
+Elaborar los aportes al Plan de Enlace correspondientes a la historia vincular, rutinas,
+hábitos, señales de bienestar y alerta, y recomendaciones especíﬁicas para la ﬁamilia
+adoptiva.
+
+[Página 16]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+
+•
+Acompañar a la ﬁamilia de acogida en el proceso de desvinculación progresiva, relevando
+las ﬁortalezas del proceso y su contribución positiva al desarrollo del niño, niña o
+adolescente.
+
+•
+Extender las orientaciones directas a la ﬁamilia de acogida durante el proceso, con la
+ﬁinalidad de proporcionar la contención emocional necesaria dada la sensibilidad de los
+temas abordados.
+
+•
+Oﬁrecer espacios de escucha a la ﬁamilia de acogida ante dudas e inquietudes sobre el
+proceso de adopción, de modo de abordarlas y despejarlas en conjunto con la Unidad de
+Adopción.
+
+•
+Monitorear las señales del niño, niña o adolescente durante el proceso e inﬁormar
+oportunamente a la Unidad de Adopción Regional ante situaciones que requieran ajustes.
+
+◼ Proyecto de Cuidado Alternativo Residencial: Perteneciente a la línea de acción de Cuidado
+Alternativo. Cuando el niño, niña o adolescente proviene de un centro residencial, el equipo de
+dicha residencia cumple ﬁunciones equivalentes a las del Proyecto de Familia de Acogida
+Especializada en lo que respecta al conocimiento del niño o niña y a la gestión del proceso de
+despedida, con las particularidades que el contexto colectivo impone.
+
+Sus ﬁunciones especíﬁicas en el proceso de tránsito son:
+
+•
+Identiﬁicar con precisión a las personas de reﬁerencia signiﬁicativas para el niño, niña o
+adolescente dentro del centro y asegurar su participación activa en el Plan de Enlace y en el
+proceso de despedida.
+
+•
+Elaborar los aportes al Plan de Enlace correspondientes a la historia de vida en la residencia,
+los vínculos con proﬁesionales y pares, rutinas y señales de bienestar y alerta.
+
+•
+Planiﬁicar el proceso de despedida considerando el impacto en los demás niños, niñas y
+adolescentes que conviven en el centro residencial, quienes también experimentan una
+pérdida ante la partida de un par.
+
+•
+Acompañar al equipo proﬁesional en el manejo del duelo ante la separación, reconociendo
+las implicancias en el autocuidado y en la dinámica colectiva del centro.
+
+•
+Participar en la reunión de matching convocada por la Unidad de Adopción Regional
+y mantener comunicación continua con los demás equipos intervinientes.
+
+◼ Juzgado de Familia: Órgano jurisdiccional que resuelve la medida de protección; la declaración
+de susceptibilidad de adopción y la adopción deﬁinitiva. Aprueba la propuesta de ﬁamilia
+adoptiva y dicta la resolución que ﬁija la ﬁecha de la audiencia especial de cuidado personal del
+niño, niña o adolescente con ﬁines de adopción. Este hito es el que permite iniciar la
+programación temporal del enlace adoptivo.
+
+Los equipos intervinientes deben mantener comunicación constante con la Unidad de Adopción
+Regional, quien consolida y coordina las solicitudes ante el tribunal a través del/la abogado/a
+dependiente de esta Unidad El tribunal recibe inﬁormación actualizada sobre el Plan de Enlace
+y debe ser inﬁormado oportunamente cuando las condiciones del proceso requieren ajustes en
+los plazos establecidos.
+
+[Página 17]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+◼ Curador ad-litem: Proﬁesional abogado/a que asume la representación judicial del niño, niña o
+adolescente en su medida de protección y en los demás procesos judiciales relacionados. Vela
+por la protección y el pleno ejercicio de sus derechos. En el proceso de transición actúa como
+representante en instancias judiciales y puede integrarse a reuniones de análisis de casos con
+los equipos intervinientes, asegurando que se respeten los derechos del niño, niña o
+adolescente durante todo el proceso.
+
+b. Condiciones y rol de los equipos técnicos en los procesos de transición.
+
+El rol de los equipos proﬁesionales que intervienen en el proceso de transición es determinante, dado
+que se trata de un momento sensible y decisivo en la vida del niño, niña o adolescente y de las
+ﬁamilias involucradas.
+
+Para asegurar la calidad de la intervención especializada, se requiere que los equipos cuenten con
+un nivel de conocimiento o ﬁormación en materias de niñez y adolescencia vulnerada, tales como
+apego, regulación emocional, desarrollo y neurodesarrollo inﬁantil, enﬁoque de curso de vida,
+enﬁoque inﬁormado sobre el trauma, salud mental, derecho de ﬁamilia e inﬁancia, cuidado alternativo
+y adopción, que les permita abordar las transiciones según lo esperado. A esto se suman
+competencias personales e interpersonales: sensibilidad, ﬁlexibilidad, empatía y habilidades
+comunicativas.
+
+Los equipos deben desarrollar de manera permanente competencias para el trabajo intersectorial y
+para establecer vínculos colaborativos con las ﬁamilias y los demás intervinientes, en un ambiente
+de respeto mutuo que asegure que el interés superior del niño, niña o adolescente guíe el proceso
+en todo momento.
+
+En términos operativos, cada equipo realiza el abordaje y acompañamiento de manera individual
+con cada actor relevante —niño, niña o adolescente; ﬁamilia de acogida o equipo residencial; ﬁamilia
+adoptiva—, considerando su opinión en todas las etapas. En los casos de niños, niñas
+preﬁerentemente mayores de 3 años o adolescentes, participa el Programa PRI como responsable
+de la intervención terapéutica especializada en adopción. En regiones donde no exista esta oﬁerta,
+esta intervención corresponde al equipo del programa de cuidado alternativo, con orientación
+técnica de la Unidad de Adopción Regional.
+
+Los equipos deben ser capaces de identiﬁicar avances e inquietudes respecto del proceso y
+comunicar de manera oportuna cualquier consideración relevante que pueda requerir la
+convocatoria de una reunión extraordinaria de análisis. Esta reunión es convocada por la Unidad de
+Adopción Regional, con el ﬁin de establecer un plan de acción compartido.
+
+La reﬁlexión continua sobre el propio trabajo es parte del quehacer proﬁesional en estos procesos.
+Identiﬁicar ﬁortalezas y detectar preconceptos o sesgos inconscientes que puedan obstaculizar el
+proceso centrado en el interés superior del niño, niña o adolescente resulta indispensable. Los
+equipos deben desarrollar mecanismos de supervisión que permitan detectar y mitigar estos
+sesgos.
+
+Todo lo anterior requiere que los organismos responsables promuevan la estabilidad de los equipos
+proﬁesionales y oﬁrezcan apoyo continuo mediante ﬁormación periódica, supervisión especializada
+y acompañamiento técnico. En el caso de que se produzca un cambio de proﬁesional durante el
+proceso de transición, se debe realizar el correspondiente traspaso e inducción al proﬁesional que
+asuma el cargo, quien deberá ser presentado debidamente al niño, niña o adolescente y a las
+ﬁamilias participantes del proceso.
+
+[Página 18]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+c. Etapas, acciones esperadas e hitos fundamentales.
+
+El proceso de transición del niño, niña o adolescente hacia una ﬁamilia adoptiva se organiza en
+etapas que se desarrollan antes, durante y ﬁinalizado el proceso de transición. Cada etapa tiene
+objetivos especíﬁicos, acciones concretas con responsables deﬁinidos e hitos que permiten veriﬁicar
+si las condiciones están dadas para avanzar.
+
+El proceso no es estrictamente lineal ni sigue una secuencia rígida. Requiere ﬁlexibilidad para
+adaptarse a las respuestas emocionales, los ritmos de adaptación y las necesidades cambiantes
+del niño, niña o adolescente. Esto implica que puede ser necesario retroceder a etapas previas,
+extender o acortar determinadas ﬁases, o ajustar las acciones según lo que la evaluación continua
+del proceso indique como más pertinente. Todos estos ajustes deben ser consensuados entre los
+equipos intervinientes, poniéndose siempre en primer plano el interés superior del niño, niña o
+adolescente.
+
+Etapas antes de la transición.
+
+Etapa 1 - Planificación y coordinación.
+
+El liderazgo que ejerce la Unidad de Adopción regional es la base de esta etapa. Sin una
+coordinación eﬁectiva desde el inicio, el proceso de transición no puede desarrollarse con la
+calidad que el niño, niña o adolescente requiere.
+
+Reunión de articulación entre los intervinientes: Una vez que el Juzgado de Familia acepta la
+propuesta de ﬁamilia adoptiva para un niño, niña o adolescente susceptible de ser adoptado o
+declarado adoptable según la nueva Ley de Adopción, la Unidad de Adopción Regional convoca
+a una primera reunión de diálogo y diagnóstico preliminar entre los equipos proﬁesionales:
+Proyecto de Familia de Acogida Especializada o equipo residencial según corresponda, Unidad
+de Evaluación Formativa para la Adopción y el Acogimiento, Proyecto PRI y curador o curadora
+ad-litem.
+
+En esta reunión, una vez analizadas las características y necesidades del niño, niña o
+adolescente, la dinámica del acogimiento y las características de la ﬁamilia adoptiva, cada
+programa involucrado aporta su opinión sobre la transición proyectada, considerando:
+
+→ Objetivos del acompañamiento técnico a realizar con la ﬁamilia de acogida o equipo
+residencial y con la ﬁamilia adoptiva: su participación y disponibilidad para colaborar, su
+actitud respecto de la importancia de resguardar la historia y vínculos del niño, niña o
+adolescente, y los recursos y desaﬁíos que deben considerarse en la preparación.
+
+→ Valoración de los recursos y necesidades del niño, niña o adolescente: avances en su
+proceso terapéutico preadoptivo, aspectos pendientes, actitud hacia la adopción,
+principales inquietudes y capacidades para abordar la transición.
+
+→ Identiﬁicación de aspectos prácticos para la elaboración del Plan de Enlace: localización
+geográﬁica de cada ﬁamilia, disponibilidad temporal, cuidado de otros niños, niñas y
+adolescentes, entre otros.
+
+La reunión debe quedar registrada en acta ﬁirmada por todos los participantes, que incluya los
+temas discutidos, los principales acuerdos y los ﬁocos de acompañamiento que deben
+abordarse en el período de preparación. Esta acta es el insumo clave para la elaboración del
+Plan de Enlace.
+
+Elaboración del Plan de Enlace: La Unidad de Adopción Regional coordina la elaboración del
+Plan de Enlace en colaboración con todos los actores relevantes: equipos técnicos, ﬁamilia de
+
+[Página 19]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+acogida o personas signiﬁicativas del cuidado residencial, ﬁamilia adoptiva y, siempre que sea
+posible, el propio niño, niña o adolescente. Los aportes del Proyecto PRI, del Proyecto de Familia
+de Acogida Especializada o del equipo residencial y de lo recabado directamente por la Unidad
+de Adopción Regional son los insumos que dan ﬁorma al plan.
+
+La Unidad de Evaluación Formativa para la Adopción y el Acogimiento, en tanto responsable de
+la evaluación y ﬁormación de las ﬁamilias, debe participar activamente en la planiﬁicación de la
+transición, aportando el conocimiento integral de las características, recursos y necesidades de
+las ﬁamilias durante este proceso.
+
+Una vez elaborado, el Plan de Enlace se comparte con el niño, niña o adolescente y con las
+ﬁamilias, quienes pueden sugerir ajustes. Posteriormente se socializa con todos los equipos
+técnicos intervinientes y con el tribunal, para su conﬁirmación. Una vez aprobado por todos los
+actores —lo que se materializa con la ﬁirma en señal de acuerdo—, se distribuye el plan
+deﬁinitivo.
+
+El Plan de Enlace debe ser adaptable. Las circunstancias pueden cambiar y surgir necesidades
+no anticipadas; todas las partes deben sentir la ﬁacultad de proponer ajustes. Estos se revisan y
+acuerdan en consenso, asegurando que los pasos críticos no se omitan y que el interés superior
+del niño, niña o adolescente continúe siendo la prioridad. El detalle del contenido mínimo del
+Plan de Enlace se desarrolla en el apartado correspondiente de esta sección.
+
+Socialización del Plan de Enlace: Los plazos para la socialización del Plan de Enlace con todos
+los actores no deberían exceder una semana, optimizando la incorporación de ajustes. Cada
+equipo proﬁesional inﬁorma a su respectivo usuario los plazos, objetivos y actividades deﬁinidas
+en el plan, motivando su participación activa centrada en el bienestar del niño, niña o
+adolescente. Se deben levantar alertas oportunas a la Unidad de Adopción Regional en caso de
+existir posibles disconﬁormidades o riesgos potenciales.
+
+La Unidad de Adopción Regional es responsable de incorporar el Plan de Enlace en la causa de
+adopción a través del/la abogado/a de la Unidad de Adopción Regional, asegurando que esta
+inﬁormación se maneje con reserva y no se exponga en otras causas judiciales abiertas, en
+conﬁormidad con el artículo 28 de la Ley N°19.620 y el artículo 33 de su reglamento.
+
+Hitos de cierre de la Etapa 1: acta de reunión de articulación ﬁirmada por todos los
+participantes; Plan de Enlace elaborado, validado y ﬁirmado por todos los actores; Plan
+socializado con tribunal; ﬁamilia adoptiva y ﬁamilia de acogida o equipo residencial inﬁormados
+de su rol en la etapa siguiente.
+Esta ﬁase corresponde al periodo previo al inicio de los encuentros entre el niño, niña o
+adolescente y la ﬁamilia adoptiva. Su objetivo central es asegurar que todos los actores cuenten
+con la inﬁormación, la preparación y la coordinación necesarias para sostener el proceso de
+calidad.
+
+Etapas durante la Transición
+
+Etapa 2 - Preparación para la Transición.
+
+Esta etapa inicia una vez que la ﬁamilia seleccionada para concretar la adopción ha ﬁormalizado
+su consentimiento a la asignación, el Juzgado de Familia ha acogido la propuesta, y el Plan de
+Enlace está aprobado y socializado. Su objetivo es preparar a todos los actores para el período
+en que el niño, niña o adolescente se ﬁamiliarizará directamente con sus adoptantes.
+
+Preparación con el niño, niña o adolescente: El Proyecto PRI acompaña terapéuticamente al
+niño, niña o adolescente, acercándolo gradualmente a la ﬁamilia adoptiva y a los cambios que
+
+[Página 20]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+se avecinan. En regiones sin oﬁerta del PRI, esta intervención corresponde al equipo del proyecto
+de Familia de Acogida Especializada o Residencia, según corresponda, con orientación de la
+Unidad de Adopción Regional. Este acompañamiento debe activarse antes del primer encuentro
+presencial con los adoptantes, con independencia de la edad del niño, niña o adolescente,
+aunque el modo de abordar los objetivos varía según la etapa evolutiva.
+Los objetivos terapéuticos de esta preparación están descritos en la Resolución Exenta N°759
+de 2023 y en las Orientaciones Técnicas del Programa PRI. La duración estimada es de 2
+sesiones semanales durante 1 mes para niños preﬁerentemente mayores de 3 años.
+
+Preparación con las familias: Cada ﬁamilia es preparada y acompañada por su respectivo
+equipo: el Proyecto de Familia de Acogida Especializada o el equipo residencial con la ﬁamilia de
+acogida o persona signiﬁicativa de la residencia; la Unidad de Adopción Regional y el Proyecto
+PRI con la ﬁamilia adoptiva. Con ambas ﬁamilias se abordan objetivos transversales orientados a
+ﬁacilitar la transición positiva del niño, niña o adolescente, ﬁortalecer los aspectos identiﬁicados
+como áreas de mejora en la reunión de articulación, y desarrollar competencias de apoyo
+especíﬁicas para este proceso. La duración estimada como mínimo es de 2 sesiones por ﬁamilia.
+El lugar de cada sesión debe ajustarse al usuario: dependencias del Proyecto de Familia de
+Acogida Especializada o residencia, de la Unidad de Adopción Regional o del Proyecto PRI,
+priorizando un ambiente que ﬁavorezca la comodidad y seguridad emocional.
+
+Encuentros entre familias sin la presencia del niño, niña o adolescente: Se coordina como
+mínimo 2 encuentros presencial entre la ﬁamilia de acogida o la persona más signiﬁicativa de la
+residencia y la ﬁamilia adoptiva, sin la presencia del niño, niña o adolescente. Este encuentro,
+ﬁacilitado por los proﬁesionales, tiene como objetivo iniciar una relación de conﬁianza entre
+ambas partes.
+
+Durante el encuentro, la ﬁamilia de acogida o persona signiﬁicativa de la residencia comparte su
+experiencia en el acogimiento o cuidado, así como las características del niño, niña o
+adolescente. Los proﬁesionales destacan la importancia de este hito y la actitud colaborativa de
+ambas ﬁamilias o sistemas de cuidado. Se revisan también las acciones delineadas en el Plan
+de Enlace. Al ﬁinalizar, se incentiva la colaboración para preparar la siguiente instancia.
+Este encuentro debe complementarse con llamadas teleﬁónicas, correos electrónicos, videos y
+ﬁotograﬁías. Aunque puede haber un deseo comprensible de avanzar rápidamente, el apoyo
+continuo de los proﬁesionales en esta ﬁase instala una base sólida para el bienestar ﬁuturo del
+niño, niña o adolescente,
+
+La Unidad de Evaluación Formativa para la Adopción y el Acogimiento puede contribuir
+activamente en la preparación de las ﬁamilias durante esta etapa, dado el vínculo establecido
+durante el proceso ﬁormativo y el conocimiento de sus características y necesidades, siempre
+en coordinación con la Unidad de Adopción Regional que lidera el proceso y conﬁorme a la
+articulación que lo ﬁundamenta.
+
+Hito de cierre de la Etapa 2: el Proyecto PRI valida que el niño, niña o adolescente está listo
+para su primer encuentro presencial con los adoptantes. Sin esta validación, no se inicia la Etapa
+3.
+
+Etapa 3 - Proceso de Transición.
+
+Se reﬁiere al período que transcurre desde el primer encuentro presencial del niño, niña o
+adolescente con la ﬁamilia adoptiva, hasta que se establece la convivencia permanente en el
+domicilio de los adoptantes, egresando del programa de cuidado alternativo.
+
+Primer encuentro presencial: Se organiza considerando las necesidades de anticipación,
+predictibilidad y participación del niño, niña o adolescente, permitiéndole intervenir en detalles
+
+[Página 21]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+como los alimentos, la decoración u otro aspecto del encuentro. Debe realizarse en un lugar
+ﬁamiliar y cómodo: preﬁerentemente en el domicilio de la ﬁamilia de acogida si está de acuerdo,
+en un espacio especial de la residencia que garantice la intimidad necesaria, o en las
+dependencias del Proyecto PRI cuando este se ha constituido en un lugar seguro para el niño,
+niña o adolescente.
+
+Los adoptantes se presentan por su nombre de pila. No se utilizan términos como "mamá" o
+"papá", ya que estas palabras deben ser el resultado de una construcción que se desarrollará a
+lo largo del tiempo y que elige el propio niño, niña o adolescente. En todo momento se valida su
+trayectoria vincular y relacional, respetando a quienes él o ella identiﬁica como personas de
+cuidado y protección.
+
+La duración del primer encuentro se proyecta como mínimo 1 hora. El criterio proﬁesional, junto
+con la consulta a las ﬁamilias, determina si debe concluirse antes o extenderse. La presencia de
+los equipos de la Unidad de Adopción Regional, el Proyecto PRI y el Proyecto de Familia de
+Acogida Especializada o residencia es necesaria en este encuentro. La ﬁamilia de acogida o el
+equipo residencial cumplen un rol ﬁacilitador, cediendo espacio progresivamente para que la
+ﬁamilia adoptiva pueda participar y vincularse. Los proﬁesionales ﬁacilitan la dinámica natural del
+encuentro sin interﬁerir innecesariamente.
+
+Visitas en el hogar de la familia de acogida o en la residencia (sin asumir tareas de cuidado):
+Después del primer encuentro, los adoptantes visitan el domicilio de la ﬁamilia de acogida o la
+residencia. Estas visitas están destinadas principalmente al conocimiento del mundo del niño,
+niña o adolescente, la observación y el juego. La ﬁamilia de acogida o la persona signiﬁicativa de
+la residencia sigue siendo el principal soporte y la base segura del niño, niña o adolescente,
+proporcionando consuelo y contención en momentos de estrés. Los adoptantes observan las
+tareas de cuidado y participan en actividades como jugar, leer cuentos o realizar salidas locales
+sencillas.
+
+Asunción gradual de tareas de cuidado en el hogar de la familia de acogida:Establecida la
+relación inicial, se avanza a visitas donde la ﬁamilia adoptiva comienza a asumir tareas de
+cuidado en casa de la ﬁamilia de acogida. Se planiﬁican actividades que les permitan participar
+activamente, como alimentar al niño, niña o adolescente o establecer rutinas al acostarse. La
+ﬁamilia de acogida o persona signiﬁicativa de la residencia comparte su conocimiento práctico
+sobre cómo interpretar y responder a las señales del niño, niña o adolescente.
+
+Encuentros progresivos en el hogar adoptivo: Previo a estos encuentros, los equipos
+proﬁesionales trabajan con ambas ﬁamilias para acordar colaborativamente el lugar, la
+modalidad y el ritmo de las visitas, considerando las necesidades del niño, niña o adolescente
+y el rol ﬁacilitador de la ﬁamilia de acogida o equipo residencial. Estos encuentros comienzan
+acompañados de la ﬁamilia de acogida o persona signiﬁicativa de la residencia, cuya presencia
+ﬁísica se reduce gradualmente mientras se mantiene el apoyo emocional. A medida que los
+encuentros en el domicilio de los adoptantes progresan, se extiende el tiempo de permanencia
+del niño, niña o adolescente, evaluando la posibilidad de iniciar pernoctas comenzando con
+estancias cortas.
+
+No se recomienda iniciar pernoctas hasta el comienzo de la convivencia ﬁormal o tras la
+incrementación gradual de tiempos de permanencia. La decisión sobre el momento adecuado
+para iniciar las pernoctas y la convivencia cotidiana se toma junto al niño, niña o adolescente —
+o a partir de indicadores observados cuando sea muy pequeño—, con especial protagonismo
+del Proyecto PRI.
+Tiempos y ajustes del proceso: El tiempo total de esta etapa puede tomar entre 2 y 4 semanas
+desde el primer encuentro, pudiendo extenderse en ﬁunción de las necesidades e interés
+superior del niño, niña o adolescente. No obstante, si la transición se prolonga excesivamente,
+
+[Página 22]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+puede convertirse en un ﬁactor de riesgo que diﬁiculte la integración eﬁectiva. En ese caso, los
+equipos que participan en el proceso deben conﬁormar una reunión técnica y tomar decisiones
+colectivas.
+En niños y niñas de primera y segunda inﬁancia se recomiendan contactos intensivos y sin
+interrupciones. En adolescentes y en niños y niñas que han permanecido períodos extensos en
+la ﬁamilia de acogida o residencia, la relación debe establecerse de ﬁorma gradual, pudiendo ser
+necesarios períodos de pausa o reﬁlexión según la evolución del proceso.
+
+Los tiempos planiﬁicados pueden ajustarse en ﬁunción de la edad, el tiempo de permanencia en
+la ﬁamilia de acogida o residencia, la relación establecida y la situación y necesidades
+especíﬁicas del niño, niña o adolescente. Se recomienda que el primer contacto con la ﬁamilia
+adoptiva sea breve —máximo un par de horas— y enﬁocado en conocerse y jugar.
+
+Hito de cierre de la Etapa 3: convivencia permanente del niño, niña o adolescente en el hogar
+adoptivo; egreso del programa de cuidado alternativo; proceso de despedida con la ﬁamilia de
+acogida o equipo residencial realizado y documentado.
+
+Después de la Transición
+
+Etapa 4 - Acompañamiento post adoptivo.
+
+Una vez incorporado el niño, niña o adolescente al hogar de la ﬁamilia adoptiva, el
+acompañamiento continúa a través del proceso post adoptivo realizado por la Unidad de
+Adopción Regional, con una duración de 2 años. Este acompañamiento promueve enﬁoques de
+crianza de base segura y respetuosos de la historia vincular del niño, niña o adolescente, así
+como la escucha atenta de sus necesidades y deseos.
+
+Una vez iniciado el proceso de integración del niño, niña o adolescente a su ﬁamilia adoptiva, las
+decisiones respecto de la continuidad, ﬁrecuencia, modalidad y oportunidad del contacto con la
+ﬁamilia de acogida o el equipo residencial, deberán responder a una evaluación individualizada
+que considere el interés superior del niño, niña o adolescente, la historia y los vínculos
+construidos, sus necesidades emocionales, el proceso de integración a la nueva ﬁamilia y su
+opinión, de acuerdo con su edad y nivel de madurez. En este contexto, es recomendable
+deﬁinir estrategias progresivas y ﬁlexibles que ﬁavorezcan simultáneamente la integración a la
+ﬁamilia adoptiva y la continuidad de aquellos vínculos signiﬁicativos cuya mantención
+contribuya a su bienestar. Estas estrategias podrán considerar, según las características de
+cada caso, contactos teleﬁónicos, videollamadas, intercambio de inﬁormación entre las ﬁamilias
+o encuentros presenciales planiﬁicados, resguardando que su implementación responda
+permanentemente a la evolución del proceso de transición y a las necesidades del niño, niña o
+adolescente.
+
+La apertura a contactos post adoptivos debe abordarse separadamente con cada ﬁamilia
+durante el proceso de transición. En caso de una actitud ﬁavorable, esta inﬁormación debe
+entregarse a la Unidad de Adopción Regional, para que evalúe su conveniencia para el niño, niña
+o adolescente en coordinación con el Proyecto PRI y la plantee al Juzgado de Familia,
+elaborando en su momento un plan de contactos voluntarios post adoptivos. Si bien los
+contactos post adoptivos no están regulados en la legislación adoptiva vigente, la Ley N°21.760
+los contempla, siendo relevante que la ﬁamilia adoptiva reﬁlexione sobre su apertura al contacto,
+centrada en el interés superior del niño, niña o adolescente.
+
+Es necesario también acompañar a la ﬁamilia de acogida o al equipo residencial en los
+sentimientos asociados a la separación del niño, niña o adolescente, y evaluar el momento
+adecuado en que la ﬁamilia de acogida esté disponible ﬁísica y emocionalmente para recibir a un
+nuevo niño, niña o adolescente. En el marco del componente de post-acogimiento de los
+
+[Página 23]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+programas de ﬁamilia de acogida y de la Unidad de Evaluación Formativa para la Adopción y el
+Acogimiento, se deben generar momentos reﬁlexivos que consideren los ﬁactores que ﬁacilitan
+un tránsito respetuoso y los que pueden obstaculizarlo.
+
+d. Acompañamiento a los actores específicos.
+
+A continuación, se detallan las acciones de acompañamiento técnico que cada equipo implementa
+con cada actor del proceso de transición: el niño, niña o adolescente; la ﬁamilia de acogida o
+persona signiﬁicativa de la residencia; y la ﬁamilia adoptiva. Las acciones se organizan conﬁorme a
+la temporalidad del proceso: antes, durante y después de la transición.
+
+◼ Intervención con el niño, niña o adolescente:
+
+El niño, niña o adolescente es el centro del proceso de transición. Antes de la adopción, el Proyecto
+de Familia de Acogida Especializada o la residencia ha monitoreado su bienestar en el contexto de
+cuidado, mientras el Proyecto PRI le ha oﬁrecido apoyo terapéutico preadoptivo desde su
+declaración de adoptabilidad, continuando durante la trayectoria adoptiva. Si no existe oﬁerta del
+PRI en el territorio, la preparación corresponde al equipo del programa de cuidado alternativo con
+asesoría de la Unidad de Adopción Regional.
+
+Antes de la transición – preparación: El proceso de preparación inicia desde que la ﬁamilia
+seleccionada ha ﬁormalizado su consentimiento a la asignación y el Juzgado de Familia ha acogido
+la propuesta. Su activación es necesaria antes del primer encuentro presencial con los adoptantes,
+para niños, niñas y adolescentes de cualquier edad, aunque el modo de abordar los objetivos varía
+según la etapa evolutiva.
+
+La preparación implica: oﬁrecer inﬁormación clara y concreta sobre el proceso que vivirá el niño, niña
+o adolescente; despejar dudas y temores; ayudarle a comprender las diﬁerencias entre un sistema
+de cuidado transitorio y uno deﬁinitivo; ﬁamiliarizarlo gradualmente con sus adoptantes a través de
+álbum de ﬁotos o videos personalizados; y darle herramientas para explicar a su círculo cercano el
+proceso que transita.
+
+En este proceso se instala el concepto de continuidad y multipertenencia: la despedida con la
+ﬁamilia de acogida o personas signiﬁicativas de la residencia no signiﬁica una pérdida, sino sumar
+aﬁectos y vínculos que acompañarán al niño, niña o adolescente en adelante. El uso del libro de vida
+es una herramienta central para este trabajo.
+
+En niños y niñas menores de 4 años, las verbalizaciones que la ﬁamilia de acogida o el equipo
+residencial realice desde el aﬁecto seguro, alentando los nuevos vínculos que se ﬁormarán, son un
+aspecto clave en la preparación. El Proyecto PRI debe orientar las estrategias de abordaje y las
+herramientas ajustadas a la edad y el curso de vida.
+
+Para niños, niñas mayores de 4 años y adolescentes, la preparación es consciente y adaptada a sus
+recursos cognitivos y verbales. Desde que se les inﬁorma de la existencia de una nueva ﬁamilia, no
+debiera transcurrir más de 1 mes hasta el primer encuentro presencial. Durante la preparación, se
+trabaja la claridad y la transparencia en la inﬁormación, la escucha de sus necesidades e
+inquietudes, la explicación de la diﬁerencia entre el acogimiento o la residencia y la adopción, y la
+transmisión de que el cambio no signiﬁica reemplazar ni despedirse para siempre, sino sumar
+aﬁectos. Se le ayuda a anticipar las implicancias del proceso, qué emociones podría sentir y quiénes
+le acompañarán.
+
+Durante la transición: Iniciada la transición eﬁectiva, el paso de un sistema de cuidado a otro debe
+ser vivido de manera progresiva y cuidadosa de los ritmos del niño, niña o adolescente, manteniendo
+hábitos, rutinas y estímulos, incluidos objetos o aspectos ﬁamiliares. Los contactos iniciales pueden
+
+[Página 24]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+incluir intercambios en la vivienda de la ﬁamilia de acogida o en la residencia, lo que permite al niño,
+niña o adolescente explorar y vincularse con mayor ﬁacilidad.
+
+Al Proyecto PRI le corresponde monitorear cuidadosamente el avance durante la transición,
+realizando los ajustes necesarios y manteniendo un ﬁlujo de inﬁormación adecuado con los demás
+equipos. Su papel en brindar apoyo al niño, niña o adolescente para navegar experiencias
+emocionalmente desaﬁiantes —conﬁlictos de lealtad, diﬁicultad inicial en la comunicación con las
+nuevas personas— es indispensable.
+
+Los indicadores para avanzar hacia la convivencia permanente en niños, niñas menores de 3 años
+incluyen: ritmos regulares de alimentación y sueño con la nueva ﬁamilia, capacidad de consolarse o
+regularse emocionalmente, posibilidad de conciliar el sueño, ﬁlujo alto de vocalizaciones y sonrisas,
+y apertura a las actividades de cuidado e higiene por parte de los adoptantes. Estos indicadores son
+un proceso que puede tomar tiempo y que requiere acompañamiento.
+
+La despedida debe ser consciente y, por tanto, la separación ﬁísica deﬁinitiva del entorno que acogió
+al niño, niña o adolescente debe anticiparse y ritualizarse. Estos rituales son momentos que dan
+sentido a la transición y pueden adoptar diversas ﬁormas: una celebración conjunta entre ambas
+ﬁamilias, espacios para despedirse de entornos y personas signiﬁicativas, un álbum ﬁotográﬁico o
+caja de recuerdos, intercambio de cartas o mensajes, y objetos transicionales que el niño, niña o
+adolescente elija llevar consigo. Todos los rituales deben planiﬁicarse colaborativamente entre los
+equipos, la ﬁamilia de acogida o personas signiﬁicativas y la ﬁamilia adoptiva, considerando siempre
+la voz y la preﬁerencia del niño, niña o adolescente.
+
+Si el niño, niña o adolescente está en edad escolar, se debe evaluar la conveniencia de esperar al
+término del año académico, a un período vacacional, o mantenerlo en el mismo establecimiento
+hasta el cierre del año escolar, permitiendo que pueda despedirse de su entorno social.
+
+◼ Intervención con Familia de Acogida y/o persona significativa de la residencia:
+
+La ﬁamilia de acogida debe ser acompañada técnicamente por el Proyecto de Familia de Acogida
+Especializada. En el caso de niños, niñas o adolescentes en residencia, el acompañamiento a la
+persona signiﬁicativa deber ser realizado por el equipo del proyecto residencial.
+
+Antes de la transición – preparación: La preparación de la ﬁamilia de acogida para el proceso de
+transición debe abordarse desde el momento de su postulación o, en su deﬁecto, desde el momento
+de espera activa, subrayando la transitoriedad de la medida de acogimiento mientras se espera una
+alternativa ﬁamiliar deﬁinitiva.
+
+En el contexto del Plan de Enlace, el abordaje con la ﬁamilia de acogida implica reﬁlexionar sobre el
+signiﬁicado del cambio, sus implicancias para el niño, niña o adolescente y qué puede esperarse que
+experimente. En ello la ﬁamilia de acogida aprende a identiﬁicar, expresar y abordar sus emociones
+con apoyo proﬁesional. Se entregan orientaciones básicas para que pueda apoyar el proceso
+centrado en el bienestar del niño, niña o adolescente: identiﬁicar sus necesidades emocionales,
+prepararse para responder a sus inquietudes y colaborar estrechamente con los equipos
+intervinientes.
+
+El acompañamiento proﬁesional se enﬁoca en reconocer el vínculo proﬁundo que se ha desarrollado
+con el niño, niña o adolescente, en transmitir y reconocer la relevancia del acogimiento en su
+desarrollo y bienestar, y en acompañar a la ﬁamilia de acogida a expresar y elaborar sus emociones
+—incluida la tristeza o ambivalencia— sin que estas aﬁecten su capacidad de contención y apoyo
+hacia el niño, niña o adolescente durante la transición.
+
+[Página 25]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+Durante la transición: La ﬁamilia de acogida o la persona signiﬁicativa de la residencia constituye
+una base segura para el niño, niña o adolescente y, al mismo tiempo, desempeña un rol activo en la
+transﬁerencia progresiva del vínculo hacia la ﬁamilia adoptiva. Ambos roles deben ejercerse de
+manera simultánea y coordinada, ﬁavoreciendo que el niño, niña o adolescente pueda construir una
+nueva relación de apego sin experimentar necesariamente, que ello implica renunciar a los vínculos
+signiﬁicativos previamente establecidos.
+
+El acompañamiento durante el proceso de transición apunta a promover expectativas realistas
+respecto del proceso adoptivo; anticipar y preparar a la ﬁamilia respecto de los distintos pasos de la
+transición; contener y elaborar los sentimientos, temores y ambivalencias que puedan surgir;
+ﬁavorecer una colaboración activa con la ﬁamilia adoptiva en el establecimiento progresivo del
+vínculo; y promover una comunicación abierta, respetuosa y centrada en las necesidades del niño,
+niña o adolescente.
+
+Asimismo, es relevante que la ﬁamilia de acogida o la persona signiﬁicativa de la residencia
+transmita, de manera verbal o mediante sus acciones (implícitamente), al niño, niña o adolescente
+que cuenta con su permiso emocional para conocer y construir un vínculo con su ﬁamilia adoptiva,
+sin sentir que debe elegir entre ambas ﬁamilias o experimentar conﬁlictos de lealtad. Del mismo
+modo, colabora en resguardar la continuidad de su historia de vida del niño, niña o adolescente,
+mediante la co-construcción del Libro de Vida, en conjunto con el Proyecto PRI cuando este exista
+en la región o, directamente con el equipo del programa de cuidado alternativo correspondiente,
+según las orientaciones entregadas por la Unidad Regional de Adopción Regional.
+
+Cuando existan hermanos en la ﬁamilia de acogida, también será necesario incorporar sus
+necesidades emocionales dentro del proceso de acompañamiento, generando espacios para que
+puedan comprender la transición, expresar sus emociones y elaborar el cambio que implica la
+adopción del niño, niña o adolescente.
+
+Después de la transición: El equipo del Proyecto de Familia de Acogida Especializada acompaña a
+la ﬁamilia de acogida en la elaboración de las emociones asociadas al término del cuidado del niño,
+niña o adolescente, reconociendo que este proceso puede implicar experiencias de pérdida, duelo,
+satisﬁacción y ambivalencia. Para ello, ﬁavorece la identiﬁicación y ﬁortalecimiento de redes de
+apoyo, promueve espacios de contención y autocuidado, ﬁacilita el intercambio de experiencias con
+otras ﬁamilias de acogida y desarrolla intervenciones orientadas a ﬁortalecer sus recursos
+personales y ﬁamiliares. Asimismo, evalúa conjuntamente con la ﬁamilia el momento en que esta se
+encuentre ﬁísica y emocionalmente disponible para asumir el cuidado de un nuevo niño, niña o
+adolescente.
+En aquellos casos en que la ﬁamilia de acogida maniﬁieste disposición para mantener contacto
+posterior con el niño, niña o adolescente, el equipo acompañará del proyecto Familia de Acogida
+Especializada considerando el interés superior del niño niña y adolescente, las necesidades del
+proceso de integración adoptiva y los acuerdos establecidos. En este contexto, apoyará a la ﬁamilia
+de acogida para que dicho contacto se desarrolle respetando los tiempos, espacios y vínculos que
+la ﬁamilia adoptiva vaya construyendo, ﬁavoreciendo una relación colaborativa entre los adultos y
+resguardando el bienestar del niño, niña o adolescente.
+
+◼ Intervención con familia adoptiva:
+
+La ﬁamilia adoptiva es acompañada principalmente por la Unidad de Adopción Regional en conjunto
+con la Unidad de Evaluación Formativa para la Adopción y el Acogimiento —tanto en la trayectoria
+de evaluación-ﬁormación previa a la adopción como durante y post integración del niño, niña o
+adolescente—, sumándose en el tramo de integración el Proyecto PRI en las regiones donde exista
+esta oﬁerta. La Unidad de Evaluación Formativa para la Adopción y el Acogimiento está a cargo del
+proceso de evaluación y ﬁormación, mientras la Unidad de Adopción asume el proceso desde la
+
+[Página 26]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+búsqueda de ﬁamilia, la ﬁormación especíﬁica para las necesidades particulares del niño, niña o
+adolescente asignado, la integración ﬁamiliar inicial y la post adopción.
+
+Antes de la transición: La preparación de la ﬁamilia adoptiva implica proﬁundizar sobre el
+signiﬁicado y las implicancias del proceso de tránsito desde el acogimiento ﬁamiliar o residencial
+hacia la adopción; la signiﬁicancia en la vida del niño, niña o adolescente de parentalidades
+sucesivas; el rol que cumple la ﬁamilia de acogida dentro del sistema de cuidado alternativo y la
+importancia que puede tener para el niño, niña o adolescente; los sentimientos que pueden
+experimentar el niño o niña, la ﬁamilia de acogida o equipo residencial y la propia ﬁamilia adoptiva
+durante el proceso; cómo construir relaciones de conﬁianza con la ﬁamilia de acogida que beneﬁicien
+al niño, niña o adolescente; y las orientaciones básicas para acompañar, desde su rol, un proceso
+centrado en el niño, niña o adolescente.
+
+Antes del primer encuentro presencial con el niño, niña o adolescente, la ﬁamilia adoptiva recibe una
+preparación especíﬁica de parte de la Unidad de Adopción Regional y del Proyecto PRI, centrada en
+las necesidades particulares del niño, niña o adolescente —especialmente las relacionadas con
+aspectos vinculares y aﬁectivos—, lo que le permite anticipar posibles escenarios y responder de
+manera apropiada a ellos. Esta preparación, a diﬁerencia de la etapa preadoptiva de carácter
+genérico, es especíﬁica en relación a las particularidades del niño, niña o adolescente que
+adoptarán.
+
+La ﬁamilia adoptiva participará además en una reunión inicial con proﬁesionales de la Unidad de
+Adopción Regional, el Proyecto PRI y el Proyecto de Familia de Acogida Especializada o la residencia,
+para revisar antecedentes relevantes del niño, niña o adolescente, aclarar dudas y recibir
+inﬁormación práctica sobre su rutina diaria, alimentación y cuidados. En esta instancia se
+transmiten detalles sobre la historia del niño, niña o adolescente y la calidad y duración de los
+vínculos establecidos.
+
+Como instrumento de apoyo se solicita a la ﬁamilia adoptiva preparar un álbum de ﬁotos
+personalizado y/o pequeños videos, para ser utilizados en el proceso de preparación del niño, niña
+o adolescente.
+
+Durante la transición: El acompañamiento a la ﬁamilia adoptiva durante la transición busca
+adecuar sus expectativas a las características y necesidades del niño, niña o adolescente concreto;
+clariﬁicar y abordar sus sentimientos, temores e inseguridades; adaptar sus costumbres y rutinas a
+las necesidades del nuevo miembro; disponerse al establecimiento progresivo de lazos aﬁectivos; y
+adquirir habilidades para la lectura adecuada de sus señales por parte del niño, niña o adolescente.
+También busca promover una actitud de apertura para conocer, valorar y trabajar colaborativamente
+junto a la ﬁamilia de acogida o al equipo residencial.
+
+El equipo que prepara a la ﬁamilia adoptiva les ayuda a mentalizar al niño, niña o adolescente,
+empatizando con sus sentimientos y emociones diversas e incluso contradictorias: alegría y
+esperanza, temor e incertidumbre ante lo desconocido, tristeza por la separación, conﬁlictos de
+lealtad. En esto es relevante que la ﬁamilia adoptiva comprenda el rol, la experiencia y el vínculo que
+la ﬁamilia de acogida pudo haber construido con el niño, niña o adolescente, especialmente cuando
+el acogimiento se prolongó más de lo esperado.
+
+Otro elemento que se aborda con la ﬁamilia adoptiva es la importancia de propiciar una integración
+gradual y ﬁlexible, adaptada al ritmo y necesidades del niño, niña o adolescente. En ello se les
+orienta respecto del Libro de Vida como herramienta para honrar y ﬁortalecer la historia e identidad
+del niño, niña o adolescente, y sobre cómo explicarle el proceso de transición incorporando
+elementos de continuidad sensorial y material.
+
+[Página 27]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+El equipo encargado del acompañamiento a la ﬁamilia adoptiva debe evaluar diariamente cómo
+evoluciona el acercamiento, recogiendo sus inquietudes y entregando la asesoría que corresponda,
+especialmente sobre cómo manejar signos de ansiedad e incertidumbre en el niño, niña o
+adolescente.
+
+Después de la transición: El acompañamiento post-adoptivo realizado por la Unidad de Adopción
+Regional posterior a la integración ﬁamiliar, por el tiempo que dispone la normativa técnica, busca
+ﬁortalecer el proceso de adaptación y consolidación de los vínculos ﬁamiliares. En este contexto, se
+promueve la valoración, el respeto y la integración de la historia de vida del niño, niña o adolescente,
+orientando a la ﬁamilia adoptiva para que reconozca y responda de manera sensible a las
+necesidades emocionales que puedan surgir en relación con su la ﬁamilia de acogida, persona
+signiﬁicativa durante cuidado residencial u otros vínculos relevantes. Asimismo, se acompaña a la
+ﬁamilia a abordar las eventuales necesidades del niño, niña o adolescente de mantener o retomar
+contacto con dichas personas, siempre que ello responda a su interés superior y contribuya a su
+bienestar.
+
+Lo desarrollado en el presente documento viene a ﬁortalecer la relevancia de transiciones
+respetuosas para los niños, niñas y adolescentes en protección especializada desde el cuidado
+alternativo – ﬁamiliar o residencial- hacia la adopción como alternativa ﬁamiliar permanente y estable
+en la restitución del derecho a vivir en ﬁamilia, entregando las consideraciones y orientaciones
+técnicas para su realización, con el propósito que se implemente como una práctica habitual en los
+procesos de transición de cuidados, reconociendo a estos como procesos sensibles y
+determinantes en la vida de cada niño, niña y adolescente, que solo pueden llevarse a cabo con
+éxito mediante la participación activa, la coordinación y el compromiso de todos los equipos
+involucrados, así como de las actuales y ﬁuturas personas de cuidado o ﬁamilias, con el objetivo de
+asegurar su bienestar superior reconociendo en ello la necesidad de ﬁacilitar su llegada a una nueva
+ﬁamilia deﬁinitiva, y de reconocer y valorar a quienes han sido parte de su historia y de sus vínculos
+signiﬁicativos. De este modo, las transiciones se transﬁorman en un camino respetuoso, reparador y
+esperanzador, que honra la trayectoria de cada niño, niña y adolescente y ﬁortalece su derecho a
+crecer en un entorno protector, estable y aﬁectuoso.
+VI. Referencias
+
+▪
+Blanco, M. (2011). El enﬁoque del curso de vida: orígenes y desarrollo. Revista Latinoamericana
+de Población, (5), 8, 5-31.
+▪
+Boswell, S., & Cudmore, L. (2017). Understanding the ‘blind spot’ when children move ﬁrom
+ﬁoster care into adoption, Journal oﬁ Child Psychotherapy, 43(2), 243-257.
+▪
+Bowlby, J. (1980). Apego y pérdida. 3. Pérdida, tristeza y depresión. Nueva York: Basic Books.
+▪
+CORA-ASEAF (2021). Protocolo de transición de acogimiento ﬁamiliar o residencial a adopción
+para niñas, niños y adolescentes. España.
+▪
+Dirección General de Inﬁancia, Consejería de Igualdad, Políticas Sociales y Conciliación (2021).
+Protocolo de Acoplamiento en acogimiento ﬁamiliar y guarda con ﬁines de adopción. Sevilla –
+España.
+▪
+Elder, G. y Shanahan, M. (2007). The liﬁe course and human development. Chapter 12 en Richard
+Lerner (ed.), Handbook oﬁ Child Psychology, I, Nueva Jersey.
+▪
+Lanyado, M. (2003). The Emotional Tasks oﬁ Moving ﬁrom Fostering to Adoption: Transitions,
+Attachment, Separation and Loss. Clinical Child Psychology and Psychiatry 8(3): 337-349.
+▪
+Lara, E.; Martínez, C.; Pandolﬁi, M.; Penroz, K. y Díaz, P. (2000). Resiliencia: La esencia humana
+de
+la
+transﬁormación
+ﬁrente
+a
+la
+adversidad.
+Recuperado
+de:
+http://www.udec.cl/clbustos/apsique/deli/resiliencia.htm
+
+[Página 28]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+▪
+Levenson, J. (2017). Trauma-Inﬁormed Social Work Practice. Revista Social Work, 62 (2) 105–113.
+Recuperado de: https://academic.oup.com/sw/article/62/2/105/2937786
+▪
+Ministerio de Justicia, República Argentina (2024). El acompañamiento proﬁesional durante el
+período de vinculación.
+▪
+Neil, E., Beek, M., & Schoﬁield, G. (2020). Moving to adoption: a practice development project:
+Research Brieﬁing. Centre ﬁor Research on Children and Families, UEA.
+▪
+Neil, E., Beek, M., & Schoﬁield, G. (2020). The UEA Moving to Adoption model: An implementation
+guide ﬁor adoption managers. Centre ﬁor Research on Children and Families, UEA.
+▪
+Neil, E., Beek, M., & Schoﬁield, G. (2020). The UEA Moving to Adoption Model: A guide ﬁor
+adoption social workers, ﬁostering social workers and children’s social workers. Centre ﬁor
+Research on Children and Families, UEA.
+▪
+Centre ﬁor Research on Children and Families, UEA. (2021) Key principles ﬁor ﬁoster carers and
+adopters who are helping a child to move to adoption
+▪
+Palacios, J. (2019). Ponencia III Seminario Internacional del Acogimiento Familiar. Ciudad de
+Campinas, Brasil.
+▪
+Salvo, I. (2025). Yendo del limbo al puente: Liminalidad, emocionalidad y transiciones en la
+experiencia de acogimiento ﬁamiliar. Presentación Seminario Internacional “Cada paso
+importa: Construyendo transiciones respetuosas en los procesos de cuidado alternativo y
+deﬁinitivo”, 28 de agosto de 2025.
+▪
+Salvo, I. & y Robinson. C. (2022). Caminando hacia la adopción. Orientaciones para apoyar las
+transiciones y contactos entre ﬁamilias de acogida externas y ﬁamilias adoptivas. Versión para
+Familias
+de
+Acogida.
+Santiago
+de
+Chile:
+TransﬁormAdopción.
+Recuperado
+de:
+https://transﬁormadopcion.com/guias-manuales-2/
+▪
+Salvo, I. & y Robinson. C. (2022). Caminando hacia la adopción. Orientaciones para apoyar las
+transiciones y contactos entre ﬁamilias de acogida externas y ﬁamilias adoptivas. Versión para
+Familias
+Adoptivas.
+Santiago
+de
+Chile:
+TransﬁormAdopción.
+Recuperado
+de:
+https://transﬁormadopcion.com/guias-manuales-2/
+▪
+Salvo, I. & y Robinson. C. (2022). Caminando hacia la adopción. Guía para Niños, Niñas y
+Adolescentes.
+Santiago
+de
+Chile:
+TransﬁormAdopción.
+Recuperado
+de:
+https://transﬁormadopcion.com/guias-manuales-2/
+▪
+SAMHSA (2014). Concept oﬁ Trauma and Guidance ﬁor a Trauma-Inﬁormed Approach.
+Recuperado de: https://ncsacw.acﬁ.hhs.gov/userﬁiles/ﬁiles/SAMHSA_Trauma.pdﬁ
+▪
+Selwyn, J.; Dinithi, W. & Meakings, S. (2014). Beyond the adoption order: Challenges,
+interventions and adoption disruption Research report.
+▪
+Sepúlveda, L. (2010). Las trayectorias de vida y el análisis de curso de vida como ﬁuentes de
+conocimiento y orientación de políticas sociales”. Revista Perspectivas 21, 27-53.
+▪
+Vitriol (2020). Cuidado Inﬁormado En Trauma: Un Modelo Emergente Para El Abordaje Del
+Subtipo Depresivo Con Historia De Adversidad Inﬁantil. Revista Chilena de Neuro Psiquiatría, 58
+(4), 348-362. Recuperado de: https://www.scielo.cl/pdﬁ/rchnp/v58n4/0717-9227-rchnp-58-040348.pdﬁ
+▪
+Whittaker, J., Holmes, L., Del Valle, J, Ainsworth, F., Andreassen, T., Anglin, J., y Zeira, A. (2017).
+Atención residencial terapéutica para niños y jóvenes: declaración de consenso del Grupo de
+Trabajo Internacional sobre Atención Residencial Terapéutica. Psicothema, 29 (3), 289-298.
+Recuperado de: https://www.psicothema.com/pdﬁ/4396.pdﬁ
+
+[Página 29]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+ANEXO
+Este Anexo se presenta un instrumento técnico que ﬁacilitará la estructuración del Plan de Enlace,
+asegurando aplicar estándares mínimos establecidos en el procedimiento.
+
+Plan de Enlace
+Acto administrativo del proceso de transición desde Familia de Acogida o Residencia a Familia
+Adoptiva.
+
+Fecha Elaboración Plan de enlace
+
+Profesionales participantes de
+Unidad de Adopción (lidera Plan)
+
+Profesionales participantes de
+Programa FAE o Residencia
+
+Profesionales participantes de
+Programa PRI
+
+Curador/a Ad Litem y/o Unidad
+Jurídica
+
+1. Información del lactante, niño, niña o adolescente. (agregar los datos que se consideran
+necesarios)
+
+Nombre de pila del niño, niña
+o adolescente:
+Fecha de
+nacimiento:
+Edad:
+Nacionalidad:
+
+Cedula de
+identidad:
+
+Nivel educacional
+
+Salud física y mental
+
+Atención con especialistas
+(terapeuta ocupacional,
+fonoaudiólogo, otros)
+
+Programas de la red en los
+cuales se encuentra vigente
+
+Otras redes en que participa
+
+Permanencia con familia de
+acogida (años, meses, días)
+
+Domicilio actual (familia
+acogida o residencia)
+
+Teléfono de contacto
+
+Email
+
+[Página 30]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+
+2. Trayectoria Institucional y vincular. Con la ﬁinalidad de asegurar la continuidad de su trayectoria
+vital, y que esta transición no sea vista como un hecho aislado, es importante consignar el histórico
+proteccional del sistema integrado (SIS), sumando un breve análisis técnico que contemple la
+trayectoria de acogimientos, tipo/s de ﬁamilia, posibles rupturas adoptivas, personas que el niño, niña
+o adolescente reﬁiere como signiﬁicativas, u otro aspecto relevante que se considere en relación con
+su curso de vida.
+3. Principales acuerdos y factores relevantes registrados en la reunión de articulación entre los
+equipos involucrados (Proyecto PRI, Proyecto FAE o Residencia, Unidad de Adopción Regional,
+Unidad de Familias (UEFAA), y Curaduría). Un proceso de transición de niños, niñas y adolescentes
+en cuidado alternativo requiere de un contexto institucional que ﬁavorezca la cooperación de los
+actores involucrados. Para ello, se deben realizar instancias de coordinación y articulación entre las
+diﬁerentes entidades de intervención. El objetivo es ﬁacilitar y promover la comprensión y ejecución
+adecuada de los procesos que llevan a cabo cada una de estas entidades.
+
+4. Etapa 1 - Preparación para la transición
+
+Inicia después que la ﬁamilia seleccionada para concretar la adopción de un niño, niña o adolescente
+declarado en situación de adoptabilidad, que se encuentra en una ﬁamilia de acogida o
+residencia, ha ﬁormalizado su consentimiento a la asignación y el Juzgado de Familia ha acogido la
+propuesta. El objetivo de esta etapa es prepararse para el intenso período en que el niño, niña o
+adolescente se ﬁamiliarizará directamente con sus adoptantes para luego trasladarse al hogar
+adoptivo. Incluye la preparación que cada equipo realiza individualmente con cada actor relevante
+del proceso (niño, niña o adolescente, ﬁamilia de acogida o equipo residencial y adoptiva) y luego un
+proceso de familiarización gradual entre ambas familias o sistemas de cuidado (sin el niño, niña
+o adolescente), que permitirá generar conﬁianza y alianzas en bien del proceso del niño, niña o
+adolescente.
+
+Se debe realizar en un espacio neutral y guiado donde ambas partes puedan dialogar sobre el proceso
+que están atravesando y además la ﬁamilia de acogida comparta inﬁormación relevante del niño, niña
+o adolescente, destacando rutinas, dinámica ﬁamiliar y cómo están manejando la transición con éste.
+
+Es ﬁundamental que este encuentro sea ﬁacilitado por proﬁesionales vinculados tanto a la ﬁamilia de
+acogida o residencia como a la adoptiva, garantizando que el diálogo sea constructivo y se aborden
+adecuadamente las preocupaciones y expectativas de ambas partes.
+
+Es ﬁundamental que, entre los encuentros, los proﬁesionales generen instancias de intervención
+diﬁerenciada con cada ﬁamilia, pudiendo requerir nuevamente orientación y contención, o
+simplemente recoger los sentimientos que les ha generado hasta ahora el plan de enlace.
+
+Objetivo N°1: de la Preparación
+para la transición
+Situar a la ﬁamilia de acogida o persona signiﬁicativa de la
+residencia y a la ﬁamilia adoptiva en el proceso de transición
+hacia la adopción que el niño, niña o adolescente inicia y ﬁortalecer
+las competencias de apoyo.
+
+Preparar al niño, niña o adolescente para el proceso de transición.
+Fecha, horario y duración.
+La duración de cada sesión no debiese ser inﬁerior a 1 hora,
+ajustándose según edad evolutiva en el caso de niños, niñas o
+adolescentes.
+Lugar del encuentro
+Dependencias proyecto FAE o Residencia, Unidad Adopción
+Regional o proyecto PRI, según usuario.
+
+Para niños, niñas y adolescentes, ajustado a sus necesidades.
+
+[Página 31]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+Tiempo de duración
+1 o 2 sesiones en el caso de las ﬁamilias
+2 sesiones semanales por 1 mes en caso de niños/as mayores
+Participantes
+Señalar a proﬁesionales y sujeto de atención.
+Actividad
+Con ﬁamilias, se abordan objetivos transversales y principios para
+ﬁacilitar la transición positiva del niño, niña o adolescente además
+de ﬁortalecer aspectos débiles identiﬁicados en reunión de
+intervinientes.
+
+Con el niño, niña o adolescente se abordan objetivos
+terapéuticos de preparación para la transición, descritos en la
+Resolución Exenta N°759, de 2023, de este Servicio, que aprueba
+la Normativa Técnica que regula las actividades relativas a
+intervenciones necesarias para los niños, niñas o adolescentes
+durante la tramitación de los procedimientos previos a la adopción
+y el de adopción y en las Bases Técnicas del Programa PRI.
+
+Objetivo N°2: del o los encuentros
+entre familias
+Iniciar una relación de conﬁianza entre la ﬁamilia de acogida (o
+persona signiﬁicativa de la residencia) y la ﬁamilia adoptiva.
+Fecha, horario y duración.
+La duración del encuentro no debiese ser inﬁerior a 1 hora.
+Lugar del encuentro
+Dependencias de proyecto elegido.
+Tiempo de duración
+1 o 2 sesiones.
+Participantes
+Señalar a los proﬁesionales y al sujeto de atención. Ejemplo:
+Familia de acogida o persona signiﬁicativa de la residencia
+(cuidador o cuidadora, hijos, otros signiﬁicativos).
+Familia adoptiva.
+Actividad
+En esta actividad se lleva a cabo un encuentro entre las ﬁamilias o
+sistemas de cuidado involucrados, sin la presencia del niño, niña o
+adolescente. Durante este encuentro, ﬁacilitado por proﬁesionales,
+se establece un diálogo que ﬁomenta un ambiente de conﬁianza. La
+ﬁamilia de acogida o persona signiﬁicativa de la residenciacomparte
+su experiencia en el acogimiento o cuidado con la ﬁamilia adoptiva,
+así como las características del niño, niña o adolescente. Los
+proﬁesionales destacan la importancia de este hito en la vida del
+niño, niña o adolescente y la disposición crucial de ambas ﬁamilias
+o sistemas de cuidado para el éxito del proceso de transición.
+Además, se revisan las acciones delineadas en el plan de enlace.
+Al ﬁinalizar, se colabora con las ﬁamilias o persona signiﬁicativa de
+la residenciapara preparar la siguiente instancia de encuentro. Es
+esencial estar atentos a las reacciones posteriores de éstos/as.
+
+5. Etapa 3: Proceso de transición
+
+Proceso que inicia con el primer encuentro presencial del niño, niña o adolescente con los
+adoptantes, para progresivamente ir avanzando desde la interacción en sus espacios conocidos a la
+integración en el domicilio de los adoptantes. Resulta ﬁundamental que estas instancias estén
+cuidadosamente preparadas y adaptadas a la edad e intereses del niño, niña o adolescente, siendo
+esencial considerar su trayectoria, tanto en términos de relaciones vinculares como de experiencias
+institucionales previas.
+
+[Página 32]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+o
+El número de encuentros dependen exclusivamente de lo que requiera el niño, niña o adolescente
+para integrar su proceso de separación y adaptación propiamente tal. Se proyectan de 6 a 8 semanas
+(considerando acciones de acercamiento, primer encuentro presencial, visitas en el hogar de la
+ﬁamilia de acogida sin tareas de cuidado, visitas con asunción gradual de tareas de cuidado,
+encuentros progresivos en el hogar adoptivo, entre otras), con una periodicidad creciente de un
+mínimo de dos encuentros por semana, no obstante, esto es totalmente dinámico y ﬁlexible para cada
+niño, niña o adolescente en cuestión.
+
+Es crucial comprender que la elección de la actividad a realizar durante estos encuentros ya sea
+juegos, manualidades, lectura u otras, debe estar en sintonía con la etapa de desarrollo que atraviesa
+el niño, niña o adolescente. Además, es importante tener en cuenta que durante los primeros años y
+a medida que el niñ , niña o adolescente se desarrolla, comienza a ﬁormar preﬁerencias marcadas
+hacia sus personas de apego, por lo que es ﬁundamental ser cautelosos en la progresividad de menos
+a más (proximidad, implicancia en tareas de cuidado, entre otros) para que estos encuentros no
+generen inseguridad en el niño, niña o adolescente y aﬁecten el adecuado proceso. En una primera
+instancia, la interacción de la ﬁamilia adoptiva debe ser a modo de observación e ir interactuando a
+través de juegos a medida que el niño, niña o adolescente muestre conﬁianza. Una vez reconocida la
+ﬁamilia adoptiva como personas seguras, se deben generar encuentros con mayor interacción e
+implicancia en tareas de cuidado. La posibilidad que estos encuentros sean realizados junto a la
+ﬁamilia de acogida o persona signiﬁicativa de la residencia, puede brindar mayor riqueza de
+aprendizajes a la ﬁamilia adoptiva y mayor seguridad al niño, niña o adolescente, permitiéndole de
+manera armónica vincularse con su nueva ﬁamilia adoptiva.
+
+Objetivo N°1: de los encuentros
+entre el niño y su familia
+adoptiva
+Generar una relación de conﬁianza entre el niño, niña o
+adolescente y la ﬁamilia adoptiva, a través del aumento
+progresivo del contacto.
+Fecha, hora y duración.
+Se debe determinar un horario ﬁlexible, que ojalá permita a la
+ﬁamilia adoptiva vivenciar distintos procesos del niño, niña o
+adolescente (despertar, siesta, comida).
+Pueden ser de un mínimo de 2 veces a la semana
+Por un periodo mínimo de 1 mes, no obstante, ajustable a las
+necesidades e interés superior del niño, niña o adolescente.
+Lugar del encuentro
+Inicialmente, en lo posible, en el domicilio de la ﬁamilia de
+acogida o lugar especial de la residencia, para continuar con
+espacios que sean ﬁamiliares al niño, niña o adolescente,
+cómo dependencias del PRI y culminar en la casa de la ﬁamilia
+adoptiva.
+Participantes
+Señalar los proﬁesionales y al sujeto de atención.
+Ejemplo: Familia de acogida (cuidador principal) o miembro del
+equipo residencial
+/Familia adoptiva /Niño, niña o adolescente.
+Proﬁesionales FAE o Residencia / Proﬁesional PRI/Proﬁesional
+UADOP.
+
+[Página 33]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS
+Actividad
+Estos encuentros están diseñados para cultivar una relación
+de conﬁianza entre el niño, niña o adolescente y la ﬁamilia
+adoptiva, ﬁortalecida y acompañada en la primera ﬁase por la
+presencia de la ﬁamilia de acogida o miembro más signiﬁicativo
+del equipo residencial. Se sugiere que inicialmente, los
+encuentros tengan lugar en la casa de la ﬁamilia de acogida o
+lugar especial de la residencia, permitiendo al niño, niña o
+adolescente seguridad y predictibilidad con su entorno y
+proporcionando una oportunidad invaluable para que la ﬁamilia
+adoptiva conozca el espacio donde el niño, niña o adolescente
+vive, así como sus pertenencias, juegos y juguetes ﬁavoritos,
+entre otros aspectos.
+Después de haber llevado a cabo 3 o 4 encuentros con la
+ﬁamilia de acogida o miembro del equipo residencial, es
+importante que el niño, niña o adolescente comience a realizar
+salidas con su ﬁamilia adoptiva, de manera progresiva. En este
+sentido, es ﬁundamental que los encuentros se desarrollen en
+un entorno que motiven al niño, niña o adolescente a participar
+en actividades que le resulten interesantes. Es necesario
+adaptarse a la comodidad del niño, niña o adolescente, siendo
+ﬁlexible en cuanto a su duración, pudiendo hacerlos más
+breves, si así lo desea el niño, niña o adolescente.
+A medida que avanzan los encuentros, es crucial organizar
+salidas a espacios comunitarios de interés para el niño, niña o
+adolescente, como plazas o parques. Durante estas
+actividades, el enﬁoque debe estar puesto en ﬁortalecer el
+vínculo entre el niño, niña o adolescente y la ﬁamilia adoptiva.
+Es beneﬁicioso para el niño, niña o adolescente conocer a esta
+nueva ﬁamilia a través de juegos y actividades que les permitan
+explorar juntos. Por ejemplo, pueden utilizar un libro de vida o
+un álbum de ﬁotos para compartir experiencias, intereses,
+rutinas y descubrir cosas en común.
+Es de suma importancia que el niño, niña o adolescente
+participe activamente en su proceso de despedida, teniendo la
+oportunidad de decidir qué elementos desea conservar y llevar
+con él/ella.
+En todo momento, es ﬁundamental considerar sus
+sentimientos y emociones, como la inseguridad, angustia,
+alegría, entusiasmo, y otros. Permitirles expresar sus
+emociones y brindarles apoyo emocional durante este proceso
+es esencial para su bienestar y para ﬁomentar una transición
+exitosa hacia su nueva ﬁamilia adoptiva.
+
+[Página 34]
+LINEAMIENTO TÉCNICO ACOMPAÑAMIENTO RESPETUOSO A LAS TRANSICIONES DE CUIDADO DE NIÑOS,
+NIÑAS Y ADOLESCENTES EN PROTECCIÓN ESPECIALIZADA HACIA FAMILIAS ADOPTIVAS

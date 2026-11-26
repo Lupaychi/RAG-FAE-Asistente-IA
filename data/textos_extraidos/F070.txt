@@ -1,0 +1,31 @@
+=== FUENTE F070 | CATEGORÍA: CAT-02 | NIVEL: resumen_abstract | IDIOMA: en ===
+TÍTULO: Secondary trauma and compassion fatigue in foster carers
+AUTOR: Hannah, B. & Woolgar, M. (2018)
+DOI: 10.1177/1359104518778327
+URL: https://doi.org/10.1177/1359104518778327
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Secondary trauma and compassion fatigue in foster carers
+Autor/Institución: Hannah, B. & Woolgar, M. (2018) | País: Reino Unido
+Sección: Autocuidado y Bienestar (Internacional)
+Objetivo / Aporte: Examinar trauma secundario, fatiga por compasión y factores asociados en cuidadores.
+Muestra y Metodología: 131 cuidadores | Encuesta online cuantitativa
+Hallazgos y Bienestar: Confirma niveles clínicamente relevantes de trauma secundario/fatiga; afrontamiento evitativo y satisfacción laboral son relevantes.
+Burnout / Trauma Secundario: Mide directamente trauma secundario, burnout/fatiga por compasión.
+Recomendaciones Prácticas FAE: Tamizaje, psicoeducación, apoyo psicológico y estrategias de afrontamiento no evitativo.
+
+--- CONTENIDO EXTRAÍDO (RESUMEN_ABSTRACT) ---
+Background: 
+                     With the number of children being placed in the care of local authorities increasing, the need to recruit and retain foster carers is essential. Compassion fatigue is recognised as a negative effect for professionals working with adults and children who have experienced trauma. This study aims to confirm the proof of concept within foster carers and to explore the potential risks associated with intent to continue fostering, overall job satisfaction and psychological factors (avoidant coping) that could be targets for interventions. 
+                   
+                   
+                     Methods: 
+                     In total, 131 foster carers completed an online survey including self-report measures of compassion fatigue and associated risk factors. 
+                   
+                   
+                     Results: 
+                     Results confirm the existence of compassion fatigue among foster carers with rates in line with previous studies on other professionals working with children. High compassion fatigue was associated with lower intent to continue fostering and lower job satisfaction. Avoidant cognitive styles of psychological inflexibility and thought suppression were associated with compassion fatigue. 
+                   
+                   
+                     Conclusion: 
+                     The confirmation of compassion fatigue among foster carers and the potential risks to job retention are important findings for social care. The associations with avoidant cognitive styles have clinical implications for potential interventions. Recommendations for further research and the limitations of this study are also discussed.

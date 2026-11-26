@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F063",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Internacional)",
+  "titulo": "Factors associated with foster carer well-being, satisfaction and intention to continue providing out-of-home care",
+  "autores": "Whenan, R., Oxlad, M. & Lushington, K.",
+  "anio": "2009",
+  "pais": "Australia",
+  "doi": "10.1016/j.childyouth.2009.02.001",
+  "url_original": "https://doi.org/10.1016/j.childyouth.2009.02.001",
+  "url_final": "https://doi.org/10.1016/j.childyouth.2009.02.001",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "Solo_Ficha_Matriz_Original",
+  "licencia_o_condicion": "Metadatos Bibliográficos",
+  "idioma": "en",
+  "nivel_contenido": "solo_metadatos",
+  "num_paginas": 0,
+  "num_palabras_texto_extraido": 0,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Factors associated with foster carer well-being, satisfaction and intention to continue providing out-of-home care\nAutor/Institución: Whenan, R., Oxlad, M. & Lushington, K. (2009) | País: Australia\nSección: Autocuidado y Bienestar (Internacional)\nObjetivo / Aporte: Identificar factores asociados al bienestar, satisfacción e intención de continuar acogiendo.\nMuestra y Metodología: Cuidadores de acogida australianos | Encuesta cuantitativa correlacional\nHallazgos y Bienestar: Bienestar asociado con formación, autoeficacia parental y relación cuidador-niño.\nBurnout / Trauma Secundario: No mide ETS; bienestar y satisfacción son outcomes centrales.\nRecomendaciones Prácticas FAE: Fortalecer formación, autoeficacia y relación cuidador-NNA para prevenir desgaste y abandono.",
+  "texto_extraido": "",
+  "bibliografia_documento": ""
+}

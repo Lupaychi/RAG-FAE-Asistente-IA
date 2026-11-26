@@ -1,0 +1,16 @@
+=== FUENTE F044 | CATEGORÍA: CAT-03 | NIVEL: solo_metadatos | IDIOMA: en ===
+TÍTULO: D’Andrade, A., Frame, L., y Berrick, J. D. (2006). Concurrent planning in public child welfare agencies: Oxymoron or work in progress? Children and Youth Services Review, 28(1), 78–95.
+AUTOR: D’Andrade, A., Frame, L., y Berrick, J. D (2006)
+DOI: 10.1016/j.childyouth.2005.02.008
+URL: https://doi.org/10.1016/j.childyouth.2005.02.008
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: D’Andrade, A., Frame, L., y Berrick, J. D. (2006). Concurrent planning in public child welfare agencies: Oxymoron or work in progress? Children and Youth Services Review, 28(1), 78–95.
+Autor/Institución: D’Andrade, A., Frame, L., y Berrick, J. D (2006) | País: Internacional
+Sección: Planificación de la permanencia y adopción desde acogimiento
+Objetivo / Aporte: Desafíos de implementar planificación concurrente (doble rol profesional, recursos).
+Muestra y Metodología:  | Documento/estudio según fuente
+Hallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.
+Burnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.
+Recomendaciones Prácticas FAE: Desafíos de implementar planificación concurrente (doble rol profesional, recursos).
+

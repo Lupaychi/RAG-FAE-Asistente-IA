@@ -1,0 +1,49 @@
+=== FUENTE F093 | CATEGORÍA: CAT-04 | NIVEL: resumen_abstract | IDIOMA: es ===
+TÍTULO: Capacitación a familias de acogida externa: necesidades y recomendaciones desde la perspectiva de la familia, profesionales y abogados
+AUTOR: Salazar Muñoz, M. O.; Cereceda Martínez, M. P.; Sabat, C.; Osorio Carvajal, G. O.; Zambrano Lizama, V. E. (2026)
+DOI: 
+URL: https://researchers.uss.cl/es/publications/capacitaci%C3%B3n-a-familias-de-acogida-externa-necesidades-y-recomend/
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Capacitación a familias de acogida externa: necesidades y recomendaciones desde la perspectiva de la familia, profesionales y abogados
+Autor/Institución: Salazar Muñoz, M. O.; Cereceda Martínez, M. P.; Sabat, C.; Osorio Carvajal, G. O.; Zambrano Lizama, V. E. (2026) | País: Chile
+Sección: USS / preparación previa
+Objetivo / Aporte: Presentar resultados del levantamiento cualitativo de necesidades formativas de familias de acogida externas en Los Ríos y Los Lagos.
+Muestra y Metodología: Familias de acogida, profesionales y abogados vinculados al proyecto | Capítulo de libro; investigación cualitativa
+Hallazgos y Bienestar: Refuerza la necesidad de capacitación pertinente al contexto real de las familias y acompañamiento técnico.
+Burnout / Trauma Secundario: No se reporta medición específica de burnout/ETS en la ficha bibliográfica.
+Recomendaciones Prácticas FAE: Incorporar una fase preacogimiento formal, formación contextualizada, información suficiente y recursos de apoyo antes de recibir al NNA.
+
+--- CONTENIDO EXTRAÍDO (RESUMEN_ABSTRACT) ---
+Capacitación a familias de acogida externa necesidades y recomendaciones desde la perspectiva de la familia, profesionales y abogados
+- Investigadores Universidad San Sebastián
+Resultados de investigación del proyecto del Instituto de Estudios para la familia respecto al levantamiento cualitativo de necesidades de familias de acogida en las regiones de Los Ríos y Los Lagos.
+Idioma original
+Español (Chile)
+Título de la publicación alojada
+La crianza, cuidado y educación de niños, niñas y adolescentes.
+title = "Capacitaci{\'o}n a familias de acogida externa necesidades y recomendaciones desde la perspectiva de la familia, profesionales y abogados",
+abstract = "Resultados de investigaci{\'o}n del proyecto del Instituto de Estudios para la familia respecto al levantamiento cualitativo de necesidades de familias de acogida en las regiones de Los R{\'i}os y Los Lagos. ",
+author = "\{Salazar Mu{\~n}oz\}, \{Miguel Omar\} and \{Cereceda Mart{\'i}nez\}, \{Maite del Pilar\} and Sabat Catalina and \{Osorio Carvajal\}, \{Gina Osorio\} and \{Zambrano Lizama\}, \{Viviana Elizabeth\}",
+year = "2026",
+language = "Espa{\~n}ol (Chile)",
+isbn = "978-84-1081-758-6",
+pages = "237",
+editor = "Yasna Otarola",
+booktitle = "La crianza, cuidado y educaci{\'o}n de ni{\~n}os, ni{\~n}as y adolescentes.",
+Producción científica: Capítulo del libro/informe/acta de congreso › Capítulo › revisión exhaustiva
+TY - CHAP
+T1 - Capacitación a familias de acogida externa necesidades y recomendaciones desde la perspectiva de la familia, profesionales y abogados
+AU - Salazar Muñoz, Miguel Omar
+AU - Cereceda Martínez, Maite del Pilar
+AU - Catalina, Sabat
+AU - Osorio Carvajal, Gina Osorio
+AU - Zambrano Lizama, Viviana Elizabeth
+PY - 2026
+Y1 - 2026
+N2 - Resultados de investigación del proyecto del Instituto de Estudios para la familia respecto al levantamiento cualitativo de necesidades de familias de acogida en las regiones de Los Ríos y Los Lagos.
+AB - Resultados de investigación del proyecto del Instituto de Estudios para la familia respecto al levantamiento cualitativo de necesidades de familias de acogida en las regiones de Los Ríos y Los Lagos.
+M3 - Capítulo
+SN - 978-84-1081-758-6
+SP - 237
+BT - La crianza, cuidado y educación de niños, niñas y adolescentes.

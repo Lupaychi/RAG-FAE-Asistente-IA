@@ -1,0 +1,27 @@
+{
+  "id_fuente": "F011",
+  "categoria_id": "CAT-03",
+  "seccion": "Investigación nacional",
+  "titulo": "LaBrenz, C. A., Salvo Agoglia, I., y Faulkner, M. (2025). Systemic family engagement to preserve and reunify families: Lessons from the U.S. and Chile. Children and Youth Services Review, 168, 108034. https://doi.org/10.1016/j.childyouth.2024.108034",
+  "autores": "LaBrenz, C. A., Salvo Agoglia, I., y Faulkner, M",
+  "anio": "2025",
+  "pais": "Chile",
+  "doi": "10.1016/j.childyouth.2024.108034",
+  "url_original": "https://doi.org/10.1016/j.childyouth.2024.108034",
+  "url_final": "https://doi.org/10.1016/j.childyouth.2024.108034",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "Solo_Ficha_Matriz_Original",
+  "licencia_o_condicion": "Metadatos Bibliográficos",
+  "idioma": "en",
+  "nivel_contenido": "solo_metadatos",
+  "num_paginas": 0,
+  "num_palabras_texto_extraido": 0,
+  "origenes_matriz": [
+    "Matriz_FAE_transiciones_USS(Transiciones)",
+    "Matriz_referencias_virtuales",
+    "Referencias_virtuales_DOCX"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: LaBrenz, C. A., Salvo Agoglia, I., y Faulkner, M. (2025). Systemic family engagement to preserve and reunify families: Lessons from the U.S. and Chile. Children and Youth Services Review, 168, 108034. https://doi.org/10.1016/j.childyouth.2024.108034\nAutor/Institución: LaBrenz, C. A., Salvo Agoglia, I., y Faulkner, M (2025) | País: Chile\nSección: Investigación nacional\nObjetivo / Aporte: Fundamenta el trabajo con familias de origen en los procesos de revinculación.\nMuestra y Metodología:  | Documento/estudio según fuente\nHallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.\nBurnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.\nRecomendaciones Prácticas FAE: Fundamenta el trabajo con familias de origen en los procesos de revinculación.",
+  "texto_extraido": "",
+  "bibliografia_documento": ""
+}

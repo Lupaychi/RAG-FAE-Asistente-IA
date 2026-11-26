@@ -1,0 +1,16 @@
+=== FUENTE F075 | CATEGORÍA: CAT-02 | NIVEL: solo_metadatos | IDIOMA: en ===
+TÍTULO: Exploration of factors associated with secondary traumatic stress in foster parents
+AUTOR: Whitt-Woosley, A., Sprang, G. & Eslinger, J. (2020)
+DOI: 10.1016/j.childyouth.2020.105361
+URL: https://doi.org/10.1016/j.childyouth.2020.105361
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Exploration of factors associated with secondary traumatic stress in foster parents
+Autor/Institución: Whitt-Woosley, A., Sprang, G. & Eslinger, J. (2020) | País: EE.UU.
+Sección: Autocuidado y Bienestar (Internacional)
+Objetivo / Aporte: Analizar ETS y factores de riesgo/protección en padres de acogida.
+Muestra y Metodología: 1.213 participantes | Encuesta cuantitativa; regresión jerárquica
+Hallazgos y Bienestar: ETS significativo; dosis de exposición al trauma infantil predice síntomas; impacto en relaciones y trabajo.
+Burnout / Trauma Secundario: Mide directamente ETS; vinculado a burnout y exposición secundaria.
+Recomendaciones Prácticas FAE: Prevención y tamizaje de ETS, formación informada en trauma y soporte continuo.
+

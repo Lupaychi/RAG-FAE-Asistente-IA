@@ -1,0 +1,16 @@
+=== FUENTE F063 | CATEGORÍA: CAT-02 | NIVEL: solo_metadatos | IDIOMA: en ===
+TÍTULO: Factors associated with foster carer well-being, satisfaction and intention to continue providing out-of-home care
+AUTOR: Whenan, R., Oxlad, M. & Lushington, K. (2009)
+DOI: 10.1016/j.childyouth.2009.02.001
+URL: https://doi.org/10.1016/j.childyouth.2009.02.001
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Factors associated with foster carer well-being, satisfaction and intention to continue providing out-of-home care
+Autor/Institución: Whenan, R., Oxlad, M. & Lushington, K. (2009) | País: Australia
+Sección: Autocuidado y Bienestar (Internacional)
+Objetivo / Aporte: Identificar factores asociados al bienestar, satisfacción e intención de continuar acogiendo.
+Muestra y Metodología: Cuidadores de acogida australianos | Encuesta cuantitativa correlacional
+Hallazgos y Bienestar: Bienestar asociado con formación, autoeficacia parental y relación cuidador-niño.
+Burnout / Trauma Secundario: No mide ETS; bienestar y satisfacción son outcomes centrales.
+Recomendaciones Prácticas FAE: Fortalecer formación, autoeficacia y relación cuidador-NNA para prevenir desgaste y abandono.
+

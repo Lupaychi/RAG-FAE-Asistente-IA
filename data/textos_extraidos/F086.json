@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F086",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Internacional)",
+  "titulo": "Secondary Trauma, Grief, and Mental Health in Foster Parents",
+  "autores": "Preston, A. & Schelbe, L.",
+  "anio": "2025",
+  "pais": "EE.UU.",
+  "doi": "10.1093/oso/9780197639467.003.0010",
+  "url_original": "https://doi.org/10.1093/oso/9780197639467.003.0010",
+  "url_final": "https://doi.org/10.1093/oso/9780197639467.003.0010",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "API_Official_Abstract (Crossref/OpenAlex/EuropePMC)",
+  "licencia_o_condicion": "Paywall (Solo Abstract Público)",
+  "idioma": "en",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 137,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Secondary Trauma, Grief, and Mental Health in Foster Parents\nAutor/Institución: Preston, A. & Schelbe, L. (2025) | País: EE.UU.\nSección: Autocuidado y Bienestar (Internacional)\nObjetivo / Aporte: Abordar bienestar mental, trauma secundario, duelo y pérdida en padres de acogida.\nMuestra y Metodología: Capítulo de libro/guía profesional | Síntesis aplicada\nHallazgos y Bienestar: El duelo ambiguo/desautorizado y trauma secundario afectan bienestar y retención; normaliza autocuidado.\nBurnout / Trauma Secundario: Foco directo en trauma secundario, duelo y autocuidado.\nRecomendaciones Prácticas FAE: Normalizar autocuidado; preparar despedidas; apoyo por duelo y salud mental.",
+  "texto_extraido": "Abstract \n                Chapter 10 broadly focuses on foster parents’ mental well-being and reveals the impact that caring for children can have on foster parents. It explains that promoting foster parents’ well-being can improve their retention and ability to care for children, thus directly tied to the well-being of children in care. The chapter describes how foster parents, social workers, and other professionals may experience secondary trauma and vicarious trauma through their work with children in foster care. It outlines the grief and loss foster parents can experience as children leave their homes, even when the foster parents are supporting the reunification or the placement change. The text includes information about disenfranchised grief and ambiguous loss that foster parents can experience. The chapter argues for the need for self-care and instructs social workers to encourage and normalize self-care practices.",
+  "bibliografia_documento": ""
+}

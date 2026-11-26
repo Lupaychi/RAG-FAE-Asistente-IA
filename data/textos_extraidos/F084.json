@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F084",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Internacional)",
+  "titulo": "Foster parent factors associated with placement stability: An umbrella review",
+  "autores": "Pixley, J. T.",
+  "anio": "2024",
+  "pais": "Internacional",
+  "doi": "10.1080/15548732.2023.2264806",
+  "url_original": "https://doi.org/10.1080/15548732.2023.2264806",
+  "url_final": "https://doi.org/10.1080/15548732.2023.2264806",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "API_Official_Abstract (Crossref/OpenAlex/EuropePMC)",
+  "licencia_o_condicion": "Paywall (Solo Abstract Público)",
+  "idioma": "en",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 89,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Foster parent factors associated with placement stability: An umbrella review\nAutor/Institución: Pixley, J. T. (2024) | País: Internacional\nSección: Autocuidado y Bienestar (Internacional)\nObjetivo / Aporte: Sintetizar factores del cuidador asociados con estabilidad del acogimiento.\nMuestra y Metodología: 4 revisiones sistemáticas + 1 meta-análisis | Umbrella review\nHallazgos y Bienestar: Gran parte de los factores asociados a estabilidad son competencias socioemocionales del cuidador.\nBurnout / Trauma Secundario: No burnout directo; factores protectores vinculados a regulación y competencias.\nRecomendaciones Prácticas FAE: Entrenar regulación emocional, competencias socioemocionales y soporte para estabilidad.",
+  "texto_extraido": "JBI protocol for umbrella reviews was applied in the narrative synthesis of data from four systematic reviews and one meta-analysis through an intersectionality lens to isolate empirical evidence specifically related to foster parents and placement stability. Twelve of sixteen foster parent factors identified as associated with placement stability are related to social-emotional competencies (SEC). Recommendations include further exploration of the connection between SEC of foster parents and placement stability, more research regarding foster parent emotional health, and increased focus on intersectionality of variables related to placement types and outcome.",
+  "bibliografia_documento": ""
+}

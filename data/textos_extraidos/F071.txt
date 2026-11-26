@@ -1,0 +1,16 @@
+=== FUENTE F071 | CATEGORÍA: CAT-02 | NIVEL: solo_metadatos | IDIOMA: en ===
+TÍTULO: Self-care practices among foster parents: An exploratory study
+AUTOR: Miller, J. J., Cooley, M., Owens, L., Fletcher, J. D. & Moody, S. (2019)
+DOI: 10.1016/j.childyouth.2019.01.002
+URL: https://doi.org/10.1016/j.childyouth.2019.01.002
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Self-care practices among foster parents: An exploratory study
+Autor/Institución: Miller, J. J., Cooley, M., Owens, L., Fletcher, J. D. & Moody, S. (2019) | País: EE.UU.
+Sección: Autocuidado y Bienestar (Internacional)
+Objetivo / Aporte: Examinar prácticas de autocuidado en padres de acogida.
+Muestra y Metodología: 1.271 padres/madres de acogida | Encuesta cuantitativa exploratoria
+Hallazgos y Bienestar: Autocuidado moderado; diferencias según características sociodemográficas, salud y situación económica.
+Burnout / Trauma Secundario: Autocuidado es foco directo; no mide ETS como outcome principal.
+Recomendaciones Prácticas FAE: Incluir autocuidado en formación y planes de apoyo individualizados; atender barreras económicas/salud.
+

@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F071",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Internacional)",
+  "titulo": "Self-care practices among foster parents: An exploratory study",
+  "autores": "Miller, J. J., Cooley, M., Owens, L., Fletcher, J. D. & Moody, S.",
+  "anio": "2019",
+  "pais": "EE.UU.",
+  "doi": "10.1016/j.childyouth.2019.01.002",
+  "url_original": "https://doi.org/10.1016/j.childyouth.2019.01.002",
+  "url_final": "https://doi.org/10.1016/j.childyouth.2019.01.002",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "Solo_Ficha_Matriz_Original",
+  "licencia_o_condicion": "Metadatos Bibliográficos",
+  "idioma": "en",
+  "nivel_contenido": "solo_metadatos",
+  "num_paginas": 0,
+  "num_palabras_texto_extraido": 0,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Self-care practices among foster parents: An exploratory study\nAutor/Institución: Miller, J. J., Cooley, M., Owens, L., Fletcher, J. D. & Moody, S. (2019) | País: EE.UU.\nSección: Autocuidado y Bienestar (Internacional)\nObjetivo / Aporte: Examinar prácticas de autocuidado en padres de acogida.\nMuestra y Metodología: 1.271 padres/madres de acogida | Encuesta cuantitativa exploratoria\nHallazgos y Bienestar: Autocuidado moderado; diferencias según características sociodemográficas, salud y situación económica.\nBurnout / Trauma Secundario: Autocuidado es foco directo; no mide ETS como outcome principal.\nRecomendaciones Prácticas FAE: Incluir autocuidado en formación y planes de apoyo individualizados; atender barreras económicas/salud.",
+  "texto_extraido": "",
+  "bibliografia_documento": ""
+}

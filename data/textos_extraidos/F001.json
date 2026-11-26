@@ -1,0 +1,17 @@
+{
+  "id_fuente": "F001",
+  "titulo": "Asamblea General de las Naciones Unidas. (2010). Directrices sobre las modalidades alternativas de cuidado de los niños (A/RES/64/142). Naciones Unidas.",
+  "autores": "Asamblea General de las Naciones Unidas",
+  "anio": "2010",
+  "doi": null,
+  "url_original": "https://digitallibrary.un.org/record/673583",
+  "url_fuente": "https://documents.un.org/api/symbol/access?s=A/RES/64/142&l=es&t=pdf",
+  "url_descarga": "https://documents.un.org/api/symbol/access?s=A/RES/64/142&l=es&t=pdf",
+  "fecha_acceso": "2026-11-11",
+  "licencia_o_condicion": "Dominio Público / Documentación Oficial ONU (A/RES/64/142)",
+  "nivel_contenido": "texto_completo",
+  "metodo_extraccion": "UN_Official_PDF (PyMuPDF)",
+  "idioma": "es",
+  "num_paginas": 25,
+  "num_palabras": 12733
+}

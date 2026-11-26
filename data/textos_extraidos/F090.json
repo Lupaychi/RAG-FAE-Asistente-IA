@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F090",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Internacional)",
+  "titulo": "Piloting the Mockingbird Family in Australia: Experiences of foster carers and agency workers",
+  "autores": "McLaren, H.",
+  "anio": "2024",
+  "pais": "Australia",
+  "doi": "10.1111/cfs.13095",
+  "url_original": "https://doi.org/10.1111/cfs.13095",
+  "url_final": "https://doi.org/10.1111/cfs.13095",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "API_Official_Abstract (Crossref/OpenAlex/EuropePMC)",
+  "licencia_o_condicion": "cc-by-nc",
+  "idioma": "en",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 176,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Piloting the Mockingbird Family in Australia: Experiences of foster carers and agency workers\nAutor/Institución: McLaren, H. (2024) | País: Australia\nSección: Autocuidado y Bienestar (Internacional)\nObjetivo / Aporte: Explorar experiencia de cuidadores y trabajadores en piloto de modelo Mockingbird.\nMuestra y Metodología: 20 cuidadores y trabajadores | Cualitativo; focus groups\nHallazgos y Bienestar: Redes de apoyo cercanas y modelo comunitario favorecen soporte práctico/emocional.\nBurnout / Trauma Secundario: No ETS directo; modelo preventivo de desgaste.\nRecomendaciones Prácticas FAE: Implementar redes de pares, hub carers y apoyo/respiro comunitario.",
+  "texto_extraido": "Abstract  Given that the number of children and young people needing care keeps rising and fewer people are becoming foster carers, efforts to support carers and workers in foster caring are essential. This paper considers the experiences of carers and foster care agency workers involved in Australia's piloting of the Mockingbird Family. With a view understanding experience, data were collected via focus groups with carers and agency workers ( n  = 20) involved in piloting, implementation and evaluation. Deductive analysis applied the theory of experience to generate understanding of experience, as both intrinsic and extrinsic dimensions to capture strengths in the Mockingbird Family's foster caring networks. These dimensions of experience included collective passions of carers and workers; experiential change over time; collective experiences as a moving force; and experiences as transformational. Understanding of experience associated with the perceived strengths of the Mockingbird Family, including strategies to promote strong professional relationships between carers and workers, is an important element in strengthening environments of children and young people in care. Safe and stable environments are crucial for wellbeing.",
+  "bibliografia_documento": ""
+}

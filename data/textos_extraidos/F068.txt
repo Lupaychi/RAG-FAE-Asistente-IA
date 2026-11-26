@@ -1,0 +1,18 @@
+=== FUENTE F068 | CATEGORÍA: CAT-02 | NIVEL: resumen_abstract | IDIOMA: en ===
+TÍTULO: Foster carer strain and its impact on parenting and placement outcomes
+AUTOR: Farmer, E., Lipscombe, J. & Moyers, S. (2005)
+DOI: 10.1093/bjsw/bch181
+URL: https://doi.org/10.1093/bjsw/bch181
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Foster carer strain and its impact on parenting and placement outcomes
+Autor/Institución: Farmer, E., Lipscombe, J. & Moyers, S. (2005) | País: Reino Unido
+Sección: Autocuidado y Bienestar (Internacional)
+Objetivo / Aporte: Examinar tensiones del cuidador y su relación con resultados de acogimiento.
+Muestra y Metodología: Cuidadores y jóvenes en foster care | Estudio longitudinal/observacional
+Hallazgos y Bienestar: La carga del cuidador se vincula con dificultades parentales y riesgo de ruptura.
+Burnout / Trauma Secundario: No ETS formal; strain es precursor de desgaste.
+Recomendaciones Prácticas FAE: Detectar carga tempranamente, ofrecer respiro y apoyo intensivo.
+
+--- CONTENIDO EXTRAÍDO (RESUMEN_ABSTRACT) ---
+Drawing on recently completed research funded by the Department of Health, this article examines the extent of strain on the foster carers of adolescents, its influence on parenting practices and the overall impact on placement outcomes. The research find­ings show that foster-carers’ parenting capacity was markedly reduced in a number of specific areas when they had experienced a high number of stressful life events in the six months prior to the young person’s arrival or were under considerable strain during the placement. Conduct problems, hyperactivity and violent behaviour by the young people increased carer strain, as did contact difficulties with the children’s families. Problems in contacting social workers were linked to elevated strain, whilst strain was lessened when carers received help from friends or from local professionals. Signifi­cantly higher disruption rates were experienced by strained carers and these placements were also less beneficial to the young people.

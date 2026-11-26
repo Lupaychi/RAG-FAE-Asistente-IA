@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F064",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Internacional)",
+  "titulo": "Caring for vulnerable children: Challenges of mothering in the Australian foster care system",
+  "autores": "Blythe, S., Halcomb, E., Wilkes, L. & Jackson, D.",
+  "anio": "2013",
+  "pais": "Australia",
+  "doi": "10.5172/conu.2013.44.1.87",
+  "url_original": "https://doi.org/10.5172/conu.2013.44.1.87",
+  "url_final": "https://doi.org/10.5172/conu.2013.44.1.87",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "API_Official_Abstract (Crossref/OpenAlex/EuropePMC)",
+  "licencia_o_condicion": "Paywall (Solo Abstract Público)",
+  "idioma": "en",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 136,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Caring for vulnerable children: Challenges of mothering in the Australian foster care system\nAutor/Institución: Blythe, S., Halcomb, E., Wilkes, L. & Jackson, D. (2013) | País: Australia\nSección: Autocuidado y Bienestar (Internacional)\nObjetivo / Aporte: Comprender desafíos de mujeres que realizan acogimiento de largo plazo.\nMuestra y Metodología: 20 mujeres cuidadoras de largo plazo | Cualitativo; entrevistas semiestructuradas y storytelling\nHallazgos y Bienestar: Describe tensiones de maternar dentro del sistema y necesidad de soporte para bienestar del cuidador.\nBurnout / Trauma Secundario: No mide burnout; evidencia carga emocional y sistémica.\nRecomendaciones Prácticas FAE: Apoyo profesional sensible, reconocimiento del rol y soporte de salud/bienestar.",
+  "texto_extraido": "Foster carers have a significant responsibility in caring for vulnerable children. In order to support and facilitate foster carers it is important to understand how they perceive and fulfil this responsibility. A qualitative story-telling study, informed by feminist perspectives, was used to conduct in-depth, semi-structured interviews with 20 women providing long-term foster care in Australia. Thematic analysis revealed these women characterised themselves as mothers, rather than paid carers, to the long-term foster children in their care. Using this maternal self-perception as the starting point, this paper reveals some of the challenges and difficulties participants encountered when mothering within the confines of the child protection system. Implications for nursing practice are discussed. These implications focus on ways that nurses can effectively support foster carers, thus optimising the health and well-being of the vulnerable children in their care.",
+  "bibliografia_documento": ""
+}

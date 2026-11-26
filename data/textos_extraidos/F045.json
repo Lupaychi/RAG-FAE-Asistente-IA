@@ -1,0 +1,27 @@
+{
+  "id_fuente": "F045",
+  "categoria_id": "CAT-03",
+  "seccion": "Planificación de la permanencia y adopción desde acogimiento",
+  "titulo": "Frame, L., Berrick, J. D., y Coakley, J. F. (2006). Essential elements of implementing a system of concurrent planning. Child & Family Social Work, 11(4), 357–367.",
+  "autores": "Frame, L., Berrick, J. D., y Coakley, J. F",
+  "anio": "2006",
+  "pais": "Internacional",
+  "doi": "10.1111/j.1365-2206.2006.00445.x",
+  "url_original": "https://doi.org/10.1111/j.1365-2206.2006.00445.x",
+  "url_final": "https://doi.org/10.1111/j.1365-2206.2006.00445.x",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "API_Official_Abstract (Crossref/OpenAlex/EuropePMC)",
+  "licencia_o_condicion": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+  "idioma": "en",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 195,
+  "origenes_matriz": [
+    "Matriz_FAE_transiciones_USS(Transiciones)",
+    "Matriz_referencias_virtuales",
+    "Referencias_virtuales_DOCX"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Frame, L., Berrick, J. D., y Coakley, J. F. (2006). Essential elements of implementing a system of concurrent planning. Child & Family Social Work, 11(4), 357–367.\nAutor/Institución: Frame, L., Berrick, J. D., y Coakley, J. F (2006) | País: Internacional\nSección: Planificación de la permanencia y adopción desde acogimiento\nObjetivo / Aporte: Elementos organizacionales necesarios para planificar la permanencia sin rupturas adicionales.\nMuestra y Metodología:  | Documento/estudio según fuente\nHallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.\nBurnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.\nRecomendaciones Prácticas FAE: Elementos organizacionales necesarios para planificar la permanencia sin rupturas adicionales.",
+  "texto_extraido": "ABSTRACT  The last 10 years have seen considerable government focus on effective initial assessment processes in the UK. This has been given added impetus by research that found that more than 97% of referrals are closed without allocation for long‐term work. Yet there is little research on referrals that are closed and no British study of patterns of re‐referral for such children. The current study looks at 400 consecutive referrals to three local authority Social Services Departments in London that were closed rather than being allocated for long‐term work. It investigates how many children were re‐referred in the 27 months after closure and identifies factors statistically associated with re‐referrals. The study found that a third of closed cases were re‐referred (36.5%), with most re‐referrals happening relatively rapidly. A small proportion of families accounted for most re‐referrals: 8.5% of families had 52% of subsequent referrals. There was very wide variation between local authorities in the number of referrals and re‐referrals received. Other factors associated with increased likelihood of a re‐referral were: previous referrals, neglect, parental capacity issues (particularly drug misuse) and parent/child relationship problems. The implications of the findings for practitioners, policy‐makers and researchers are discussed.",
+  "bibliografia_documento": ""
+}

@@ -1,0 +1,31 @@
+=== FUENTE F010 | CATEGORÍA: CAT-03 | NIVEL: texto_completo | IDIOMA: es ===
+TÍTULO: García-Quiroga, M., Hamilton-Giachritsis, C., y Ascorra, P. (2021). ¿Mamá de transición o guardadora? Un estudio cualitativo de diversas perspectivas de cuidadoras en programas de familias de acogida externas. En M. Salazar Muñoz (Coord.), Parentalidad, cuidados y bienestar infantil: El desafío de la intervención en contextos adversos (pp. 189–204). RIL Editores.
+AUTOR: García-Quiroga, M., Hamilton-Giachritsis, C., y Ascorra, P (2021)
+DOI: 
+URL: https://researchers.uss.cl/es/publications/parentalidad-cuidados-y-bienestar-infantil-el-desaf%C3%ADo-de-la-inter/
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: García-Quiroga, M., Hamilton-Giachritsis, C., y Ascorra, P. (2021). ¿Mamá de transición o guardadora? Un estudio cualitativo de diversas perspectivas de cuidadoras en programas de familias de acogida externas. En M. Salazar Muñoz (Coord.), Parentalidad, cuidados y bienestar infantil: El desafío de la intervención en contextos adversos (pp. 189–204). RIL Editores.
+Autor/Institución: García-Quiroga, M., Hamilton-Giachritsis, C., y Ascorra, P (2021) | País: Chile
+Sección: Investigación nacional
+Objetivo / Aporte: Evidencia chilena sobre expectativas poco realistas de duración y el desafío emocional del fin del acogimiento externo.
+Muestra y Metodología:  | Documento/estudio según fuente
+Hallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.
+Burnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.
+Recomendaciones Prácticas FAE: Evidencia chilena sobre expectativas poco realistas de duración y el desafío emocional del fin del acogimiento externo.
+
+--- CONTENIDO EXTRAÍDO (TEXTO_COMPLETO) ---
+La importancia del cuidado y bienestar de niños, niñas y adolescentes, y especialmente aquellos que viven en situación de vulnerabilidad, ha adquirido en los últimos años una dimensión especial de parte de una amplia diversidad de profesionales, investigadores e incluso en cuanto a su consideración en políticas publicas. En esa dirección, este libro colectivo, que congrega el trabajo de investigadores y profesionales, tiene por propósito aportar innovaciones metodológicas, reportes de investigaciones y discusiones teóricas para el mejoramiento de las practicas de intervención desarrolladas en el marco de las políticas publicas de infancia en Chile.
+title = "Parentalidad, cuidados y bienestar infantil. El desaf{\'i}o de la intervenci{\'o}n en contextos adversos",
+abstract = "La importancia del cuidado y bienestar de ni{\~n}os, ni{\~n}as y adolescentes, y especialmente aquellos que viven en situaci{\'o}n de vulnerabilidad, ha adquirido en los {\'u}ltimos a{\~n}os una dimensi{\'o}n especial de parte de una amplia diversidad de profesionales, investigadores e incluso en cuanto a su consideraci{\'o}n en pol{\'i}ticas publicas. En esa direcci{\'o}n, este libro colectivo, que congrega el trabajo de investigadores y profesionales, tiene por prop{\'o}sito aportar innovaciones metodol{\'o}gicas, reportes de investigaciones y discusiones te{\'o}ricas para el mejoramiento de las practicas de intervenci{\'o}n desarrolladas en el marco de las pol{\'i}ticas publicas de infancia en Chile. ",
+Producción científica: Informe/libro › Libro › revisión exhaustiva
+TY - BOOK
+T1 - Parentalidad, cuidados y bienestar infantil. El desafío de la intervención en contextos adversos
+A2 - Salazar Muñoz, Miguel Omar
+PY - 2021/11/1
+Y1 - 2021/11/1
+N2 - La importancia del cuidado y bienestar de niños, niñas y adolescentes, y especialmente aquellos que viven en situación de vulnerabilidad, ha adquirido en los últimos años una dimensión especial de parte de una amplia diversidad de profesionales, investigadores e incluso en cuanto a su consideración en políticas publicas. En esa dirección, este libro colectivo, que congrega el trabajo de investigadores y profesionales, tiene por propósito aportar innovaciones metodológicas, reportes de investigaciones y discusiones teóricas para el mejoramiento de las practicas de intervención desarrolladas en el marco de las políticas publicas de infancia en Chile.
+AB - La importancia del cuidado y bienestar de niños, niñas y adolescentes, y especialmente aquellos que viven en situación de vulnerabilidad, ha adquirido en los últimos años una dimensión especial de parte de una amplia diversidad de profesionales, investigadores e incluso en cuanto a su consideración en políticas publicas. En esa dirección, este libro colectivo, que congrega el trabajo de investigadores y profesionales, tiene por propósito aportar innovaciones metodológicas, reportes de investigaciones y discusiones teóricas para el mejoramiento de las practicas de intervención desarrolladas en el marco de las políticas publicas de infancia en Chile.
+M3 - Libro
+SN - 978-84-18982-08-8
+BT - Parentalidad, cuidados y bienestar infantil. El desafío de la intervención en contextos adversos

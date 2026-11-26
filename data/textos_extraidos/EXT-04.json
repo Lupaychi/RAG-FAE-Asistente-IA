@@ -1,0 +1,17 @@
+{
+  "id_fuente": "EXT-04",
+  "titulo": "Guía de Paternidad y Crianza Activa: construcción del apego seguro, consuelo del llanto, manejo del estrés parental y crianza sin violencia",
+  "autores": "UNICEF Chile, Ministerio de Salud (MINSAL) y Chile Crece Contigo",
+  "anio": "2018",
+  "doi": null,
+  "url_original": "https://www.unicef.org/chile/media/1106/file/guia_para_padres_paternidad_activa.pdf",
+  "url_fuente": "https://www.unicef.org/chile/media/1106/file/guia_para_padres_paternidad_activa.pdf",
+  "url_descarga": "https://www.unicef.org/chile/media/1106/file/guia_para_padres_paternidad_activa.pdf",
+  "fecha_acceso": "2026-11-11",
+  "licencia_o_condicion": "Publicación interinstitucional de acceso abierto (UNICEF / MINSAL / Chile Crece Contigo)",
+  "nivel_contenido": "texto_completo",
+  "metodo_extraccion": "Fase4_Whitelist_PDF (PyMuPDF)",
+  "idioma": "es",
+  "num_paginas": 32,
+  "num_palabras": 8210
+}

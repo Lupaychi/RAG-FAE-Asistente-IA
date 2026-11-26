@@ -1,0 +1,27 @@
+{
+  "id_fuente": "F044",
+  "categoria_id": "CAT-03",
+  "seccion": "Planificación de la permanencia y adopción desde acogimiento",
+  "titulo": "D’Andrade, A., Frame, L., y Berrick, J. D. (2006). Concurrent planning in public child welfare agencies: Oxymoron or work in progress? Children and Youth Services Review, 28(1), 78–95.",
+  "autores": "D’Andrade, A., Frame, L., y Berrick, J. D",
+  "anio": "2006",
+  "pais": "Internacional",
+  "doi": "10.1016/j.childyouth.2005.02.008",
+  "url_original": "https://doi.org/10.1016/j.childyouth.2005.02.008",
+  "url_final": "https://doi.org/10.1016/j.childyouth.2005.02.008",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "Solo_Ficha_Matriz_Original",
+  "licencia_o_condicion": "Metadatos Bibliográficos",
+  "idioma": "en",
+  "nivel_contenido": "solo_metadatos",
+  "num_paginas": 0,
+  "num_palabras_texto_extraido": 0,
+  "origenes_matriz": [
+    "Matriz_FAE_transiciones_USS(Transiciones)",
+    "Matriz_referencias_virtuales",
+    "Referencias_virtuales_DOCX"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: D’Andrade, A., Frame, L., y Berrick, J. D. (2006). Concurrent planning in public child welfare agencies: Oxymoron or work in progress? Children and Youth Services Review, 28(1), 78–95.\nAutor/Institución: D’Andrade, A., Frame, L., y Berrick, J. D (2006) | País: Internacional\nSección: Planificación de la permanencia y adopción desde acogimiento\nObjetivo / Aporte: Desafíos de implementar planificación concurrente (doble rol profesional, recursos).\nMuestra y Metodología:  | Documento/estudio según fuente\nHallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.\nBurnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.\nRecomendaciones Prácticas FAE: Desafíos de implementar planificación concurrente (doble rol profesional, recursos).",
+  "texto_extraido": "",
+  "bibliografia_documento": ""
+}

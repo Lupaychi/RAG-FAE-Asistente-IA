@@ -1,0 +1,209 @@
+{
+  "_meta": {
+    "nombre": "Contenidos de emergencia y red de apoyo - Asistente FAE",
+    "version": "0.1.0",
+    "fecha_compilacion": "2026-11-25",
+    "idioma": "es-CL",
+    "advertencia": "Este archivo es la semilla de configuración del backoffice (HU-39, COR-10). Los canales no se generan con el LLM ni se vectorizan. El Observatorio debe validar el contenido antes de publicarlo (supuesto S-06). Un canal marcado 'por_validar' no debe mostrarse a familias hasta que un curador lo confirme.",
+    "radio_busqueda_km_por_defecto": 2,
+    "estados_verificacion": ["verificada_fuente_oficial", "fuente_secundaria", "por_validar"]
+  },
+  "tipos_establecimiento": [
+    { "id": "cesfam", "nombre": "CESFAM (Centro de Salud Familiar)", "nivel_semaforo": ["amarillo", "verde"], "atiende_urgencia_vital": false },
+    { "id": "cecosf", "nombre": "CECOSF (Centro Comunitario de Salud Familiar)", "nivel_semaforo": ["amarillo", "verde"], "atiende_urgencia_vital": false },
+    { "id": "sapu", "nombre": "SAPU (Servicio de Atención Primaria de Urgencia)", "nivel_semaforo": ["amarillo", "rojo"], "atiende_urgencia_vital": false },
+    { "id": "sar", "nombre": "SAR (Servicio de Alta Resolutividad)", "nivel_semaforo": ["amarillo", "rojo"], "atiende_urgencia_vital": false },
+    { "id": "sur", "nombre": "SUR (Servicio de Urgencia Rural)", "nivel_semaforo": ["amarillo", "rojo"], "atiende_urgencia_vital": false },
+    { "id": "hospital", "nombre": "Hospital con servicio de urgencia", "nivel_semaforo": ["rojo", "amarillo"], "atiende_urgencia_vital": true },
+    { "id": "comisaria", "nombre": "Comisaría o unidad de Carabineros", "nivel_semaforo": ["rojo"], "atiende_urgencia_vital": false },
+    { "id": "pdi", "nombre": "Cuartel de la Policía de Investigaciones", "nivel_semaforo": ["rojo"], "atiende_urgencia_vital": false },
+    { "id": "opd", "nombre": "OPD (Oficina de Protección de Derechos)", "nivel_semaforo": ["amarillo"], "atiende_urgencia_vital": false },
+    { "id": "programa_fae", "nombre": "Programa FAE (oficina regional)", "nivel_semaforo": ["amarillo", "verde"], "atiende_urgencia_vital": false, "nota": "Se busca por región (HU-18), no por distancia." }
+  ],
+  "canales_nacionales": [
+    {
+      "id": "samu-131",
+      "nombre": "Ambulancia (SAMU)",
+      "numero": "131",
+      "descripcion": "Emergencias de salud. Atendido por personal del Ministerio de Salud.",
+      "horario": "24 horas, todos los días",
+      "gratuito": true,
+      "niveles_semaforo": ["rojo"],
+      "prioridad_orden": 1,
+      "uso_recomendado": "Riesgo vital, el NNA o un adulto no responde, lesión grave, sobredosis, intento de hacerse daño.",
+      "verificacion": { "estado": "verificada_fuente_oficial", "fuente": "https://www.bcn.cl/leychile/navegar?idNorma=284665" }
+    },
+    {
+      "id": "carabineros-133",
+      "nombre": "Carabineros de Chile - Emergencias",
+      "numero": "133",
+      "descripcion": "Robos, asaltos, agresiones, violencia en curso u otros hechos que afecten gravemente a las personas.",
+      "horario": "24 horas, todos los días",
+      "gratuito": true,
+      "niveles_semaforo": ["rojo"],
+      "prioridad_orden": 2,
+      "uso_recomendado": "Violencia en curso, posible delito en desarrollo, persona en peligro ahora.",
+      "verificacion": { "estado": "verificada_fuente_oficial", "fuente": "https://www.chileatiende.gob.cl/fichas/139663-fono-emergencias-133" }
+    },
+    {
+      "id": "pdi-134",
+      "nombre": "Policía de Investigaciones (PDI)",
+      "numero": "134",
+      "descripcion": "Denuncia e investigación de delitos, incluidos los que afectan a niños, niñas y adolescentes.",
+      "horario": "24 horas, todos los días",
+      "gratuito": true,
+      "niveles_semaforo": ["rojo"],
+      "prioridad_orden": 3,
+      "uso_recomendado": "Denuncia de posible delito sexual o maltrato grave.",
+      "verificacion": { "estado": "verificada_fuente_oficial", "fuente": "https://www.bcn.cl/leychile/navegar?idNorma=284665" }
+    },
+    {
+      "id": "bomberos-132",
+      "nombre": "Bomberos de Chile",
+      "numero": "132",
+      "descripcion": "Incendios, rescates y emergencias con materiales peligrosos.",
+      "horario": "24 horas, todos los días",
+      "gratuito": true,
+      "niveles_semaforo": ["rojo"],
+      "prioridad_orden": 4,
+      "uso_recomendado": "Incendio o rescate.",
+      "verificacion": { "estado": "verificada_fuente_oficial", "fuente": "https://www.bcn.cl/leychile/navegar?idNorma=284665" }
+    },
+    {
+      "id": "fono-ninos-147",
+      "nombre": "Fono Niños 147 (Carabineros)",
+      "numero": "147",
+      "descripcion": "Orientación y apoyo gratuito y confidencial si un niño, niña o adolescente está siendo víctima de amenazas o vulneración de sus derechos; permite ingresar denuncias.",
+      "horario": "por_confirmar",
+      "gratuito": true,
+      "niveles_semaforo": ["rojo", "amarillo"],
+      "prioridad_orden": 5,
+      "uso_recomendado": "Sospecha o relato de vulneración de derechos de un NNA.",
+      "verificacion": { "estado": "verificada_fuente_oficial", "fuente": "https://www.chileatiende.gob.cl/fichas/385-fono-nino-147", "nota": "ChileAtiende muestra un horario ambiguo; confirmar con Carabineros antes de publicar el horario." }
+    },
+    {
+      "id": "fono-familia-149",
+      "nombre": "Fono Familia 149 (Carabineros)",
+      "numero": "149",
+      "descripcion": "Orientación y denuncia en situaciones de violencia intrafamiliar.",
+      "horario": "24 horas, todo el año",
+      "gratuito": true,
+      "niveles_semaforo": ["rojo", "amarillo"],
+      "prioridad_orden": 6,
+      "uso_recomendado": "Violencia intrafamiliar, conflicto grave en el hogar.",
+      "verificacion": { "estado": "verificada_fuente_oficial", "fuente": "https://www.chileatiende.gob.cl/fichas/28630/1/pdf" }
+    },
+    {
+      "id": "prevencion-suicidio-4141",
+      "nombre": "Línea de Prevención del Suicidio *4141",
+      "numero": "*4141",
+      "descripcion": "Línea gratuita y confidencial del Ministerio de Salud, atendida por psicólogos. Se llama desde celulares.",
+      "horario": "24 horas, todos los días",
+      "gratuito": true,
+      "niveles_semaforo": ["rojo", "amarillo"],
+      "prioridad_orden": 7,
+      "uso_recomendado": "Ideas de hacerse daño o crisis de salud mental asociada al suicidio, del cuidador o del NNA.",
+      "verificacion": { "estado": "verificada_fuente_oficial", "fuente": "https://www.minsal.cl/ministerio-de-salud-anuncio-fono-4141-de-prevencion-del-suicidio/" }
+    },
+    {
+      "id": "salud-responde",
+      "nombre": "Salud Responde",
+      "numero": "600 360 7777",
+      "descripcion": "Orientación de salud y contención emocional del Ministerio de Salud.",
+      "horario": "por_confirmar",
+      "gratuito": true,
+      "niveles_semaforo": ["amarillo"],
+      "prioridad_orden": 8,
+      "uso_recomendado": "Dudas de salud o medicación del NNA que no son urgencia vital; apoyo en salud mental.",
+      "verificacion": { "estado": "fuente_secundaria", "fuente": "https://www.isl.gob.cl/wp-content/uploads/2026/01/5-FICHA-LI%CC%81NEAS-CONTACTOS-Y-SERVICIOS-DE-APOYO-EN-SALUD-MENTAL-EN-CHILE.pdf", "nota": "Las fuentes consultadas informan horarios y opciones de menú distintos; confirmar en saludresponde.minsal.cl." }
+    },
+    {
+      "id": "violencia-mujer-1455",
+      "nombre": "Orientación en violencia contra la mujer 1455",
+      "numero": "1455",
+      "descripcion": "Línea de orientación para mujeres que viven violencia.",
+      "horario": "por_confirmar",
+      "gratuito": true,
+      "niveles_semaforo": ["rojo", "amarillo"],
+      "prioridad_orden": 9,
+      "uso_recomendado": "Cuidadora que vive violencia de pareja.",
+      "verificacion": { "estado": "fuente_secundaria", "fuente": "https://desarrolloestudiantil.unab.cl/wp-content/uploads/2026/04/Dipitico-eres-importante-abril-2026.pdf", "nota": "Confirmar con el Servicio Nacional de la Mujer y la Equidad de Género antes de publicar." }
+    },
+    {
+      "id": "informaciones-139",
+      "nombre": "Fono Informaciones 139 (Carabineros)",
+      "numero": "139",
+      "descripcion": "Consultas no urgentes sobre unidades policiales, tribunales y otros temas. No es una línea de emergencia.",
+      "horario": "por_confirmar",
+      "gratuito": true,
+      "niveles_semaforo": ["verde"],
+      "prioridad_orden": 10,
+      "uso_recomendado": "Ubicar una unidad policial cuando no hay urgencia.",
+      "verificacion": { "estado": "verificada_fuente_oficial", "fuente": "https://www.chileatiende.gob.cl/fichas/139944/1/pdf" }
+    }
+  ],
+  "canales_por_validar": [
+    { "nombre": "Línea de Mejor Niñez / Fono Infancia", "motivo": "No se pudo verificar número ni horario vigente en esta compilación. Debe validarlo el Observatorio." },
+    { "nombre": "Contacto de emergencia fuera de horario de cada dupla", "motivo": "Lo registra cada dupla en el backoffice (HU-43); no es un dato nacional." },
+    { "nombre": "Teléfono del Servicio de Protección Especializada", "motivo": "Debe ser confirmado con el Servicio antes de publicarse." }
+  ],
+  "guiones_contencion": {
+    "_nota": "Textos fijos, escritos por humanos y validados por el Observatorio. Nunca se generan con el LLM. Principio: calma, frases cortas, una sola indicación a la vez, sin preguntas, sin orientar sobre el hecho. Los números se muestran primero y el texto después.",
+    "general_rojo": {
+      "titulo": "Estamos contigo. Vamos por partes.",
+      "texto": "Lo que cuentas es importante y no tienes que resolverlo sola ni solo. Respira hondo una vez. Ahora llama al número que aparece abajo: te van a ayudar.",
+      "pasos": [
+        "Si hay peligro ahora, llama al 133.",
+        "Si alguien necesita atención de salud, llama al 131.",
+        "Cuando estés a salvo, avisa a tu dupla con el botón «Preparar mensaje»."
+      ]
+    },
+    "riesgo_vital": {
+      "titulo": "Llama ahora al 131",
+      "texto": "Quédate con la persona. Una llamada basta: el equipo te va a ir guiando.",
+      "pasos": [
+        "Llama al 131 con el botón de abajo.",
+        "Quédate cerca y no la dejes sola.",
+        "Si hay violencia o peligro, llama también al 133."
+      ]
+    },
+    "posible_delito_contra_nna": {
+      "titulo": "Gracias por contarlo. Lo importante es cuidar al niño o niña.",
+      "texto": "Puedes hacer una denuncia hoy mismo. Te dejamos los canales que corresponden. No tienes que investigar ni preguntarle más.",
+      "pasos": [
+        "Llama al 147 o al 134 con los botones de abajo.",
+        "Mantén al niño o niña acompañado y en un lugar seguro.",
+        "Avisa a tu dupla cuando puedas."
+      ]
+    },
+    "ideas_de_hacerse_dano": {
+      "titulo": "No estás sola. No estás solo.",
+      "texto": "Lo que sientes importa y hay personas listas para escucharte ahora. Puedes llamar al *4141: es gratis y atiende a toda hora.",
+      "pasos": [
+        "Llama al *4141 desde tu celular.",
+        "Si estás en peligro inmediato, llama al 131.",
+        "Si puedes, busca a alguien de confianza para que te acompañe."
+      ]
+    }
+  },
+  "establecimientos": {
+    "_nota": "Vacío por diseño. No se incluyen datos de memoria ni inventados. Poblar desde la capa pública 'Establecimientos de Salud' del geoportal del Ministerio de Salud (CESFAM, CECOSF, SAPU, SAR, SUR, hospitales) y desde el listado oficial de unidades de Carabineros y de la PDI. Cada registro debe pasar validación del curador antes de publicarse.",
+    "esquema_registro": {
+      "id": "string único",
+      "tipo": "uno de tipos_establecimiento.id",
+      "nombre": "string",
+      "direccion": "string",
+      "comuna": "string",
+      "region": "string",
+      "latitud": "number (WGS84)",
+      "longitud": "number (WGS84)",
+      "telefono": "string opcional",
+      "horario": "string; 24h para urgencias vitales",
+      "atiende_urgencia": "boolean",
+      "fuente": "URL de la fuente oficial",
+      "fecha_actualizacion": "YYYY-MM-DD",
+      "verificado_por": "usuario curador"
+    },
+    "registros": []
+  }
+}

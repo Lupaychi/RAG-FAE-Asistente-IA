@@ -1,0 +1,33 @@
+=== FUENTE F042 | CATEGORÍA: CAT-02 | NIVEL: texto_completo | IDIOMA: en ===
+TÍTULO: Lynes, D., y Sitoe, A. (2019). Disenfranchised grief: The emotional impact experienced by foster carers on the cessation of a placement. Adoption & Fostering, 43(1), 22–34. https://doi.org/10.1177/0308575918823433
+AUTOR: Lynes, D., y Sitoe, A (2019)
+DOI: 10.1177/0308575918823433
+URL: https://research.edgehill.ac.uk/en/publications/disenfranchised-grief-the-emotional-impact-experienced-by-foster--2/
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Lynes, D., y Sitoe, A. (2019). Disenfranchised grief: The emotional impact experienced by foster carers on the cessation of a placement. Adoption & Fostering, 43(1), 22–34. https://doi.org/10.1177/0308575918823433
+Autor/Institución: Lynes, D., y Sitoe, A (2019) | País: Internacional
+Sección: Familias de acogida: compromiso, duelo y acompañamiento
+Objetivo / Aporte: Duelo no reconocido de familias acogedoras al término del acogimiento; recomienda preparar y apoyar ese duelo.
+Muestra y Metodología:  | Documento/estudio según fuente
+Hallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.
+Burnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.
+Recomendaciones Prácticas FAE: Duelo no reconocido de familias acogedoras al término del acogimiento; recomienda preparar y apoyar ese duelo.
+
+--- CONTENIDO EXTRAÍDO (TEXTO_COMPLETO) ---
+This study used a qualitative approach to explore the lived experience of UK foster carers when a child is ‘moved on’ from a placement. It focussed specifically on the experience of loss. In most cases participants reported loving the child as their own and described their surprise at experiencing profound loss and grief, especially when living through their first loss of a foster child. Their experience was one of disenfranchised grief in that the severity of grief was not expected by their social group or by those professionals interacting with them, and participants felt that their loss was not perceived as legitimate; it was not, therefore, given a vehicle for expression. In some cases, participants reported that the experience of disenfranchised grief changed the way in which they approached caring for children, or it resulted in cessation of fostering.
+The implications for practice include preparing foster carers to expect a normal grief response, and the enhancement of peer and professional support during that process.
+Dive into the research topics of 'Disenfranchised grief: the emotional impact experienced by Foster Carers upon the cessation of a placement.'. Together they form a unique fingerprint.
+title = "Disenfranchised grief: the emotional impact experienced by Foster Carers upon the cessation of a placement.",
+abstract = "This study used a qualitative approach to explore the lived experience of UK foster carers when a child is {\textquoteleft}moved on{\textquoteright} from a placement. It focussed specifically on the experience of loss. In most cases participants reported loving the child as their own and described their surprise at experiencing profound loss and grief, especially when living through their first loss of a foster child. Their experience was one of disenfranchised grief in that the severity of grief was not expected by their social group or by those professionals interacting with them, and participants felt that their loss was not perceived as legitimate; it was not, therefore, given a vehicle for expression. In some cases, participants reported that the experience of disenfranchised grief changed the way in which they approached caring for children, or it resulted in cessation of fostering. The implications for practice include preparing foster carers to expect a normal grief response, and the enhancement of peer and professional support during that process.",
+Research output: Contribution to journal › Article (journal) › peer-review
+TY - JOUR
+T1 - Disenfranchised grief: the emotional impact experienced by Foster Carers upon the cessation of a placement.
+AU - Lynes, Dave
+AU - Sitoe, Angela
+PY - 2019/3/18
+Y1 - 2019/3/18
+N2 - This study used a qualitative approach to explore the lived experience of UK foster carers when a child is ‘moved on’ from a placement. It focussed specifically on the experience of loss. In most cases participants reported loving the child as their own and described their surprise at experiencing profound loss and grief, especially when living through their first loss of a foster child. Their experience was one of disenfranchised grief in that the severity of grief was not expected by their social group or by those professionals interacting with them, and participants felt that their loss was not perceived as legitimate; it was not, therefore, given a vehicle for expression. In some cases, participants reported that the experience of disenfranchised grief changed the way in which they approached caring for children, or it resulted in cessation of fostering.
+The implications for practice include preparing foster carers to expect a normal grief response, and the enhancement of peer and professional support during that process.
+AB - This study used a qualitative approach to explore the lived experience of UK foster carers when a child is ‘moved on’ from a placement. It focussed specifically on the experience of loss. In most cases participants reported loving the child as their own and described their surprise at experiencing profound loss and grief, especially when living through their first loss of a foster child. Their experience was one of disenfranchised grief in that the severity of grief was not expected by their social group or by those professionals interacting with them, and participants felt that their loss was not perceived as legitimate; it was not, therefore, given a vehicle for expression. In some cases, participants reported that the experience of disenfranchised grief changed the way in which they approached caring for children, or it resulted in cessation of fostering.
+The implications for practice include preparing foster carers to expect a normal grief response, and the enhancement of peer and professional support during that process.

@@ -1,0 +1,2053 @@
+=== FUENTE F087 | CATEGORÍA: CAT-02 | NIVEL: texto_completo | IDIOMA: en ===
+TÍTULO: An ecological perspective on what helps and hinders the well-being and role satisfaction of foster carers: A systematic scoping review
+AUTOR: Miko, A., McPherson, L. & Hindman, E. (2026)
+DOI: 10.1016/j.childyouth.2026.108993
+URL: https://ap-st01.ext.exlibrisgroup.com/61SCU_INST/upload/1794422518160/1-s2.0-S019074092600246X-main.pdf?AccessRightAllowDownload=true&Expires=1794422639&Signature=LB0xDtS-4x9Dof2KyuQmIcC-6ZI5X8CqhdihszXaP8fUjdDqilsEtY5rVNp5xJJclw~Csi3~YuCpciMbgpVwRPMZYuLu2JlKbxIxBRumxTCRivpjYXrZLsByk5qW-C9twG6uxGUE2Uo-QHANrBl0xnynUZqC~sh2PJRCNJJ40dX9eKOrgGy7oMhZhu3AA~5LeAxo4o9CDY-aZIKUAyUYuFs3ml~fWla670LceWiX76uzz2TilUmUtTmv2avDLXDT~TImuVhkkJ6uonzSMeEBeByih1rMSIXCkHbEbqZv0HKhSnyu5OogkLhHLKmdphIn~r09s2qUaCfB3sIxOKuHPA__&Key-Pair-Id=APKAJ72OZCZ36VGVASIA
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: An ecological perspective on what helps and hinders the well-being and role satisfaction of foster carers: A systematic scoping review
+Autor/Institución: Miko, A., McPherson, L. & Hindman, E. (2026) | País: Internacional
+Sección: Autocuidado y Bienestar (Internacional)
+Objetivo / Aporte: Identificar factores que favorecen/obstaculizan bienestar y satisfacción desde enfoque ecológico.
+Muestra y Metodología: 60 artículos revisados | Scoping review sistemática; PRISMA; análisis temático reflexivo
+Hallazgos y Bienestar: Bienestar depende de habilidades, relaciones, servicios y factores sistémicos; estrés surge de trauma, poco apoyo y tensión del sistema.
+Burnout / Trauma Secundario: Incluye desgaste/estrés como resultado ecológico.
+Recomendaciones Prácticas FAE: Enfoque integral: autocuidado individual + apoyo relacional + procesos de agencia + cambios sistémicos.
+
+--- CONTENIDO EXTRAÍDO (TEXTO_COMPLETO) ---
+[Página 1]
+Please do not remove this page
+An ecological perspective on what helps and
+hinders the well-being and role satisfaction of
+foster carers: A systematic scoping review
+Miko, Amy; McPherson, Lynne; Hindman, Emily
+https://researchportal.scu.edu.au/esploro/outputs/journalArticle/An-ecological-perspective-on-what-helps/991013372707802368/filesAndLinks?index=
+Miko, A., McPherson, L., & Hindman, E. (2026). An ecological perspective on what helps and hinders the
+well-being and role satisfaction of foster carers: A systematic scoping review. Children and Youth Services
+Review, 186, Article 108993. https://doi.org/10.1016/j.childyouth.2026.108993
+Published Version: https://doi.org/10.1016/j.childyouth.2026.108993
+Document Version: Published (Version of record)
+Downloaded On 2026/11/12 05:41:56 +1100
+© 2026 The Author(s).
+Research:Open
+CC BY V4.0
+crossconnect@scu.edu.au
+Southern Cross University Cross Connect: https://researchportal.scu.edu.au/esploro/
+Please do not remove this page
+
+[Página 2]
+An ecological perspective on what helps and hinders the well-being and
+role satisfaction of foster carers: A systematic scoping review
+Amy Miko a,*
+, Lynne McPherson b
+, Emily Hindman a
+a Faculty of Health, Southern Cross University, PO Box 157, Lismore, NSW 2480, Australia
+b Centre for Children and Young People, Faculty of Health, Southern Cross University, PO Box 157, Lismore, NSW 2480, Australia
+A R T I C L E I N F O
+Keywords:
+Foster care
+Well-being
+Role satisfaction
+Ecological theory
+Scoping review
+A B S T R A C T
+Foster carers play a pivotal role in caring for children who cannot reside with their biological parents. However,
+they also face unique challenges that shape their caring experience and overall well-being. In light of recruitment
+and retention issues, a systematic scoping review was conducted to explore factors that influence well-being
+outcomes and role satisfaction in foster carers. Peer-reviewed research articles were screened using PRISMA.
+Ultimately, sixty scholarly, peer-reviewed articles were included and examined using reflexive thematic analysis.
+Analysis was driven by social-ecological theory in acknowledgment of the significant relational and systemic
+influences on the fostering experience. Foster carer well-being and role satisfaction appear to be influenced by 1)
+individual traits, skills and experiences, 2) formal and informal relationships, 3) case management and agency
+processes and 4) systemic, legal and socio-cultural factors. The review highlights the complex interrelationship
+between foster carers, their community and the broader child welfare system. It emphasises the need for
+collaborative and trauma-informed approaches to supporting foster carers. These findings have implications for
+research as well as practice and policy development, given that, ultimately, positive outcomes for foster carers
+can have positive impacts on the children in their care.
+1. Introduction
+Foster carers play a critical role in the child welfare system,
+providing children and young people with a safe, often temporary,
+alternative to living at home with their birth parents. Whilst foster care
+systems vary considerably across jurisdictions in terms of legislative
+frameworks, funding structures and organisational governance, com­
+mon challenges around carer recruitment, retention, well-being and role
+satisfaction have been documented internationally (Colton et al., 2008;
+Cameron et al., 2016). Recent Australian data indicate approximately
+8,000 foster carers in Australia with active placements, with a negative
+trend in recruitment and retention (Australian Institute of Health and
+Welfare, 2024). The United Kingdom has also experienced similar
+trends, with significant proportions of households deregistering each
+year (Ofsted, 2023). Consistent with legislative and child placement
+principles, reductions in recruitment may partly reflect a preference for
+placing children in kinship care (State Government of Victoria, 2005).
+However, there remains a consistent proportion of children who cannot
+access kinship placements and thus rely on available foster carer
+placements (Australian Institute of Health and Welfare, 2024).
+Across Europe, foster care is the preferred intervention for children
+who cannot live with their birth families or kin. Yet as rates of children
+in care rise across many European states, pressure on child welfare
+services to maximise the quality and supply of foster care continues to
+increase (Cameron et al., 2016). Similarly, in the United States, foster
+parent recruitment and retention have been identified as urgent issues,
+with research indicating that a majority of foster parents serve between
+8 and 14 months, and high rates of turnover ranging between 30 and 50
+per cent have been consistently reported (Hanlon et al., 2021; Williams
+et al., 2023).
+Given the ongoing need for out-of-home placements paired with
+decreases in the number of foster parents and length of time fostering,
+child welfare agencies across multiple countries are experiencing
+shortages in available foster family homes (Williams et al., 2023). These
+shortages then have an impact on foster children. In Australia, the
+reduction in available foster carer placements has resulted in high-cost
+emergency placement arrangements for children, including hotels and
+serviced apartments (NSW Ombudsman, 2024). Between 2020 and
+2023, there was a 37 per cent increase in children over 12 years old
+placed in these alternative care arrangements, such as motels, in New
+* Corresponding author.
+E-mail addresses: a.miko.10@student.scu.edu.au (A. Miko), lynne.mcpherson@scu.edu.au (L. McPherson), emily.hindman@scu.edu.au (E. Hindman).
+Contents lists available at ScienceDirect
+Children and Youth Services Review
+journal homepage: www.elsevier.com/locate/childyouth
+https://doi.org/10.1016/j.childyouth.2026.108993
+Received 9 February 2026; Received in revised form 28 March 2026; Accepted 21 April 2026
+Children and Youth Services Review 186 (2026) 108993
+Available online 25 April 2026
+0190-7409/© 2026 The Author(s). Published by Elsevier Ltd. This is an open access article under the CC BY license ( http://creativecommons.org/licenses/by/4.0/ ).
+
+[Página 3]
+South Wales (NSW Ombudsman, 2024). Patterns of placement insta­
+bility, carer shortage and increasing placement complexity have also
+been documented across the United Kingdom, United States and Europe,
+where the demand for foster placements continues to outpace the
+available supply of carers (Cameron et al., 2016; Hanlon et al., 2021;
+Williams et al., 2023). An international and cross-cultural analysis
+identified shared global themes in the recruitment and retention of
+foster carers, suggesting that the challenges facing foster care systems
+are not necessarily isolated to any single country but reflect broader
+structural and cultural pressures within child welfare systems world­
+wide (Colton et al., 2008).
+The requirements of foster carers are vast as they are entrusted with
+the care of vulnerable children, often with highly complex needs
+(Awwad-Tabry, 2024; FCAV, 2024). Foster carers face numerous prac­
+tical challenges, including caring for children with disabilities or com­
+plex emotional and behavioural presentations, having multiple
+placements, needing to balance employment and self-care with
+parenting duties, care team meetings, family contact arrangements,
+child medical and mental health appointments, and court dates (Barnett
+et al., 2018; Leake et al., 2019; Miko et al., 2023; Tonheim & Iversen,
+2019). Additionally, carers encounter unique emotional and mental
+challenges, including being exposed to a child's trauma history, expe­
+riencing grief and loss when children leave their care, and navigating the
+impact of foster care on their biological children (Diogo & Branco, 2020;
+Riggs, 2021; Tonheim & Iversen, 2019). These challenges can lead to
+stress, fatigue, vicarious trauma, feelings of hopelessness, and burnout
+(FCAV, 2024; Newquist et al., 2020).
+This situation is not only problematic for foster carers but also has
+concerning implications for the well-being of foster children and the
+stability of placements. As child welfare systems lose experienced carers,
+children face precarious accommodation situations and further risk of
+harm. Further, the system also loses the skills and wisdom gained by
+experienced foster carers. Thus, foster care agencies and child welfare
+systems must understand how to promote the well-being and satisfaction
+of foster carers, taking their unique circumstances, placement charac­
+teristics, and support needs into account (Miller, Green, et al., 2019).
+Foster carer well-being and role satisfaction feed into the experience
+of foster children, who require a significant amount of support, under­
+standing, connection and self-regulation from their carers (Ciftci et al.,
+2025). If a foster carer feels strained, frustrated, or overwhelmed, their
+capacity to be attuned and responsive to their foster child is limited. This
+experience is termed 'blocked care', a concept delineated by Baylin and
+Hughes (2016) and reflects how a foster parent's capacity to be reflec­
+tive, regulated and flexible is impacted by significant stress. Whilst
+foster carers are often encouraged to parent therapeutically, and in a
+way that promotes trauma recovery (Schofield et al., 2013; Vander­
+faeillie et al., 2020), Ottaway and Selwyn (2016) query the extent to
+which foster carers are supported to do this. How embedded caregiver
+well-being is within the child welfare system can be debated, with foster
+carers expressing varying degrees to which the systems around them
+provide practical and emotional support (Dowdy-Hazzlet & Clark, 2024;
+Miko et al., 2023).
+The concept of well-being, whilst central to this review, warrants
+consideration given the complexity of its definition within both the
+broader literature and the foster care context specifically. Independent
+of foster care research, well-being has been conceptualised as a broad
+and multi-dimensional concept, with associated factors including
+happiness, prosperity, social connectedness, life satisfaction and a sense
+of meaning (Ruggeri et al., 2020). The World Health Organisation
+(2026) defines positive mental health as a state of well-being in which
+the individual realises their own abilities, can cope with the normal
+stresses of life, can work productively and fruitfully, and is able to
+contribute to their community. Despite being the subject of sustained
+sociological and psychological enquiry, a clear and agreed con­
+ceptualisation of well-being remains elusive (Jarden & Roache, 2023),
+and this ambiguity is particularly evident within the foster care
+literature. Whilst some studies have attempted to measure foster carer
+well-being using established scales such as the Parental Mental Health
+Scale and the Parental Stress Scale (Harding et al., 2020), these tools
+predominantly capture the presence or absence of stress and anxiety and
+do not account for the broader dimensions of well-being reflected in the
+literature, including social connectedness, financial stability, physical
+health and opportunities for meaning-making (Harding et al., 2020;
+Ruggeri et al., 2020).
+Using Bronfenbrenner's (1979, 2005) social-ecological model as an
+organising framework, well-being can be understood as the product of a
+combination of individual traits and circumstances, as well as relational,
+environmental, systemic and cultural factors. Within foster care specif­
+ically, well-being must be considered in the context of the inevitable
+challenges associated with the role, including trauma exposure, systemic
+limitations and the emotional demands of caring for vulnerable chil­
+dren. A recent meta-synthesis by Findley and Praetorius (2023) indi­
+cated that significant contributors to foster carer stress in the US
+included feeling disrespected and unsupported by case managers, poor
+communication and parenting stress. These results suggest a complex
+interplay between the various systems surrounding foster carers,
+significantly contributing to well-being outcomes. Nevertheless, the
+ambiguity in how foster carer well-being is conceptualised and
+measured presents a challenge for agencies seeking to identify and
+address the support needs of foster carers, and underscores the need for a
+more comprehensive and contextually grounded framework for under­
+standing foster carer well-being. Whilst foster care systems vary greatly,
+understanding what conditions cultivate well-being and role satisfaction
+within foster care is essential for improving long-term role satisfaction
+and commitment and, consequently, outcomes for children in care.
+1.1. Review aims
+The objective of this scoping review was to develop a theoryinformed examination of the international literature relating to factors
+that promote and inhibit well-being and role satisfaction in foster carers.
+Situated within a PhD focused on the Australian foster care context, this
+review was designed to inform future research into how foster carer
+well-being and role satisfaction can be better conceptualised and
+supported.
+2. Study design and methodology
+2.1. Systematic scoping review
+A systematic scoping review was used to examine the literature
+related to well-being outcomes and role satisfaction in foster carers
+within Australia and internationally. Systematic scoping reviews are
+commonly used to synthesise data, help identify research gaps and
+provide direction for further study (Peters et al., 2022). The review was
+undertaken as per Arksey and O’Malley’s (2005) five-phased approach
+for systematic scoping reviews. The five phases include 1) developing a
+research question, 2) systematically identifying relevant studies, 3)
+screening and identifying relevant studies based on inclusion and
+exclusion criteria, charting the data and collating the results (Arksey &
+O'Malley, 2005).
+2.2. Positionality
+In reflexive thematic analysis, the researcher's perspective and
+positionality are acknowledged and considered integral to the analytic
+process, with critical self-reflection shaping how meaning is constructed
+from the data (Braun & Clarke, 2019; Finlay, 2021). The research team
+brings a range of disciplinary and experiential perspectives to this re­
+view, including psychology, child welfare research, and, importantly,
+lived experience of foster and kinship caring, backgrounds that both
+enrich and inform the interpretive process.
+A. Miko et al.
+Children and Youth Services Review 186 (2026) 108993
+
+[Página 4]
+First author: The lead author identifies as a white Australian, het­
+erosexual, partnered woman. Originally trained as a social worker, she
+spent the first decade of her career in child protection and foster care
+case management roles before retraining as a psychologist. She currently
+works with children, young people, and families across private and
+public settings. She is also an accredited foster carer and is completing a
+PhD focused on foster carer well-being and role satisfaction. These
+intersecting professional and lived experiences meaningfully shaped the
+motivation for and design of this review, informing both the choice of
+theoretical framework and the sensitivity with which findings were
+interpreted. The author recognises, however, that proximity to a
+research topic carries inherent risks of confirmation bias and the un­
+conscious privileging of particular perspectives or findings. To mitigate
+this, the author engaged in ongoing reflexive practices throughout the
+review process, including regular supervision, reflective journaling, and
+consultation with an independent advisory body comprising sectorspecific professionals. These strategies were employed in the spirit of
+the reflexive thematic analysis approach adopted in this review, which
+acknowledges and interrogates the role of the researcher in the analytic
+process.
+Second author: The second author identifies as a white Australian,
+married heterosexual woman, mother of two and grandparent of four.
+She is a Professor of Social Work and acknowledges the privilege that she
+benefits from as a result of educational opportunities available to her,
+and her successful social work and academic career. The second author
+is also a kinship carer for two of her four grandchildren. As such, she is
+both an insider researcher, with lived experience of being a carer of
+children in the statutory child protection system, and an outsider
+researcher as a social work academic. She navigates the complexities of
+role identity with strong collegial support and peer supervision.
+Third Author: The third author recognises that she comes from a nontraditional and less privileged background, while also acknowledging
+the privileged educational opportunities that have shaped her under­
+standing of wellbeing and support. Her work as a psychologist, including
+experience with children, young people, and carers in the out-of-home
+care sector, informs her research on trauma, disadvantage, and access
+to care, as well as the broader social and systemic influences on indi­
+vidual wellbeing. Her positionality reflects a commitment to traumainformed, culturally responsive research grounded in practice. She pri­
+oritises the inclusion of lived experience voices to ensure research is
+ethical, responsive, and meaningful.
+2.3. Theoretical frameworks
+Themes were achieved using a deductive approach. Social-ecological
+theory (Bronfenbrenner, 1979; 2005) was the primary theoretical lens
+through which the data were categorised and analysed. Socialecological theory posits that individuals are inherently connected to
+various relational and environmental systems, and the dynamic re­
+lationships between these systems influence human outcomes. Bron­
+fenbrenner’s (1979) model contains the following layers: 1) the microsystem (an individual’s most immediate environment), 2) the mesosystem (captures the relationships between microsystems), 3) the exosystem (institutions and social systems which a person is impacted by
+but does not have a direct relationship to) and 5) the macro-system (the
+broader socio-cultural forces which influence an individual’s develop­
+ment). Bronfenbrenner's (1979; 2005) social-ecological theory was
+selected for its comprehensive and multi-layered nature, providing an
+organising framework capable of capturing the full range of influences
+on foster carer well-being and role satisfaction, without unduly nar­
+rowing the analytic lens.
+2.4. The five-phased approach
+2.4.1. Phase 1: developing a research question
+This scoping review aims to better understand how to improve
+placement outcomes for children in out-of-home care through the pro­
+motion of self-care, well-being and role satisfaction in foster carers.
+Thus, the question for this scoping review was as follows: From a socialecological perspective, what factors promote or hinder the well-being
+and role satisfaction of foster carers?
+2.4.2. Phase 2: systematically identifying relevant studies
+This phase involved a thorough search of eight databases, including
+PsycINFO, PsycArticles, Scopus, InfoRMIT, Wiley Online, Psychology
+and Behavioural Sciences Collection, ProQuest. Papers were included if
+they were peer-reviewed and published in scholarly journals, and where
+the primary sample consisted of foster carers with outcomes relating to
+well-being, role satisfaction, or conceptually related constructs such as
+burnout, secondary traumatic stress, compassion satisfaction, resilience
+or self-care. Papers needed to be published between 2014 and 2024 in
+the English language. Qualitative and quantitative studies were
+included. Papers were excluded if the primary sample was not foster
+carers or if outcomes did not relate specifically to foster carer well-being
+or role satisfaction.
+Search terms were developed to match the research question and
+included: “foster carer*” OR “foster parent*” OR “foster caregiver*” OR
+“kinship care*”) AND (wellbeing or well-being or well-being OR “role
+satisfaction” OR compassion satisfaction OR “intention to continue
+caring” OR “self-care” OR “quality of life”. A Google Scholar search also
+occurred using the following two search terms: “factors contributing to
+role satisfaction in foster care” and “factors contributing to foster carer
+well-being“. Whilst kinship care terms were included in the search
+strategy to maximise capture of relevant literature, studies were only
+included where outcomes specific to foster carers were clearly reported.
+In cases where studies drew on mixed samples of foster and kinship
+carers, findings were extracted and reported only as they pertained to
+the foster carer population. Search terms and databases were chosen in
+consultation with an academic librarian.
+The initial database search yielded 3,409 papers. Citations for all
+3,409 papers were imported into the online review platform, Covidence
+(Software, 2024). Covidence identified 290 duplicates, which were
+automatically excluded. A further eight duplicates were identified
+manually and also excluded. Titles and abstracts were then screened for
+relevance to the topic; 2,951 papers were excluded at this point. The
+remaining 160 full texts were downloaded, read, and assessed for
+eligibility, of which 100 were excluded. In total, 60 papers were
+included in the scoping review. This process is reflected in the PRISMA
+chart in Fig. 1.
+2.4.3. Phase 3: charting the data
+The data were tabled and outlined the authors, year, title, outcomes,
+key findings and implications (See Table 1). This stage of the review
+allowed for familiarisation with the literature and research outcomes,
+which informed the coding and theme development process.
+2.4.4. Phases 4 and 5: collating and analysing the data
+Consistent with Braun and Clarke's (2022) six stages of thematic
+analysis, the 60 papers were reviewed and coded according to the
+following processes: 1) becoming familiar with and organising the data
+(as part of this process, the characteristics of each of the studies were
+charted in a table; see Table 1), 2) generating initial codes, 3) generating
+themes based on aggregated meaning and theory, 4) reviewing themes
+and subthemes to check for consistency, 5) defining and naming themes
+and subthemes and 6) producing a report which outlines and synthesises
+the findings (Braun & Clarke, 2006, 2022). To answer the research
+question, themes were developed in keeping with Bronfenbrenner’s
+(1979, 2005) social-ecological theory, whereby findings were cat­
+egorised, or coded, according to where they sat within the socialecological model. The final papers included in the review were ana­
+lysed using Reflexive Thematic Analysis, aimed at “developing, ana­
+lysing and interpreting patterns across a qualitative dataset” (pg. 4)
+A. Miko et al.
+Children and Youth Services Review 186 (2026) 108993
+
+[Página 5]
+while encouraging ongoing self-reflection from the researcher about any
+inherent biases or existing perspectives that may impact the iterative
+process (Braun & Clarke, 2022).
+3. Findings
+A total of 60 papers were included in the review. Research designs
+included qualitative (k = 21), quantitative (k = 21) and mixed-methods
+(k = 9) approaches, with two longitudinal studies (Randle et al., 2017;
+Ryder et al., 2022). The literature was from the following countries:
+Australia (n = 12), Belgium (n = 2), Canada (n = 1), Israel (n = 1),
+Norway (n = 1), Portugal (n = 2), Romania (n = 2), South Africa (n = 1),
+Spain (n = 5), United Kingdom (n = 4), United States (n = 29). Partic­
+ipants across all studies were overwhelmingly female, with a smaller
+representation of male, non-binary and transgender foster carers. The
+review findings were conceptualised into the following broad themes:
+Fig. 1. PRISMA chart for systematic scoping review.
+A. Miko et al.
+Children and Youth Services Review 186 (2026) 108993
+
+[Página 6]
+Table 1
+Details of the included studies.
+Authors (year)
+Country/
+Participants (n)
+Findings and implications
+Arroyo et al. (2023)
+United States
+n = 227
+• Both men's and women's perceptions
+of relationship maintenance were
+positively linked to their views on
+conflict management.
+• Perceptions of conflict management
+were negatively associated with their
+own depressive symptoms and
+parenting stress.
+• Prosocial and constructive
+behaviours in couples are connected
+to lower mental distress in foster
+caregivers.
+Awwad-Tabry
+(2024)
+Isreal
+n = 15
+• Foster parents coped with a range of
+emotional challenges and struggles
+but had different perspectives and
+expectations of their role in the foster
+care process.
+• Foster parents highlighted the
+importance of their relationship with
+schools.
+• The nature and quality of
+relationships with schools were
+significant to foster parents.
+Barnett, et al.
+(2018)
+United States
+n = 539
+• Inadequate communication between
+providers and families was
+highlighted.
+• Cultural and legal barriers were
+identified.
+• There is a need for parent training
+and preparation.
+• Parents identified children's
+behaviour problems as the top
+challenge.
+• Over half of parents rated the
+availability of mental health
+providers for attachment and family
+as insufficient.
+Berrick, et al.
+(2016)
+United States
+n = 92
+• Caregivers receiving a foster care
+subsidy were more likely to benefit
+from various child welfare services
+and the children in their care were
+more likely to take advantage of
+services, compared to caregivers who
+did not receive a foster care subsidy.
+• Foster families with fewer financial
+resources are at a greater
+disadvantage.
+Bridger, et al.
+(2020)
+United Kingdom
+n = 187
+• High levels of Secondary Traumatic
+Stress (STS) and burnout were found
+among foster carers.
+• Burnout, compassion satisfaction,
+and primary trauma directly and
+positively predicted STS in
+multivariate model testing.
+• Resilience, empathy, and self-care
+did not show direct associations with
+STS.
+• Self-care had a significant indirect
+effect on STS.
+Brown, et al. (2014)
+Australia
+n = 82
+• Seven key concepts were identified:
+knowledge, breaks, recognition,
+optimism, discipline, patience, and
+determination.
+• Aboriginal foster parents are crucial
+for informing recruitment and
+retention efforts.
+• Aboriginal foster parents are wellsuited to provide care for Aboriginal
+foster children.
+Butler, et al. (2021)
+Northern Ireland
+n = 11
+• Most foster carers experienced
+positive support from family and
+friends.
+Table 1 (continued)
+Authors (year)
+Country/
+Participants (n)
+Findings and implications
+• Those whose family and friends were
+disapproving often felt
+misunderstood and isolated.
+• A clear understanding of the fostering
+role enhanced support from family
+and friends.
+• Implications for practice included
+training opportunities for family and
+friends of foster carers.
+Ciff et al. (2015)
+Romania
+n = 80
+• Professional foster parents who
+received REBT (Rational Emotive
+Behaviour Therapy) experienced
+lower levels of emotional distress.
+• These foster parents also
+demonstrated improved parenting
+behaviours compared to those who
+received standard training.
+• Access to evidence-based, therapeu­
+tic interventions like REBT can
+enhance the mental health and
+parenting capacity of foster carers.
+Cooley et al. (2019)
+United States
+n = 155
+• Social support significantly boosts
+confidence and satisfaction as a foster
+parent.
+• Intense child behaviours are
+negatively linked to foster parent
+confidence and positively linked to
+perceived challenges in fostering.
+• Social support moderates the
+relationship between child behaviour
+problems and the perceived
+challenges of fostering.
+Cooley et al. (2020)
+United States
+n = 150
+• No significant relationships were
+found between Adverse Childhood
+Experiences and foster parent
+outcomes.
+• Foster parents with at least one ACE
+reported more challenges with the
+foster care system.
+• Parental resilience was linked to
+lower stress, higher satisfaction, and
+a greater intent to continue fostering.
+• Researchers and child welfare
+practitioners should focus on training
+and supports that build foster parent
+resilience.
+Denlinger et al.
+(2018)
+United States
+n = 21
+• Poor communication complicated
+daily logistics for foster parents and
+negatively impacted children.
+• Both foster parents and case
+managers noted that being
+overworked creates significant strain
+on relationships and the system.
+• Quality and timely communication
+are crucial for satisfaction in the
+foster mother/case manager
+relationship.
+Diogo et al. (2017)
+Portugal
+n = 11
+• Families are motivated to foster by
+altruism, affection for children, and
+sensitivity to child maltreatment.
+• The foster care role involves
+challenges and rewards related to
+placements, biological parents, and
+the child protection system.
+• Recognition, respect, and support are
+key motivators for continuing to
+foster.
+Diogo et al. (2020)
+Portugal
+n = 10
+• Foster families were classified into
+three types: unconditional, hesitant,
+and retired, based on their
+willingness to stay in foster care.
+• Unconditional foster carers are easier
+to retain.
+(continued on next page)
+A. Miko et al.
+Children and Youth Services Review 186 (2026) 108993
+
+[Página 7]
+Table 1 (continued)
+Authors (year)
+Country/
+Participants (n)
+Findings and implications
+• Hesitant foster carers need additional
+support to prevent them from
+leaving.
+• Key elements for retaining foster
+families include satisfaction with past
+placements, maintaining contact
+with ex-foster children, feelings of
+recognition, quality of social services,
+and team support.
+Dowdy-Hazlett et al.
+(2023)
+United States
+n = 362
+• Foster parents are deeply committed
+to the children and youth they care
+for.
+• They experience both rewarding and
+complex challenges in their
+caregiving.
+• They are affected by systemic failures
+and seek transformation in the child
+welfare system.
+• Changes in child welfare practice and
+policy are needed to support foster
+parent retention and caregiving.
+Dowdy-Hazlett et al.
+(2024)
+United States
+n = 362
+• Latent profile analysis identified
+three subpopulations of foster
+parents: Resourceful, Strained, and
+Disadvantaged.
+• Differences between these groups
+were found in burnout, secondarytraumatic stress, social support,
+training usefulness, and satisfaction.
+• Treating all foster parents as a
+uniform group was ineffective;
+support should be tailored to their
+specific needs and circumstances.
+Frederico et al.
+(2014)
+Australia
+n = 56
+• Carer experience in the Circle
+Program was positive. They were less
+likely to withdraw from foster care
+compared to those in generalist
+programs.
+• Satisfaction among Circle carers was
+linked to feeling valued as a team
+member and having their opinions
+and expertise recognized.
+• Increased placement stability in the
+Circle Program resulted in fewer
+unplanned terminations and better
+outcomes for foster children.
+Fuentes et al. (2015)
+Spain
+n = 157
+• Burden levels were directly related to
+the time children spent in residential
+care and the age of foster fathers.
+• Burden decreased with the length of
+time the child had been with the
+current foster family.
+• Higher burden was reported by carers
+of academically delayed foster
+children.
+• Foster carers highly rated support,
+accessibility, and being listened to.
+• Areas for improvement include better
+information about potential foster
+children and increased financial help.
+Fuentes-Pel´aez
+(2024)
+Spain
+n = 221
+• Kinship carers reported greater ease
+in raising fostered children and
+higher satisfaction with placements
+compared to non-kinship carers.
+• Non-kin foster carers were more
+satisfied with financial support.
+• The positive outcomes of kinship care
+suggest encouraging this type of
+placement in the protection system.
+Geiger et al. (2016)
+United States
+n = 33
+• Empathy identified as an essential
+foundation in the resiliency process.
+• Foster families demonstrated
+empathy in three specific ways. 1)
+with the children they fostered, 2)
+with the biological families of the
+Table 1 (continued)
+Authors (year)
+Country/
+Participants (n)
+Findings and implications
+children, and 2) with the child
+welfare workers.
+Gowan et al. (2023)
+Australia
+n = 148
+• Participants value self-care for main­
+taining well-being and enhancing
+caregiving capacity.
+• Barriers to self-care include multiple
+responsibilities, children’s commit­
+ments, employment, and finances.
+• Facilitators of self-care include social
+and family support, contact with
+other carers, and carer respite.
+• Foster care agencies and the out-ofhome care system should provide
+increased support, resources, and
+education to meet carers' self-care
+needs.
+Griffiths et al.
+(2021)
+United States
+n = 255
+• Perceptions of accomplishment and
+personal impact were the main
+predictors of overall role satisfaction
+for foster parents.
+• Willingness to accept a child who was
+LGBTQ or different from themselves
+also significantly predicted overall
+satisfaction.
+• Significant differences were found
+between public and private foster
+parents regarding satisfaction with
+their caseworker, foster agency,
+overall satisfaction, and willingness
+to accept placements of teenagers or
+children with differences.
+Hannah et al.
+(2018)
+United Kingdom
+n = 131
+• Compassion fatigue was confirmed
+among foster carers, with rates
+similar to those seen in other childfocused professionals.
+• High levels of compassion fatigue
+were linked to lower intent to
+continue fostering and reduced job
+satisfaction.
+• Avoidant cognitive styles, such as
+psychological inflexibility and
+thought suppression, were associated
+with higher compassion fatigue.
+Harding et al.
+(2018)
+Australia
+n = 158
+• Foster carers reported high levels of
+stress.
+• Stress levels were higher for those
+caring for children with significant
+emotional and behavioural problems.
+• Stress and the child's emotional and
+behavioural issues were related to the
+length of time the child had been in
+the current placement and the type of
+child protection court order.
+• The study emphasizes the need for
+individualized services, resources,
+and support for stressed caregivers.
+Harding et al.
+(2020)
+Australia
+n = 210
+• No significant differences in wellbeing scores were found based on
+partner status, gender, or number of
+children in care.
+• High stress in those caring for a child
+in out-of-home care negatively
+affected carer well-being.
+• Kin carers reported significantly
+more mental health concerns and
+greater stress compared to non-kin
+foster carers.
+Jim´enez-Morago
+et al. (2018)
+Spain
+n = 48
+• Foster carers saw themselves as
+highly competent and moderately
+efficient, with high satisfaction in
+their parental role.
+• Key determinants of parental sense of
+competence included carer
+responsiveness, children’s
+(continued on next page)
+A. Miko et al.
+Children and Youth Services Review 186 (2026) 108993
+
+[Página 8]
+Table 1 (continued)
+Authors (year)
+Country/
+Participants (n)
+Findings and implications
+behavioural problems, and changes
+during the foster placement.
+• Perceived parental competence
+should be incorporated into both the
+suitability assessment and training
+designed for foster carers.
+Julien-Chinn et al.
+(2017)
+United States
+n = 1864
+• Elevated risk levels are linked to
+lower levels of healthy foster family
+functioning.
+• Increased family strengths are
+associated with better family
+functioning. Family strengths are a
+stronger predictor of family
+functioning than risks.
+• There are straightforward
+relationships among strengths, risks,
+and family functioning.
+Leake et al. (2019)
+United States
+n = 130
+• Foster parents with children who had
+mental health needs experienced
+significantly more caregiver strain
+than those whose children did not
+require services.
+• Caregivers with graduate degrees
+reported higher levels of both
+objective and subjective caregiver
+strain.
+• Future research should explore the
+relationship between caregiver
+education and strain further,
+potentially using qualitative
+methods.
+Leffler et al. (2022)
+United States
+n = 1,013
+• Three main themes were identified:
+caseworker visitation and
+communication, services and
+supports, and needed resources.
+• Key issues included the need for
+better communication, more services
+and supports, and addressing gaps in
+current resources.
+• Foster parents noted challenges with
+existing resources and a lack of
+needed resources.
+• Agencies should address foster
+parents' needs for communication
+beyond monthly home visits.
+Lietz et al. (2016)
+United States
+n = 20
+• Families discussed the challenges of
+fostering prior to discussing the
+process of healthy coping and
+adaptation.
+• Seven themes emerged from these
+narratives, including: (a) navigating
+the complex child welfare system, (b)
+experiencing difficult emotions
+stemming from transitions of a child
+entering and leaving home, (c)
+obtaining medical and behavioural
+health services for foster children, (d)
+managing difficult behaviours of
+children in care, (e) feeling devalued
+or misunderstood, (g) lacking
+information needed to provide
+adequate care, and (h) adapting to a
+schedule that is full and at times
+overwhelming.
+L´opez et al. (2016)
+Spain
+n = 200
+• Common motivations for becoming a
+foster carer are altruistic.
+• Significant stressors include the
+responsibility of caring for
+traumatised children.
+• Carers expressed a need for increased
+financial support and specialized
+services, such as psychology.
+• Support was needed to address
+uncertainties, feelings of being lost
+Table 1 (continued)
+Authors (year)
+Country/
+Participants (n)
+Findings and implications
+after placements end, and the unique
+characteristics of the child.
+• The lowest satisfaction score was for
+the information received about the
+foster child.
+Lopez et al. (2023)
+United States
+n = 65
+• Higher parental involvement with
+children was linked to lower levels of
+parental stress.
+• Inconsistent discipline and higher use
+of corporal punishment were
+associated with increased stress.
+• Training in positive parenting
+strategies and intervention for those
+using negative behaviour
+modification was important.
+Madden et al.
+(2016)
+United States
+n = 160
+• Foster parents who used a mixture of
+formal and informal respite reported
+positive experiences related to
+respite.
+• Those who received only informal
+respite reported less benefit.
+• Parents who used formal respite
+(either alone or mixed with informal
+respite) reported greater stress
+reduction.
+Mallette et al.
+(2020)
+United States
+n = 12
+• The six themes identified in this study
+included: quality of support and
+people who understand, the strain on
+family relationships, fear of removal,
+lack of support from systems, lack of
+applicable training, preparation and
+support for adoption.
+• This research indicates a need for
+appropriate foster caregiver
+trainings, combined with support
+from both formal and informal
+systems.
+McKeough et al.
+(2017)
+Australia
+n = 300
+• Challenging behaviours are the most
+stressful role demand and the largest
+predictor of carer stress.
+• Many carers expressed a need for
+additional training to support their
+role.
+• Results support previous research
+highlighting the difficulties faced by
+foster carers.
+• Improved support and training are
+needed to ensure better placement
+outcomes, including stability and
+reduced carer attrition.
+McLaren et al.
+(2024)
+Australia
+n = 116
+• Mockingbird Family carers had better
+ProQOL (Professional Quality of Life)
+results compared to usual caregiving.
+• ProQOL was associated with sociodemographic factors like gender,
+foster care experience, and involve­
+ment in community activities.
+• Key determinants of ProQOL
+included communication, training
+relevance, and the quality of
+statutory and agency support.
+Miko et al. (2023)
+Australia
+n = 8
+• Self-care practices are crucial for
+maintaining the physical and mental
+health of foster carers, preventing
+burnout, and enhancing therapeutic
+parenting.
+• Barriers to self-care include systemic
+issues and foster carers' guilt over
+prioritizing their own needs.
+• Self-care requires a collaborative
+approach between foster carers and
+the broader child welfare system.
+• Improved self-care training, re­
+sources, and coaching from agencies
+(continued on next page)
+A. Miko et al.
+Children and Youth Services Review 186 (2026) 108993
+
+[Página 9]
+Table 1 (continued)
+Authors (year)
+Country/
+Participants (n)
+Findings and implications
+may help develop foster carer selfcare capacity.
+Miller et al. (2019)
+United States
+n = 1271
+• Foster parents engage in moderate
+amounts of self-care. Significant dif­
+ferences in self-care scores were
+found based on gender, relationship
+status, health, and financial status.
+• Key predictors of self-care include
+gender, race, sexual orientation,
+employment status, health, and
+financial situation.
+• Future research should use
+qualitative, mixed methods, and
+experimental designs to explore
+barriers and motivators to self-care.
+• Researchers should also investigate
+the relationship between self-care
+and variables relevant to foster
+parenting and family functioning.
+Molano et al. (2023)
+Spain
+n = 49
+• Caregivers’ parental stress and
+children’s age were significant
+predictors of the quality of caregiverchild interactions.
+• Parental sense of competence
+partially mediated the relationship
+between children’s psychological
+adjustment difficulties and
+caregivers’ parental stress.
+• Results point to the need to include
+both self-report and observational
+measures when assessing and inter­
+vening with foster families.
+Newquist et al.
+(2020)
+United States
+n = 10
+• Three main themes emerged: 1)
+Managing or coping with ambiguous
+loss, 2) Systemic impacts of a move or
+removal on a family, 3) Need for
+preparation or support for dealing
+with the loss of a foster child.
+• Implications include improving
+preparation and support for foster
+parents dealing with moves and
+removals.
+• Consideration should be given to less
+abrupt removals of children from
+foster homes.
+Osarhiemen (2020)
+South Africa
+n = 1143
+• Foster parents experienced
+stigmatisation and discrimination;
+undue external interference;
+rejection and isolation and care
+scrutiny and suspicion.
+• Negative public perceptions and
+attitudes towards non-relative foster
+parents are pervasive in South Africa.
+• Deliberate positive government
+policy intervention and social
+engineering was recommended for
+attitude and behaviour change in this
+regard.
+Piel et al. (2017)
+United States
+n = 33
+• Families accessed and benefited from
+social support at micro, meso, and
+macro levels.
+• The importance of relationships and
+interactions between supports was
+highlighted in fostering resilience.
+• Families discussed strategies for
+fostering success by effectively
+accessing, leveraging, and providing
+social support.
+Randle et al. (2017)
+Australia
+n = 137
+• Dissatisfaction was mainly related to
+the agency managing the placement,
+rights, and involvement in the child’s
+planning process.
+• Recommendations included 1)
+identifying individual support needs
+to offer customized support, 2)
+Table 1 (continued)
+Authors (year)
+Country/
+Participants (n)
+Findings and implications
+boosting initial and ongoing training
+was suggested to manage
+expectations and prepare carers.
+• The role of caseworkers in making
+carers feel appreciated and taken
+seriously was crucial.
+Randle et al. (2017)
+Australia
+n = 205
+• Perceived adequacy of agency
+support, pre-placement training,
+money to cover placement expenses,
+and matching between the carer and
+the child are predictive of higher
+foster carer satisfaction.
+• Pre-placement training was also
+important to ensuring higher levels of
+role satisfaction.
+Reisz et al. (2023)
+United States
+n = 55
+• Foster parents with higher total
+Adverse Childhood Experiences
+(ACEs) reported greater attachment
+avoidance and overall parenting
+stress.
+• Higher attachment anxiety was
+linked to increased parental distress
+and defensive responses.
+• ACEs significantly impact parenting
+stress for foster parents.
+• Providing appropriate support was
+crucial to help foster parents manage
+parenting stress and deliver optimal
+care.
+Richardson et al.
+(2018)
+United States
+n = 59
+• Foster mothers reported generally
+low levels of parenting stress.
+• Parenting stress related to fostering
+was negatively associated with the
+quality of the co-parenting
+relationship.
+• Foster mothers could benefit from
+learning how to communicate their
+needs to improve support and reduce
+stress's negative impact on coparenting.
+• Future research should examine the
+combined influence of the quantity
+and quality of foster caregivers'
+support networks on their
+relationships.
+Richardson et al.
+(2022)
+United States
+n = 570
+• Couples where both partners were
+highly mindful reported better
+relationship outcomes, improved
+self-care, and fewer depressive
+symptoms.
+• Trait mindfulness benefits
+individuals and relationships.
+• The findings support the need for
+increased mindfulness training or
+education for foster carers.
+Richardson et al.
+(2022)
+United States
+n = 56
+• Highly dedicated foster caregivers
+often experience higher levels of grief
+after a child leaves, negatively
+impacting their couple relationship
+quality.
+• Relationship efficacy can buffer the
+negative effects of this grief.
+• Providing foster caregiver couples
+with knowledge and skills to improve
+relationship efficacy may enhance
+relationship quality during fostering
+challenges.
+Riggs (2021)
+Australia
+n = 85
+• Four themes were developed: (1)
+Trauma-related behaviours are un­
+predictable and require constant
+attention, (2) Trauma histories are
+always present and make it hard to
+connect, (3) Caring for children with
+a trauma history can be socially
+(continued on next page)
+A. Miko et al.
+Children and Youth Services Review 186 (2026) 108993
+
+[Página 10]
+Table 1 (continued)
+Authors (year)
+Country/
+Participants (n)
+Findings and implications
+isolating, and (4) Lack of agency
+support to understand child's trauma.
+Riggs et al. (2016)
+Australia
+n = 60
+• Compared to families with
+heterosexual parents and families
+formed through either adoption or
+surrogacy, foster families were the
+most scrutinised and negatively
+impacted by government policies.
+• This study suggests the following (1)
+attempt to address the effects of
+social marginalisation upon wellbeing through targeted programmes
+that promote social inclusion and
+minimise unnecessary levels of scru­
+tiny, and (2) involve cohort-specific
+programmes that promote wellbeing
+in ways that are specific to the
+cohort, rather than being based on
+normative assumptions.
+Ryder et al. (2022)
+Australia
+n = 1143
+• 12–20% of carers indicated potential
+concerns for their well-being and
+caregiving.
+• Increased concern was associated
+with carers who were employed,
+worked with non-government orga­
+nizations, and cared for multiple
+foster children.
+• Lower concern was reported by
+carers satisfied with caseworker
+assistance.
+Sharda (2022)
+United States
+n = 148
+• Parenting stress was significantly,
+and negatively related to foster
+parent well-being. Further, social
+support functions as a moderator, or
+buffer, in this relationship.
+• Foster parents who indicated higher
+levels of social support reported
+being less negatively impacted by
+parenting stress.
+Shklarski (2019)
+United States
+n = 12
+• Semi-structured interviews with
+active foster parents identified seven
+key skills relevant to successful
+fostering and retention.
+• Four dilemmas were noted:
+relationships with caseworkers,
+biological families, children, and
+internal dilemmas.
+• The study recommended further
+research into respite services and
+their impact on foster children and
+families.
+Steen et al. (2023)
+United States
+n = 46
+• Higher levels of Secondary Traumatic
+Stress and Post-Traumatic Growth
+were reported by those seeking reli­
+gious or spiritual help.
+• STS was significantly higher among
+younger and white foster parents.
+• Further attention may be needed for
+conceptual and methodological
+issues in measuring stress.
+• Future research should focus on
+stress related to interactions with the
+foster care system as well as STS from
+directly serving foster children.
+Teculeasa et al.
+(2023)
+Romania
+n = 165
+• The relationship between foster
+parents’ sensitivity towards trauma
+and their job satisfaction can be
+better understood with the
+contribution of compassion fatigue.
+• The importance of considering
+interventions for increasing foster
+parents’ trauma knowledge and skills
+was highlighted.
+Tonheim et al.
+(2019)
+Norway
+n = 132
+• Foster parents rated several relevant
+causes of placement disruption: the
+Table 1 (continued)
+Authors (year)
+Country/
+Participants (n)
+Findings and implications
+child's behaviour, concern for the
+well-being of their biological
+children, and lack of support from the
+Child Welfare Service.
+• Although the child's behaviour was
+the cause most frequently reported in
+the quantitative data, CWS-related
+factors such as poor collaboration,
+not being valued and listened to,
+insufficient support and follow-up,
+and a mismatch between the child's
+needs and the foster carers' capacity
+were reported most frequently in the
+qualitative data.
+• Effective collaboration with the CWS,
+including respect, recognition,
+support, and follow-up, was crucial
+for reducing placement disruption
+risk.
+Turner et al. (2023)
+United Kingdom
+n = 14
+• Three broad themes pertain to
+commitment and the meeting of
+young children's needs in short-term
+foster care: Influence, Timescales and
+Choice in the fostering role.
+• These themes were found to house
+both drivers of, and barriers to,
+commitment in short-term care,
+which are influenced by systemic
+normalisations of fostering practices.
+• Emotional investment occurs in
+short-term foster care. When carers
+are invested, they have more positive
+placement experiences.
+Vanderfaeillie et al.
+(2016)
+United States
+n = 86
+• No differences in support needs were
+found between foster mothers and
+fathers.
+• Both foster mothers and fathers had
+higher support needs for dealing with
+birth parents compared to managing
+the foster child's problem behaviour.
+• Satisfaction with collaboration with
+the foster care worker, recognition,
+and reunification did not differ
+between foster mothers and fathers.
+• Acknowledging foster parents as
+experts on their foster child and
+consulting them on important
+decisions can significantly enhance
+their satisfaction.
+Vanderfaeillie et al.
+(2020)
+Belgium
+n = 1216
+• Foster parents reported limited
+support needs and high satisfaction
+scores.
+• Increased behavioural problems of
+the foster child and shorter intervals
+between visits with the birth family
+were linked to higher support needs.
+• Higher behavioural problems, less
+non-professional support, and nonkinship care were associated with
+lower satisfaction.
+Vanschoonlandt
+et al. (2014)
+Belgium
+n = 282
+• Foster mothers who felt less
+competent in managing their child
+reported higher support needs.
+• Support needs related to difficult
+behaviours were predicted by the
+foster mother’s age, type of foster
+care, and number of biological
+children.
+• Support needs related to parenting
+were predicted by the quality of
+support from the foster care worker
+and the number of foster children.
+Whitt-Woosley et al.
+(2020)
+United States
+n = 1213
+• Foster parents are affected by
+secondary traumatic stress (STS).
+(continued on next page)
+A. Miko et al.
+Children and Youth Services Review 186 (2026) 108993
+
+[Página 11]
+Individual factors influencing well-being and role satisfaction
+Interpersonal and interactional factors influencing well-being and
+role satisfaction
+Institutional and organisational factors influencing well-being and
+role satisfaction
+Socio-cultural factors that influence well-being and role satisfaction
+Each broad theme includes several subthemes that highlight the
+complex and multifaceted nature of well-being and role satisfaction for
+foster carers.
+3.1. Individual factors influencing well-being and role satisfaction
+This theme explores what the research says about the resources,
+traits, skills and experiences of foster carers that influence their wellbeing outcomes and role satisfaction.
+3.1.1. Demographics and resources
+Nine studies commented on demographic and resource factors that
+influence well-being, the fostering experience and satisfaction in the
+role. In one Spanish study, the age of foster carers was significantly
+associated with role satisfaction, with older carers feeling more satisfied
+than younger carers (Jim´enez-Morago et al., 2018). Older foster carers
+were also reported to experience lower levels of secondary traumatic
+stress (STS) (Steen & Bernhardt, 2023), and higher levels of mindfulness
+(Richardson, Pettit, et al., 2022). Further, men and women in a couple
+who identified as non-white and had been in a relationship for longer
+also reported higher levels of mindfulness (Richardson, Mallette, et al.,
+2022). Males were found to engage in more self-care (Miller, Cooley,
+et al., 2019) while female carers were reported to experience signifi­
+cantly higher levels of secondary traumatic stress (McLaren et al., 2024).
+Male and female foster carers were reported to experience the same level
+of care satisfaction (Vanderfaeillie et al., 2016).
+Carers in paid employment experienced greater concerns about wellbeing compared to carers not in paid work (Ryder et al., 2022). These
+carers found it difficult to meet the expectations of caseworkers (e.g.
+meetings, training, appointments, contact) and had little time for their
+own self-care (Ryder et al., 2022). Foster carers also reported finding it
+difficult to balance the care of their foster child and other family com­
+mitments (Ryder et al., 2022). Religious foster carers, or those who
+“sought assistance from a higher power”, were identified as reporting
+significantly higher levels of post-traumatic growth, despite also expe­
+riencing higher levels of STS (Steen & Bernhardt, 2023). A belief in a
+higher power or purpose was seen by many foster carers as a factor that
+enhanced their resilience and provided comfort during times of diffi­
+culty (Brown et al., 2014).
+3.1.2. Internal traits of the foster carer
+Fifteen papers described how the emotional, personality and char­
+acter traits of foster carers impacted their well-being and role satisfac­
+tion. Foster carers were described as altruistic people, many of whom are
+motivated by wanting to ‘make the world a better place’ or support those
+in need (Awwad-Tabry, 2024; Diogo & Branco, 2017). Participants
+expressed that the difficult or frustrating components of foster care are
+“worth it” (p. 5) because of the ability to make a positive contribution to
+society (Diogo & Branco, 2017). Altruism was also found to be condi­
+tional, with families needing to continuously evaluate the impact of
+fostering on family and individual well-being to maintain balance
+(Diogo & Branco, 2017). Some foster carers described themselves as selfsacrificing and reported experiencing feelings of guilt or concern about
+negative evaluation from their agency and child welfare staff should
+they set boundaries or ask for help (Miko et al., 2023). However, without
+the ability to self-advocate, foster carers are at greater risk of stress,
+burnout, and placement disruption (Miko et al., 2023; Tonheim &
+Iversen, 2019).
+Traits that enhance the well-being of foster carers include greater
+resilience and trait mindfulness, high levels of fostering self-efficacy,
+adaptability and creativity (Jim´enez-Morago et al., 2018; Richardson,
+Pettit, et al., 2022; Tonheim & Iversen, 2019). For example, foster care
+couples with higher trait mindfulness were more likely to experience a
+stronger couple identity, more positive conflict management skills,
+higher levels of self-care and lower levels of depression and parenting
+stress (Richardson, Pettit, et al., 2022). Resilience was also associated
+with lower parental stress, higher role satisfaction and intent to continue
+fostering (Cooley et al., 2020). The ability to tolerate uncertainty and be
+flexible was also found to reduce internal tension or distress associated
+with fostering (Shklarski, 2019).
+Specific mental health factors that impact foster carers’ overall wellbeing and role satisfaction include experiences of grief and loss when
+placements end, fatigue and exhaustion, stress, burn-out and vicarious
+or secondary traumatic stress (McLaren et al., 2024; Newquist et al.,
+2020; Riggs, 2021; Teculeasa et al., 2023; Whitt-Woosley et al., 2020).
+In one study, frequent indirect exposure to child trauma was reported to
+be the norm, but individuals with higher levels of compassion satisfac­
+tion reported lower levels of burnout and secondary traumatic stress
+(McLaren et al., 2024). High compassion fatigue was found to be asso­
+ciated with reduced intent to continue fostering and poorer role satis­
+faction (Hannah & Woolgar, 2018). Further, avoidant cognitive styles,
+such as psychological inflexibility and thought suppression, were asso­
+ciated with compassion fatigue (Hannah & Woolgar, 2018).
+3.1.3. Skills of the foster carer
+Nine papers discussed practical skills foster carers use, which influ­
+ence well-being and role satisfaction outcomes. Skills such as boundarysetting, advocacy and assertiveness were found to be vital in enabling
+foster carers to communicate their needs, access information and set
+parameters around what placements they would accept and what sup­
+port services they require (Lietz, Julien-Chinn, et al., 2016; Miko et al.,
+2023; Shklarski, 2019). Self-care was viewed as an essential component
+of reducing burnout, secondary traumatic stress, and attrition (Bridger
+et al., 2020; Gowan et al., 2023). Foster carers with reduced resource­
+fulness, poorer coping skills and higher levels of burnout and parenting
+stress are more likely to leave their roles or end placements (DowdyHazlett & Clark, 2024b). Setting emotional and practical boundaries,
+such as being comfortable “saying no” to a placement and taking breaks
+as required, was viewed by foster carers as important to role longevity
+(Brown et al., 2014; Lietz, Julien-Chinn, et al., 2016). Opportunities to
+‘recharge’ either alone or with loved ones were identified as important
+to foster carers’ sense of identity, emotional availability and energy
+levels (Lietz, Julien-Chinn, et al., 2016; Madden et al., 2016; Miko et al.,
+2023; Riggs, 2021; Ryder et al., 2022).
+Other mental skills included the capacity for perspective-taking, or
+“mentalising” (Geiger et al., 2016). For example, being able to pause and
+consider the experiences of the foster child or biological family can
+reduce one's feelings of frustration or fear by enabling understanding
+and empathy (Geiger et al., 2016). The capacity to consider the broader
+context of foster care can also facilitate the acceptance of certain
+Table 1 (continued)
+Authors (year)
+Country/
+Participants (n)
+Findings and implications
+• Trauma exposure was a significant
+direct risk factor, while caregiver
+support was a beneficial factor.
+• Significant moderators of STS
+included: 1) Level of care provided by
+foster parents, 2) Number of foster
+parenting resources utilized, and 3)
+Years of experience in foster care.
+• Compassion satisfaction and burnout
+were the most influential moderators
+of STS. Prior trauma history was not a
+significant factor in the model.
+A. Miko et al.
+Children and Youth Services Review 186 (2026) 108993
+
+[Página 12]
+realities unique to foster care and find meaning within an otherwise
+complex system (Lietz, Julien-Chinn, et al., 2016). Alongside being able
+to ‘take the good with the bad’ was the ability to find lightness, fun and
+humour despite the challenges of foster care (Lietz, Julien-Chinn, et al.,
+2016). Parenting skills (e.g. behaviour management, expectation man­
+agement, implementing boundaries, facilitating positive interactions),
+parenting efficacy and perceived competence generally resulted in lower
+stress levels and greater role satisfaction, even in light of foster chil­
+dren’s difficulties (Jim´enez-Morago et al., 2018; Lopez et al., 2023;
+Molano et al., 2023; Tonheim & Iversen, 2019).
+3.1.4. Previous life experiences
+Five papers discussed how foster carers’ own life experiences impact
+how they experience their role as a foster carer. Foster carers highlighted
+that self-care practices modelled to them by their own parents influ­
+enced the emphasis they placed on self-care as adults, with some carers
+having to learn about self-care via training or therapy, as it was not
+modelled to them growing up (Miko et al., 2023). A proportion of foster
+parents also have their own trauma history that impacts their presentday mental health, attachment style, distress tolerance skills and expe­
+rience of foster caring (Cooley et al., 2020; Reisz et al., 2023). In an
+American study of 150 foster carers, 68% of participants reported hav­
+ing at least one or more adverse childhood experience (ACE; Cooley
+et al., 2020). While participants who reported at least one ACE also
+reported experiencing slightly more challenges with fostering, overall
+levels of resilience and fostering outcomes were similar across partici­
+pants, irrespective of ACEs (Cooley et al., 2020).
+Parenting experiences, whether from parenting biological children
+or having foster children, also appear to affect perceptions of well-being
+and role satisfaction. For example, lower support needs were identified
+in Flemish foster mothers with biological children who felt competent in
+dealing with a foster child (Vanschoonlandt et al., 2014). Highly expe­
+rienced foster carers (>10 years’ experience) with the Mockingbird
+Family, a therapeutic foster care program, reported significantly higher
+compassion satisfaction than foster carers with less than 10 years of
+experience (McLaren et al., 2024).
+3.1.5. Perceptions, values and attitudes of the foster carer
+Seven papers discussed how the perceptions, values and attitudes of
+foster carers influence their well-being and role-satisfaction. An
+important component of role satisfaction was feeling like one was
+making a difference (Griffiths et al., 2021; Tonheim & Iversen, 2019). In
+cases where foster carers can maintain a sense of hope, meaning, joy,
+realism, open-mindedness and flexibility about their role, foster carers
+reported feeling less disheartened (Dowdy-Hazlett & Clark, 2023;
+Turner et al., 2023). Secondly, a foster carer’s view of or attitude to­
+wards the foster child and the biological parents can influence a foster
+carer’s well-being (Cooley et al., 2019; Geiger et al., 2016). Resilient
+families were found to have greater empathy for foster children and
+their biological parents as well as welfare workers (Geiger et al., 2016;
+Shklarski, 2019). Foster carers also reported that higher levels of
+empathy resulted in reduced stress and more productive problemsolving approaches (Geiger et al., 2016).
+3.2. Interpersonal and interactional factors (micro + meso systems)
+This theme summarises the literature concerning the relationships
+foster carers have and the influence of these relationships on foster carer
+well-being and role satisfaction.
+3.2.1. Informal social support: family, friends and peers
+Twelve papers spoke to the importance of informal social support as
+a protective factor against poor well-being and role satisfaction.
+Parenting stress and social support were significant predictors of wellbeing, with social support being the strongest predictor (Sharda,
+2022). Strong support from family, partners, friends and other foster
+carers was identified as a predictor of foster carer resilience, well-being
+outcomes, confidence and role satisfaction (Butler & McGinnis, 2021;
+Cooley et al., 2019; Lietz, Julien-Chinn, et al., 2016; Piel et al., 2017).
+Foster care couples were reported to sustain relational functioning
+amidst the challenges of fostering, and prosocial communication be­
+tween couples buffered against the negative effects of foster care-related
+stress (Arroyo et al., 2024). Positive co-parenting practices were also
+identified as a protective factor against stress (Richardson et al., 2018),
+and increased family strengths were a strong predictor of positive foster
+family functioning (Julien-Chinn et al., 2017). Close friends were found
+to play key roles in offering practical support as well as “a listening ear”
+(Butler & McGinnis, 2021)
+Typically, foster carers did not seek support from friends who did not
+understand or appreciate the carer’s motivation to foster (Butler &
+McGinnis, 2021). Given the unique experiences associated with foster
+care, feeling heard and understood was of key importance (Butler &
+McGinnis, 2021; Shklarski, 2019). Peer support (i.e. support and
+mentorship from other foster carers) was another important social
+resource that contributed to feeling understood, validated and cared for
+(Butler & McGinnis, 2021; Gowan et al., 2023; Leffler & Ahn, 2022).
+Providing foster care to children with complex behaviours at times
+impacted foster carers’ capacity to see friends, have visitors over and
+negotiate new romantic relationships (Dowdy-Hazlett & Clark, 2023;
+Riggs, 2021). Further, foster carers with families and friends who did not
+understand or appreciate the participant’s decision to foster resulted in
+feelings of isolation and hesitance around asking for support (Butler &
+McGinnis, 2021).
+3.2.2. Formal support: relationship to child protection and the foster care
+agency
+Eighteen studies indicated that the quality of the relationship be­
+tween foster carers and their case managers had a direct impact on their
+stress levels, how valued they feel within their role and how likely they
+are to continue fostering (Denlinger & Dorius, 2018; Frederico et al.,
+2014; Lietz, Julien-Chinn, et al., 2016; Piel et al., 2017; Randle et al.,
+2017; Tonheim & Iversen, 2019). The perceived competence of case
+managers varied significantly, with some foster carers expressing
+concern about competency, poor communication, and abrupt decisionmaking (Leffler & Ahn, 2022, p. 241). The professional and interper­
+sonal characteristics of case managers at times led foster carers to feel
+undervalued, unheard and undermined (McLaren et al., 2024; Turner
+et al., 2023). Nevertheless, others reported feeling like a respected
+member of the child’s care team (Diogo & Branco, 2017; Randle et al.,
+2017; Shklarski, 2019). Instances where foster carers reported feeling
+unsupported, judged, scrutinised, or unprepared contributed to
+increased family stress, poorer mental health, reduced confidence and
+reduced role satisfaction (Randle et al., 2017; Tonheim & Iversen, 2019;
+Turner et al., 2023).
+Collaboration, communication and positive working relationships
+were identified as critical contributors towards well-being and role
+satisfaction (Diogo & Branco, 2020; Piel et al., 2017; Randle et al.,
+2018). The research highlighted that the caring experience was
+enhanced when 1) agencies were considerate in their matching of chil­
+dren to particular placements (Randle et al., 2017; Randle et al., 2018),
+2) when roles and expectations were communicated clearly and nego­
+tiated respectfully (Diogo & Branco, 2020; Fuentes-Pel´aez et al., 2024;
+Ryder et al., 2022; Shklarski, 2019), 3) information about a child’s
+background, interests, medical needs and behaviours was communi­
+cated clearly and transparently (Denlinger & Dorius, 2018; Fuentes
+et al., 2015; Lietz, Julien-Chinn, et al., 2016; Tonheim & Iversen, 2019),
+4) information about resources, training and material aid was provided
+(Harding et al., 2020; Mallette et al., 2020), 5) foster carers perceived
+their case manager as being accessible, responsive and supportive
+(Griffiths et al., 2021; Leffler & Ahn, 2022; Randle et al., 2017; Sharda,
+2022) and 6) case managers expressed empathy, gratitude and appre­
+ciation for foster carers (Diogo & Branco, 2017; Frederico et al., 2014;
+A. Miko et al.
+Children and Youth Services Review 186 (2026) 108993
+
+[Página 13]
+Gowan et al., 2023).
+3.2.3. Formal support: non-agency professionals
+Access to individualised emotional and practical professional sup­
+port was reported by foster carers to be valuable across six papers. In
+particular, four papers highlighted that access to therapeutic specialists,
+counsellors, psychologists and supportive school staff enabled foster
+carers to better cope with the challenges of fostering whether that be
+concerning managing complex behaviour or attending to their own
+mental health (e.g. working through grief and loss post placement
+ending) (Barnett et al., 2018; Frederico et al., 2014; L´opez L´opez & Del
+Valle, 2016; Newquist et al., 2020). However, initiating referrals and
+accessing these services was identified by some foster carers as a chal­
+lenge (Leffler & Ahn, 2022). One study found that Rational-Emotive
+Behaviour Therapy improved distress tolerance, reduced overall levels
+of stress and promoted positive parenting behaviour in foster carers (Ciff
+et al., 2015).
+3.2.4. Factors relating to the child/ren in foster care
+Factors relating to foster children were raised across eleven papers as
+influencing foster carer well-being and satisfaction. For example, some
+foster carers reported that the age and gender of a child impacted how
+satisfied they were with a placement (Jim´enez-Morago et al., 2018;
+Ryder et al., 2022). At the same time, other studies suggested age made
+no difference in caregiver burden (Fuentes et al., 2015). Other factors
+included the child’s mental health needs (Leake et al., 2019; Van­
+schoonlandt et al., 2014), the frequency and intensity of certain be­
+haviours (e.g. violence, absconding, emotional dysregulation) (Cooley
+et al., 2019; Tonheim & Iversen, 2019), and the child’s school engage­
+ment and performance (Fuentes et al., 2015). Some foster carers re­
+ported a positive sense of family, social utility and meaning from having
+foster children in their homes (Teculeasa et al., 2023).
+Foster carer well-being was significantly impacted by the children’s
+trauma and attachment difficulties, with several carers describing the
+immensity and all-consuming nature of children’s trauma-related needs
+(Dowdy-Hazlett & Clark, 2023; Riggs, 2021). These challenges resulted
+in feelings of hopelessness and isolation (Dowdy-Hazlett & Clark, 2023;
+Riggs, 2021). Foster carers were often impacted by constantly accom­
+modating the child’s needs, interpreting challenging behaviour, imple­
+menting therapeutic parenting strategies, and managing appointments
+and family contact (Dowdy-Hazlett & Clark, 2023; Riggs, 2021). A
+further challenge for foster carers was managing their attachment to the
+child, knowing that often the child will eventually leave their care. One
+study indicated that higher levels of dedication are often associated with
+high levels of grief (Richardson, Mallette, et al., 2022).
+3.2.5. Respite care
+Several papers (k = 4) commented on respite care. Two papers
+identified that foster carers expressed feeling conflicted about asking for
+respite (Butler & McGinnis, 2021; Miko et al., 2023); however, another
+two papers highlighted that opportunities to rest or ‘have a break’ were
+essential to their well-being, role satisfaction, role sustainability, social
+connectedness and family stability (Brown et al., 2014; Madden et al.,
+2016). Foster carers who used a combination of formal (i.e. arranged
+through the foster care or child welfare agency) and informal (i.e. ar­
+ranged directly between the foster carers and their families and friends)
+respite used respite more regularly and for a broader range of reasons
+(Madden et al., 2016). Further, while all participants reported lower
+stress levels as a result of respite use, those using formal respite, or a
+combination of formal and informal, reported significantly lower stress
+levels than those only using informal respite options (Madden et al.,
+2016).
+3.2.6. Factors related to biological parents
+Seven papers discussed foster carer outcomes as they pertain to
+contact with a child’s biological family. Carers were found to experience
+‘a little’ to ‘moderate’ levels of stress from managing contact with the
+birth families of their foster children (Harding et al., 2020; Jim´enezMorago et al., 2018; McKeough et al., 2017). While foster carers
+generally encountered frequent, regular contact with biological family,
+there was generally more support and structure around contact than
+kinship carers would experience (Harding et al., 2020). A higher level of
+perceived efficacy and overall sense of competence was associated with
+receiving professional help in the supervision of visits with the children's
+birth families (Jim´enez-Morago et al., 2018).
+Family contact and plans for reunification with biological parents
+were described as triggering complex, and sometimes negative, feelings
+within foster carers (Shklarski, 2019). Several foster carers reported
+having mixed feelings surrounding wanting to respect the child’s rela­
+tionship with their birth family whilst also wanting to protect the child,
+recognising that the family has often caused the child harm (Diogo &
+Branco, 2017). Some foster carers reported interference or accusations
+being made by biological parents that led to friction and stress
+(Osarhiemen, 2020). Alternatively, some foster carers reported satis­
+faction gained from developing positive relationships with a child’s
+biological family (Diogo & Branco, 2017). Developing mutual respect
+was reported to enhance the foster carers’ empathy, support transitions
+and enable ongoing relationships with foster children (Diogo & Branco,
+2017; Piel et al., 2017).
+3.3. Institutional and organisational factors (exosystem)
+This theme captures the literature on how policy and procedure,
+organisational culture and practices, and system issues can help and
+hinder foster carer well-being and role satisfaction.
+3.3.1. Material and financial factors
+Nine papers discussed the impact of material and financial support
+on foster carer well-being and role retention. Foster carers benefited
+from adequate financial support by way of regular payments or re­
+imbursements, material support and flexible brokerage (Frederico et al.,
+2014; Fuentes et al., 2015; Leake et al., 2019; Randle et al., 2017).
+Material and financial support were identified as enabling foster carers
+to effectively meet their foster child’s needs (Berrick & Boyd, 2016;
+Fuentes et al., 2015; L´opez L´opez & Del Valle, 2016). Financial strain
+was related to reduced self-care (Gowan et al., 2023). Whilst some foster
+carers reported dissatisfaction with caregiver payments, it did not
+translate into a reason to end placements or cease the role
+(Vanderfaeillie et al., 2016). The financial strain on foster carers was
+viewed by some as an inadequacy of the welfare system, particularly in
+cases where the foster child had complex medical or behavioural needs
+(Randle et al., 2017).
+3.3.2. Organisational factors
+Eight papers highlighted the impact of a strained child welfare sys­
+tem. Many foster carers viewed the child welfare system as rigid, over­
+worked, time-poor and crisis-driven (Barnett et al., 2018; DowdyHazlett & Clark, 2024; Shklarski, 2019). Some foster carers also ques­
+tioned the level of qualification and experience of case managers
+(Dowdy-Hazlett & Clark, 2024). These factors were identified as
+impacting relationships between foster carers and case managers, the
+quality of information sharing, decision making and planning processes
+(L´opez L´opez & Del Valle, 2016; Shklarski, 2019; Tonheim & Iversen,
+2019). High worker turnover was also a concern for foster carers due to
+the lack of continuity in professional relationships, case knowledge and
+concerns over who ‘holds’ the child’s information (Leffler & Ahn, 2022;
+Randle et al., 2017). Some foster carers indicated that difficulties with
+case managers and frustration with the foster care system were the
+primary reasons they exited the role (Dowdy-Hazlett & Clark, 2024).
+Foster carers within therapeutic foster care programs, such as the
+Mockingbird Family or the Circle Program (k = 2), reported greater
+satisfaction and positive well-being outcomes, in part due to the high
+A. Miko et al.
+Children and Youth Services Review 186 (2026) 108993
+
+[Página 14]
+level of structure and support (Frederico et al., 2014; McLaren et al.,
+2024). In particular, foster carers within the Mockingbird Family Pro­
+gram indicated statistically significantly better quality of life outcomes
+compared to care as usual (McLaren et al., 2024). Collaborative and
+respectful relationships with statutory and agency staff played a key role
+in enabling foster carers to cope with the challenges of the role (Diogo &
+Branco, 2020; Piel et al., 2017; Randle et al., 2017; Tonheim & Iversen,
+2019).
+Eight papers referred to the impact of training and resource quality
+and availability. Initial training and induction protocols were seen as
+important but varied in quality. While some foster carers discussed the
+benefits of pre-accreditation training, others described the training as
+inadequate (McKeough et al., 2017; McLaren et al., 2024; Randle et al.,
+2018). Trainings focused on specific topics such as trauma-informed
+care, caring for culturally and gender-diverse young people, managing
+difficult behaviour, self-care, dealing with biological families, and pre­
+paring for ending a placement were reported to improve well-being and
+feelings of competence (Denlinger & Dorius, 2018; Diogo & Branco,
+2020; Vanschoonlandt et al., 2014). Several foster carers suggested there
+was a lack of practical and emotional resources built into organisational
+processes for foster carers, with the foster care system feeling more
+reactive than proactive (Dowdy-Hazlett & Clark, 2024). The demands,
+expectations and responsibilities associated with fostering were re­
+ported to impinge on time and energy for self-care (Gowan et al., 2023).
+In the absence of organisational support for self-care, foster carers were
+found to experience higher levels of stress and lower motivation to
+engage in self-care (Gowan et al., 2023).
+3.3.3. System navigation issues
+Six papers discussed the impact of system navigation challenges on
+well-being and role satisfaction. It was apparent that navigating the
+welfare system requires a level of resourcefulness and, without this,
+foster carers can experience a higher level of strain (Dowdy-Hazlett &
+Clark, 2024a). Resourceful foster carers who access support reported
+higher levels of systemic satisfaction, while disadvantaged foster carers
+without support experienced higher levels of burn-out, stress and
+compassion fatigue (Dowdy-Hazlett & Clark, 2024). System navigation
+was made more complex when roles and duties were not clearly defined;
+there were often uncertainties about which services would be pursued
+(e.g. private versus public, low cost versus high cost) and who would
+initiate referrals for services (Leffler & Ahn, 2022). However, in the
+absence of proactive case managers, many foster carers reported taking
+the initiative and researching/accessing services and resources inde­
+pendently (Ryder et al., 2022).
+Some foster carers reported significant difficulty and stress associ­
+ated with legal processes relating to their foster child (Harding et al.,
+2018). Factors such as not understanding court orders, dealing with
+lengthy and drawn-out court processes, abrupt decision-making by
+judges, and feeling as if children’s best interests are inconsistently
+accounted for, impacted foster carers’ trust in institutions (Barnett et al.,
+2018; Dowdy-Hazlett & Clark, 2024a; McKeough et al., 2017).
+3.4. Socio-cultural factors (macro-system)
+This final theme explores the broader societal and systemic attitudes,
+perceptions, and values that contribute to the foster care experience.
+This theme also captures literature that discusses the impact of culture,
+race and spirituality on the perceived well-being and role satisfaction of
+foster carers.
+3.4.1. Societal attitudes
+Four papers highlighted how societal attitudes, norms and values
+(particularly relating to family structures) impact the relationships fos­
+ter carers have with family, friends, peers, community members and
+those within the child welfare system (Riggs et al., 2016). Some foster
+carers indicated that society misunderstood their motivations to care,
+with some using their role as an opportunity to educate others (Fuentes
+et al., 2015). The stigmatised views of foster children as being difficult,
+broken or naughty influenced how a foster carer’s extended network
+engaged with them (Osarhiemen, 2020). Societal views about ‘family
+legitimacy’ have also resulted in foster carers being questioned about
+why they foster or being encouraged to have their own biological chil­
+dren instead (Riggs et al., 2016). Diogo and colleagues (Diogo & Branco,
+2020) found that when foster carers feel appreciated by society or
+receive compliments about their work, this contributes to a greater sense
+of role satisfaction.
+3.4.2. Systemic factors
+Four papers referred to broader systemic factors and their contri­
+bution to the legitimacy and value foster carers experience in their role.
+Compared to heteronormative/traditional families, or even families
+born by surrogacy or adoption, foster carers experience the most gov­
+ernment interference and monitoring (Riggs et al., 2016). Foster carers
+are subject to unique levels of care scrutiny and micro-management,
+which can affect their perceived confidence and sense of agency
+(Riggs et al., 2016). Some foster carers report feeling a lack of protection
+by the system, which can feel unfair, exposing and distressing (e.g. in
+quality of care investigations) (Riggs et al., 2016). Feeling undervalued
+and not respected by agencies and courts was reported, and perceptions
+of low respect were partly related to the limited rights foster carers held
+(Barnett et al., 2018). On the other hand, some foster carers appreciated
+their involvement in case planning meetings and discussions about the
+child (Barnett et al., 2018). In situations where child welfare pro­
+fessionals held a genuine interest in carer well-being and emphasised
+role legitimacy, foster carers reported a more positive experience (Diogo
+& Branco, 2020; Frederico et al., 2014).
+3.4.3. Racial and cultural factors
+Overall, seven studies spoke to the influences of race, gender and
+other cultural factors on well-being and role-satisfaction outcomes for
+foster carers. One study (Barnett et al., 2018) found that the majority of
+foster carers reported high satisfaction with case managers’ respect for
+the foster family's beliefs and values as well as the child’s cultural
+background. Beyond this, race, culture and spiritual values were influ­
+ential in terms of how fostering was perceived and engaged with (k = 3).
+For example, a group of Canadian indigenous foster carers were asked
+about their mental needs – they highlighted that approaches to com­
+munity care were informed by cultural perspectives on family, collec­
+tivism, healing, identity and an awareness of historical factors (e.g.
+colonialism, intergenerational trauma (Brown et al., 2014). In a study
+focusing on cross-cultural and interracial fostering in South Africa,
+foster parents reported stigmatisation and discrimination, undue
+external interference, rejection, isolation and care scrutiny and suspi­
+cion (Osarhiemen, 2020). Foster carers also had to manage curiosity or
+judgment from outsiders about caring for a child of a different race or
+cultural background (Lietz, Julien - Chinn, et al., 2016; Osarhiemen,
+2020).
+Predictors of self-care behaviour in one study found that being white,
+female and not heterosexual were associated with lower self-care scores
+(Miller, Cooley, et al., 2019). While being white was found as a risk
+factor for STS in one study (Steen & Bernhardt, 2023), Dowdy-Hazlett
+(2024) found that white foster carers had systematically better access to
+resources, while cultural minority groups reported greater carer strain.
+4. Discussion
+This systematic scoping review aimed to identify the factors that
+contribute to and hinder foster carer well-being and role satisfaction
+using a social-ecological lens. Broadly, the international literature has
+prioritised individual and micro-system level factors in understanding
+foster carer well-being and role satisfaction, with particular emphasis on
+the relationship between foster carers and child welfare professionals,
+A. Miko et al.
+Children and Youth Services Review 186 (2026) 108993
+
+[Página 15]
+and the dynamics of caring for the child. While these relationships
+represent a logical focus given their immediacy and daily relevance to
+carers, a notable tension emerges across the literature: research rec­
+ommendations consistently point toward change at the exo- and macrosystem level, acknowledging that meaningful improvements to foster
+care outcomes require broader structural and systemic shifts rather than
+individual-level adjustment alone. The application of Bronfenbrenner's
+(1979, 2005) social-ecological theory thus offers a helpful perspective
+on the various contributing and interrelated systems that influence
+foster carer outcomes.
+While individual characteristics and skills influence well-being out­
+comes, they are intricately intertwined with organisational structures,
+resources, and policies within the broader social-ecological context
+(Diogo & Branco, 2017; Frederico et al., 2014; Miko et al., 2023; Miller,
+Cooley et al., 2019). Indeed, the relationships within foster carers'
+micro-, exo- and macro-systems appear to have a substantial influence
+on their experience of the role. Despite foster carers often being highly
+motivated and experiencing genuine rewards, recurrent themes of
+dissatisfaction with broader systemic processes were apparent across the
+literature (Barnett et al., 2018; Geiger et al., 2016; Randle et al., 2017;
+Riggs et al., 2016; Shklarski, 2019). It could be theorised that the
+cyclical interaction between these systems affects all members of a care
+team: where the broader team is functioning well, foster carers are more
+likely to thrive. When foster carers are supported, valued, and wellresourced, their capacity to tolerate and approach stress constructively
+and reflectively is strengthened (Findley & Praetorius, 2023).
+Conversely, when they are frequently interacting with agencies or pro­
+fessionals who do not cultivate supportive, collaborative, and psycho­
+logically safe team environments, or when they are inadequately
+compensated for their efforts, they are at greater risk of poorer wellbeing and role dissatisfaction (Barnett et al., 2018; Denlinger & Dor­
+ius, 2018; Findley, 2023; Riggs et al., 2016). Evidence-based systemic
+processes must therefore be viewed as central to foster care rather than
+complementary to it, with a whole-of-sector commitment to well-being
+and role satisfaction outcomes and a shared understanding of the pro­
+cesses required to achieve them.
+Several programs have sought to improve outcomes for foster chil­
+dren and foster caregivers alike by implementing trauma-informed
+therapeutic foster care models. The Mockingbird Family model and
+the Circle Program, in particular, have shown promise. These models
+replicate family-type micro-systems and aim to provide consistent sup­
+port, timely and respectful communication, strong collaboration, and
+crisis support (Frederico et al., 2014). They also elevate and value the
+voice and experiences of foster carers and emphasise systemic re­
+sponsibilities to support placements, ultimately resulting in better
+placement outcomes (Frederico et al., 2014; McLaren et al., 2024). The
+success of these programs is reflected in fewer unplanned placement
+terminations and more positive outcomes for foster children, suggesting
+meaningful flow-on effects from investing in carer well-being. Despite
+these benefits, such programs have largely been implemented alongside,
+rather than integrated into, regular foster care programs, which
+comparatively receive less funding and targeted support and thus
+experience poorer outcomes (Frederico et al., 2014; McLaren et al.,
+2024). While the Mockingbird Family and Circle Program highlight the
+critical role of micro-systems in facilitating effective care experiences,
+exo- and macro-system factors, including agency resources, casemanagement approaches, funding allocation, policy, and broader sys­
+temic values, ultimately shape whether best-practice protocols can be
+meaningfully integrated into general foster care programs.
+4.1. Implications for practice, policy and research
+For agencies and organisations to make effective progress in sup­
+porting foster carers, they need a clear sense of what they are working
+towards. Without an agreed conceptualisation of well-being and role
+satisfaction, foster care organisations risk relying on generic approaches.
+Role satisfaction was fairly consistently defined in the literature. When
+measuring foster carer role satisfaction, factors related largely to satis­
+faction with case management and agency support, satisfaction with
+financial and material resourcing, and positive feelings around personal
+impact, accomplishment and recognition (Diogo & Branco, 2020; Grif­
+fiths et al., 2021; Harding et al., 2020; Vanderfaeillie et al., 2020). On
+the other hand, definitions surrounding well-being were less concrete.
+The literature tended to focus on well-being adjacent concepts (e.g.
+resilience, self-efficacy, self-care) without providing consensus on how
+foster carer well-being is conceptualised (Miko et al., 2023; Van­
+schoonlandt et al., 2014). This ambiguity is unhelpful, making it difficult
+for agencies to measure baseline levels of well-being, determine changes
+to well-being, and implement targeted support and interventions. This
+ambiguity might also reflect a broader cultural undervaluing of care­
+giving or an underestimation of the value of caregiver well-being
+(Devane & Boschma, 2018). The maintenance of traditional views of
+caregiving despite the demands and intensity of fostering risks a
+misalignment between socio-cultural attitudes and the realities of what
+foster care requires.
+Within the social-ecological model, foster carers play a significant
+role in a foster child’s microsystem. Therefore, the emotional, mental
+and physical health of foster carers should be considered an essential
+component of promoting placement stability and therapeutic parenting
+approaches (Baylin, 2016; Schofield et al., 2013). Without neglecting
+the importance of individual skill development and self-care strategies,
+the current review suggests avoiding an overemphasis on individualised
+approaches to well-being and role satisfaction. Given the unavoidable
+complexity and breadth of the child welfare system, an emphasis on
+restructuring systemic approaches to caregiver well-being in apprecia­
+tion of the broader implications for children in care might prove to be a
+useful investment. With this in mind, a targeted and comprehensive
+conceptualisation of well-being may serve to guide agencies and pro­
+fessionals as they seek to support foster carers. Future research may also
+benefit from exploring how psychological safety and trauma-informed
+care practices can be enhanced within relationships between foster
+carers and the different layers of the child welfare systems.
+4.2. Limitations
+The current review aimed for thoroughness but acknowledges po­
+tential limitations due to its broad scope. The impact of both individual
+and systemic factors on foster carer well-being is crucial, yet some
+relevant papers might have been overlooked initially due to narrow
+search terms. Variability in research designs limits comparisons of
+quality and outcomes. As a scoping review, studies were not rigorously
+assessed, but contributed to a narrative on research questions. It is also
+important to acknowledge that the findings of this review are limited in
+their ability to support causal inferences. Given the nature of a
+systematic-scoping review, it is not possible to draw firm conclusions
+about the relationships between the factors identified and foster carer
+well-being and role satisfaction. Across the literature, gender represen­
+tation skewed towards women, and despite including papers from
+various countries, few papers focused on Indigenous or First Nations
+foster carers. Whilst this information may be captured better within the
+kinship care literature, there appears to be a gap in understanding the
+well-being and role satisfaction of Indigenous foster carers.
+5. Conclusion
+The current literature on foster care highlights the intricate interplay
+between individual and external factors influencing foster carer wellbeing and role satisfaction. Individual qualities contribute significantly
+to how foster carers approach stress, maintain optimism and find
+meaning in their role. However, Bronfenbrenner's (Bronfenbrenner,
+1979 2005) social-ecological theory illuminates how broader systems
+(micro, meso, exo, macro, and chrono-systems) also impact foster carers
+A. Miko et al.
+Children and Youth Services Review 186 (2026) 108993
+
+[Página 16]
+and must be examined when considering ways to improve well-being
+and role satisfaction. Navigating these layers appears to involve
+addressing systemic complexities, promoting collaborative and psy­
+chologically safe care teams, and acknowledging the evolving nature of
+foster carer experiences over time. Adequate support involves not only
+enhancing foster carers’ skills but also improving external structures to
+better meet the diverse needs of foster carers across various contexts and
+stages of their fostering journey. Future research would benefit from
+developing an agreed conceptualisation of well-being that considers the
+unique challenges and rewards associated with foster care.
+Funding statement
+No funding was obtained for this publication.
+Declaration of competing interest
+The authors declare that they have no known competing financial
+interests or personal relationships that could have appeared to influence
+the work reported in this paper.
+Acknowledgements
+The authors wish to acknowledge and pay respect to the First Nations
+people whose land, Wurundjeri and Bundjalung country, on which we
+work and research.
+Data availability
+No new primary data were collected or generated. All sources ana­
+lysed are cited within the manuscript and publicly available via their
+respective journals.

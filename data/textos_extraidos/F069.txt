@@ -1,0 +1,16 @@
+=== FUENTE F069 | CATEGORÍA: CAT-02 | NIVEL: solo_metadatos | IDIOMA: en ===
+TÍTULO: Risk, resilience, and complexity: Experiences of foster parents
+AUTOR: Cooley, M. E., Thompson, H. M. & Wojciak, A. S. (2017)
+DOI: 10.1016/j.childyouth.2017.02.030
+URL: https://doi.org/10.1016/j.childyouth.2017.02.030
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Risk, resilience, and complexity: Experiences of foster parents
+Autor/Institución: Cooley, M. E., Thompson, H. M. & Wojciak, A. S. (2017) | País: EE.UU.
+Sección: Autocuidado y Bienestar (Internacional)
+Objetivo / Aporte: Explorar riesgos, resiliencia y complejidad en la experiencia de padres de acogida.
+Muestra y Metodología: Padres/madres de acogida | Estudio empírico desde marco de resiliencia
+Hallazgos y Bienestar: Resiliencia depende de recursos personales y contextuales; complejidad del sistema aumenta demandas.
+Burnout / Trauma Secundario: No ETS directo.
+Recomendaciones Prácticas FAE: Formación y apoyos que fortalezcan recursos, afrontamiento y resiliencia contextual.
+

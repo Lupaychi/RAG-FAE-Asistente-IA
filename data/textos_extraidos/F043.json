@@ -1,0 +1,27 @@
+{
+  "id_fuente": "F043",
+  "categoria_id": "CAT-02",
+  "seccion": "Familias de acogida: compromiso, duelo y acompañamiento",
+  "titulo": "Riggs, D. W., y Willsmore, S. (2012). Experiences of disenfranchised grief arising from the unplanned termination of a foster placement: An exploratory South Australian study. Adoption & Fostering, 36(2), 57–66. https://doi.org/10.1177/030857591203600206",
+  "autores": "Riggs, D. W., y Willsmore, S",
+  "anio": "2012",
+  "pais": "Australia",
+  "doi": "10.1177/030857591203600206",
+  "url_original": "https://doi.org/10.1177/030857591203600206",
+  "url_final": "https://doi.org/10.1177/030857591203600206",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "API_Official_Abstract (Crossref/OpenAlex/EuropePMC)",
+  "licencia_o_condicion": "https://journals.sagepub.com/page/policies/text-and-data-mining-license",
+  "idioma": "en",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 181,
+  "origenes_matriz": [
+    "Matriz_FAE_transiciones_USS(Transiciones)",
+    "Matriz_referencias_virtuales",
+    "Referencias_virtuales_DOCX"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Riggs, D. W., y Willsmore, S. (2012). Experiences of disenfranchised grief arising from the unplanned termination of a foster placement: An exploratory South Australian study. Adoption & Fostering, 36(2), 57–66. https://doi.org/10.1177/030857591203600206\nAutor/Institución: Riggs, D. W., y Willsmore, S (2012) | País: Australia\nSección: Familias de acogida: compromiso, duelo y acompañamiento\nObjetivo / Aporte: Consecuencias de los términos no planificados; refuerza la importancia de una salida preparada.\nMuestra y Metodología:  | Documento/estudio según fuente\nHallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.\nBurnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.\nRecomendaciones Prácticas FAE: Consecuencias de los términos no planificados; refuerza la importancia de una salida preparada.",
+  "texto_extraido": "When a child who has been in your primary care — a child whom you have loved, helped in times of need, comforted when upset and celebrated with in times of happiness — is taken from you unexpectedly, and when this care arrangement was thought to be long term, the sense of loss and grief is likely to be significant. Furthermore, the significance of this might be compounded if it is not adequately recognised. The findings reported by Damien W Riggs and Stacey Willsmore affirm this supposition by exploring four case studies of South Australian foster carers who experienced an unplanned placement termination. The findings indicate that the participants experinced their grief as disenfranchised, in that it was not adequately recognised nor adequately dealt with. The case studies highlight the need for recognition of the fact that foster carers are not simply ‘paid babysitters’ but form enduring and meaningful attachments with the children in their care, and that the ending of a placement, specially one intended to be long term, will likely bring with it significant issues of loss and grief.",
+  "bibliografia_documento": ""
+}

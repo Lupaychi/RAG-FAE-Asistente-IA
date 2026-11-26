@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F068",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Internacional)",
+  "titulo": "Foster carer strain and its impact on parenting and placement outcomes",
+  "autores": "Farmer, E., Lipscombe, J. & Moyers, S.",
+  "anio": "2005",
+  "pais": "Reino Unido",
+  "doi": "10.1093/bjsw/bch181",
+  "url_original": "https://doi.org/10.1093/bjsw/bch181",
+  "url_final": "https://doi.org/10.1093/bjsw/bch181",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "API_Official_Abstract (Crossref/OpenAlex/EuropePMC)",
+  "licencia_o_condicion": "Paywall (Solo Abstract Público)",
+  "idioma": "en",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 147,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Foster carer strain and its impact on parenting and placement outcomes\nAutor/Institución: Farmer, E., Lipscombe, J. & Moyers, S. (2005) | País: Reino Unido\nSección: Autocuidado y Bienestar (Internacional)\nObjetivo / Aporte: Examinar tensiones del cuidador y su relación con resultados de acogimiento.\nMuestra y Metodología: Cuidadores y jóvenes en foster care | Estudio longitudinal/observacional\nHallazgos y Bienestar: La carga del cuidador se vincula con dificultades parentales y riesgo de ruptura.\nBurnout / Trauma Secundario: No ETS formal; strain es precursor de desgaste.\nRecomendaciones Prácticas FAE: Detectar carga tempranamente, ofrecer respiro y apoyo intensivo.",
+  "texto_extraido": "Drawing on recently completed research funded by the Department of Health, this article examines the extent of strain on the foster carers of adolescents, its influence on parenting practices and the overall impact on placement outcomes. The research find­ings show that foster-carers’ parenting capacity was markedly reduced in a number of specific areas when they had experienced a high number of stressful life events in the six months prior to the young person’s arrival or were under considerable strain during the placement. Conduct problems, hyperactivity and violent behaviour by the young people increased carer strain, as did contact difficulties with the children’s families. Problems in contacting social workers were linked to elevated strain, whilst strain was lessened when carers received help from friends or from local professionals. Signifi­cantly higher disruption rates were experienced by strained carers and these placements were also less beneficial to the young people.",
+  "bibliografia_documento": ""
+}

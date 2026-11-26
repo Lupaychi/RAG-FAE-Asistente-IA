@@ -1,0 +1,18 @@
+=== FUENTE F084 | CATEGORÍA: CAT-02 | NIVEL: resumen_abstract | IDIOMA: en ===
+TÍTULO: Foster parent factors associated with placement stability: An umbrella review
+AUTOR: Pixley, J. T. (2024)
+DOI: 10.1080/15548732.2023.2264806
+URL: https://doi.org/10.1080/15548732.2023.2264806
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Foster parent factors associated with placement stability: An umbrella review
+Autor/Institución: Pixley, J. T. (2024) | País: Internacional
+Sección: Autocuidado y Bienestar (Internacional)
+Objetivo / Aporte: Sintetizar factores del cuidador asociados con estabilidad del acogimiento.
+Muestra y Metodología: 4 revisiones sistemáticas + 1 meta-análisis | Umbrella review
+Hallazgos y Bienestar: Gran parte de los factores asociados a estabilidad son competencias socioemocionales del cuidador.
+Burnout / Trauma Secundario: No burnout directo; factores protectores vinculados a regulación y competencias.
+Recomendaciones Prácticas FAE: Entrenar regulación emocional, competencias socioemocionales y soporte para estabilidad.
+
+--- CONTENIDO EXTRAÍDO (RESUMEN_ABSTRACT) ---
+JBI protocol for umbrella reviews was applied in the narrative synthesis of data from four systematic reviews and one meta-analysis through an intersectionality lens to isolate empirical evidence specifically related to foster parents and placement stability. Twelve of sixteen foster parent factors identified as associated with placement stability are related to social-emotional competencies (SEC). Recommendations include further exploration of the connection between SEC of foster parents and placement stability, more research regarding foster parent emotional health, and increased focus on intersectionality of variables related to placement types and outcome.

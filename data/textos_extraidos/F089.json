@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F089",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Internacional)",
+  "titulo": "Caring for the carers: Compassion fatigue and associated factors in foster and kinship carers",
+  "autores": "Clark, C. & Taylor, E. P.",
+  "anio": "2026",
+  "pais": "Australia",
+  "doi": "10.1016/j.childyouth.2025.108692",
+  "url_original": "https://doi.org/10.1016/j.childyouth.2025.108692",
+  "url_final": "https://doi.org/10.1016/j.childyouth.2025.108692",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "API_Official_Abstract (Crossref/OpenAlex/EuropePMC)",
+  "licencia_o_condicion": "cc-by-nc-nd",
+  "idioma": "en",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 214,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Caring for the carers: Compassion fatigue and associated factors in foster and kinship carers\nAutor/Institución: Clark, C. & Taylor, E. P. (2026) | País: Australia\nSección: Autocuidado y Bienestar (Internacional)\nObjetivo / Aporte: Examinar fatiga por compasión y factores asociados en cuidadores foster/kinship.\nMuestra y Metodología: 180 cuidadores foster/kinship del Reino Unido | Cuantitativo; ProQOL/factores asociados\nHallazgos y Bienestar: Reporta burnout y ETS; competencia parental y capacidad reflexiva aparecen como factores protectores.\nBurnout / Trauma Secundario: Foco directo en fatiga por compasión, burnout y ETS.\nRecomendaciones Prácticas FAE: Fortalecer competencia, reflexión, redes y apoyos de respiro/salud mental.",
+  "texto_extraido": "Foster and kinship carers often care for traumatised children, and thus may be at risk of compassion fatigue (comprising burnout and secondary traumatic stress). This study aims to add to the emerging literature around whether compassion fatigue is present in foster and kinship carers and explore potential factors that may be associated with it. An online cross-sectional survey of 180 foster and kinship carers from the United Kingdom included measures of compassion fatigue, attachment, reflective functioning, self-efficacy, and social support. Results suggest higher levels of compassion fatigue amongst foster and kinship carers compared to helping professionals, and equivalent levels of compassion satisfaction, confirming previous findings. Regression analysis showed higher compassion fatigue was associated with lower levels of parenting satisfaction, higher attachment avoidance and higher discrepancies between perceived and enacted emotional support. Post hoc analysis showed a significant difference between source of social support for alternative caregivers with formal supports less likely to meet expectations. Descriptive statistics also highlighted low levels of reflective functioning training and low levels of household income of kinship carers within the sample. The findings are discussed in light of the timing of data collection and sampling strategy during COVID-19 restrictions. Associations between social support and attachment avoidance in relation to accessing entitled supports has implications for clinical and social services",
+  "bibliografia_documento": ""
+}

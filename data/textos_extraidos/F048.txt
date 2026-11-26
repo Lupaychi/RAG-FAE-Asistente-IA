@@ -1,0 +1,18 @@
+=== FUENTE F048 | CATEGORÍA: CAT-02 | NIVEL: resumen_abstract | IDIOMA: es ===
+TÍTULO: Estrés parental y apoyo social en familias extensas acogedoras chilenas y españolas
+AUTOR: Jiménez, J. M. & Zavala, M. I. (2011)
+DOI: 10.1174/021037011797898458
+URL: https://doi.org/10.1174/021037011797898458
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Estrés parental y apoyo social en familias extensas acogedoras chilenas y españolas
+Autor/Institución: Jiménez, J. M. & Zavala, M. I. (2011) | País: Chile/España
+Sección: Autocuidado y Bienestar (Chile)
+Objetivo / Aporte: Analizar estrés parental y apoyo social en acogimiento por familia extensa en ambos países.
+Muestra y Metodología: 54 familias/NNA en Chile; 124 en España | Cuantitativo comparativo; PSI-SF y Arizona Social Support Interview Schedule
+Hallazgos y Bienestar: Las familias chilenas presentan significativamente más estrés y redes de apoyo más pequeñas/menos satisfactorias.
+Burnout / Trauma Secundario: No mide burnout/ETS; el estrés parental y bajo apoyo son factores de vulnerabilidad del cuidador.
+Recomendaciones Prácticas FAE: Fortalecer redes formales e informales; seguimiento del estrés; apoyo psicosocial diferenciado para familias chilenas.
+
+--- CONTENIDO EXTRAÍDO (RESUMEN_ABSTRACT) ---
+Este artículo se centra en el análisis del estrés parental y el apoyo social en una muestra de familias acogedoras extensas chilenas y españolas. Estas variables se analizan teniendo en cuenta las principales características de los acogedores, de los menores acogidos y de los acogimientos. La muestra estuvo formada por 54 menores y sus familias acogedoras en Chile y por 124 niños y familias en España. Los instrumentos utilizados fueron una entrevista para acogedores creada al efecto, el Parenting Stress Index (SF) y la Entrevista de Apoyo Social de Arizona. Los resultados muestran un perfil diferenciado en los acogedores y en los acogidos en ambos países que tiende a acentuar la presencia de aspectos negativos en la muestra chilena. Aunque los resultados ponen de relieve niveles normalizados de estrés parental, también indican que las familias chilenas realizan su labor en presencia de niveles de estrés significativamente mayores que las españolas. Así mismo, las familias chilenas tienen una red de apoyo social más pequeña y se muestran menos satisfechas con el apoyo social que reciben.

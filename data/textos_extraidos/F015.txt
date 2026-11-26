@@ -1,0 +1,1851 @@
+=== FUENTE F015 | CATEGORÍA: CAT-03 | NIVEL: texto_completo | IDIOMA: en ===
+TÍTULO: Salvo Agoglia, I., LaBrenz, C., y Piché, A.-M. (2025). A better adoption? Evolution, challenges, and projections of Chilean adoption policies and practices. Child and Adolescent Social Work Journal. https://doi.org/10.1007/s10560-025-01016-y
+AUTOR: Salvo Agoglia, I., LaBrenz, C., y Piché, A.-M (2025)
+DOI: 10.1007/s10560-025-01016-y
+URL: https://link.springer.com/content/pdf/10.1007/s10560-025-01016-y.pdf
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Salvo Agoglia, I., LaBrenz, C., y Piché, A.-M. (2025). A better adoption? Evolution, challenges, and projections of Chilean adoption policies and practices. Child and Adolescent Social Work Journal. https://doi.org/10.1007/s10560-025-01016-y
+Autor/Institución: Salvo Agoglia, I., LaBrenz, C., y Piché, A.-M (2025) | País: Chile
+Sección: Investigación nacional
+Objetivo / Aporte: Panorama actualizado de las políticas de adopción en Chile y del aumento de adopciones contenciosas desde cuidado alternativo.
+Muestra y Metodología:  | Documento/estudio según fuente
+Hallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.
+Burnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.
+Recomendaciones Prácticas FAE: Panorama actualizado de las políticas de adopción en Chile y del aumento de adopciones contenciosas desde cuidado alternativo.
+
+--- CONTENIDO EXTRAÍDO (TEXTO_COMPLETO) ---
+[Página 1]
+Child and Adolescent Social Work Journal (2026) 43:289–307
+https://doi.org/10.1007/s10560-025-01016-y
+youth people in 2022, equivalent to 22.4% of the total popu­
+lation, 15.6% were living in poverty, up from 13.9% in 2017
+(CASEN, 2024).
+Over the past decade, Chile has faced a chronic crisis in
+child protection policies and institutions that has signifi­
+cantly impacted public opinion about the child welfare sys­
+tem. Concurrently, a series of legal and institutional changes
+has radically transformed decision-making practices and
+approaches regarding children in the alternative care sys­
+tem, especially those deemed adoptable. The Chilean adop­
+tion system, like those of other countries, has evolved over
+time, facing increasingly complex changes and challenges.
+These changes reflect global trends that include a signifi­
+cant decrease in the number of intercountry adoptions (Sel­
+man, 2021) and an increase in contested adoptions from
+care (Pösö et al., 2021), implying more complex adoption
+processes.
+In 2021, Chile’s Law 21.302 established a new National
+Service for the Specialized Protection of Children and
+Adolescents (SPE) under the Ministry of Social Develop­
+ment and Family. It replaced the former National Service
+for Minors (SENAME) in overseeing child protection and
+adoption. Subsequently, in 2022, Law 21.430 on Guarantees
+and Comprehensive Protection of the Rights of Children
+and Adolescents was enacted. Together, these laws offer
+a new framework for rethinking adoption from a human
+Introduction
+Chile has a neoliberal economic and social services system
+and is considered to have one of Latin America’s strongest
+macro-economies. However, it is also one of the region’s
+most inequitable countries. The significant inequalities and
+high concentration of wealth adversely affect children, par­
+ticularly those in vulnerable situations (García-Quiroga &
+Hamilton-Giachritsis, 2014). According to the latest pub­
+lished statistics, out of the country’s 4,451,114 children and
+
+Irene Salvo Agoglia
+Irene.Salvo@uab.cat
+Catherine LaBrenz
+catherine.labrenz@uta.edu
+Anne-Marie Piché
+piche.anne-marie@uqam.ca
+AFIN Research Group, Universitat Autònoma de Barcelona,
+Carrer Vila Puig, s/n Edifici B-13, Bellaterra, Cerdanyola del
+Vallès, Barcelona 08193, Spain
+University of Texas at Arlington School of Social Work, 211
+South Cooper Street, Arlington, TX 76010, USA
+School of Social Work, Université du Québec à Montréal,
+Centre-Ville Montréal Québec,
+Montreal C.P. 8888 Succ., H3C 3P8, Canada
+Abstract
+Following a regrettable history of forced adoptions, Chile underwent a pivotal shift in its adoption policies and practices
+with the ratification of the UN Convention on the Rights of the Child (1989), the Hague Adoption Convention (1993),
+and the enactment of Law 19.620 (1999). In the last decade, the country has embarked on an unprecedented reform of
+its child protection system. Aligned with global trends, Chile has also seen a rise in contested adoptions from care. These
+ongoing transformations present both significant challenges and critical opportunities to reorient child protection and adop­
+tion policies. This article examines the evolution, current dynamics, and future prospects of the Chilean adoption system
+across cultural, legal, institutional, and practical dimensions. We analyze the implications of these changes for adoption
+policies and practices, highlighting the urgent need for a child-centered approach.
+Keywords  Adoption · Child Protection · Policies · Practices · Chile
+Accepted: 7 March 2025 / Published online: 5 April 2025
+© The Author(s) 2025, corrected publication 2025
+A Better Adoption? Evolution, Challenges, and Projections of Chilean
+Adoption Policies and Practices
+Irene Salvo Agoglia1
+· Catherine LaBrenz2
+· Anne-Marie Piché3
+1 3
+
+[Página 2]
+I. S. Agoglia et al.
+rights perspective and within a System of Guarantees.
+Against this challenging backdrop, this article systematizes
+and examines the landscape and evolution of adoption in the
+country over recent decades. By analyzing relevant public
+data, statistics, and different technical documents, the arti­
+cle addresses three crucial interrelated questions: (1) What
+is the current legal and institutional framework governing
+child protection and adoption in Chile?; (2) How has adop­
+tion evolved over the last two decades in Chile?; and (3)
+What are the main challenges and opportunities associated
+with the current adoption landscape in Chile?
+The Chilean Child Protection System:
+Evolution, Crisis, and Transformations
+In the 1990s, with the return to democracy, Chile began
+to move, with many difficulties, towards a child protec­
+tion system more in line with the principles of the United
+Nations Convention on the Rights of the Child (UNCRC).
+Until 2021, child protection was managed mainly by private
+institutions and was financed partly by the National Service
+for Minors (Servicio Nacional de Menores, SENAME).
+SENAME had three separate departments: (a) child protec­
+tion (children’s rights protection, residential centers, diag­
+nosis, and special programs including foster families); (b)
+adoption; and (c) juvenile justice. Despite efforts to improve
+the child protection system, significant criticism and seri­
+ous violations of children’s rights persist. High-profile cases
+have captured public attention, revealing systemic failures.
+Reports by international and national organizations have
+documented that institutions responsible for protecting
+children and adolescents in alternative care often violate
+their rights, contravening Chile’s commitments under inter­
+national treaties. A 2013 report by the country’s judiciary
+and the United Nations Children’s Fund (UNICEF), known
+as the Jeldres Report, revealed the severe conditions faced
+by children and adolescents in SENAME protection resi­
+dences. This report sparked heated public debate, leading to
+the establishment of a special investigative commission in
+the Chamber of Deputies in 2014. The commission’s find­
+ings confirmed numerous irregularities in the implemen­
+tation of protection programs, attributable to deficiencies
+in supervision, funding, staffing, and technical guidelines
+(Estrada & Jara, 2023).
+The so-called “SENAME crisis” drew attention to the
+appalling conditions faced by children and adolescents in
+residential care, raising public awareness of the need for
+some of these children to be placed in families to ensure
+their full growth and development. According to Fernán­
+dez (2023), the Jeldres Report had a significant impact in
+decreasing domestic adoptions and increasing the age of
+adoptable children. This change was driven by shifts in the
+criteria and actions of professionals, influenced more by the
+report’s controversial findings than by the implementation
+of new guidelines or the Family Court Act. In this sense, the
+report marked a clear “before and after” in terms of adopt­
+ability criteria, increasing the visibility of the situation of
+children and adolescents eligible for adoption. Many of
+these children were in care for long periods without steps
+being taken to establish potential adoptive placements. In
+addition, the criteria for adoption became more restrictive,
+which contributed to a reduction in the number of adoptions
+and, consequently, an overall decrease in adoption rates
+(Fernández, 2023). At the same time, more families, sensi­
+tized by the situation, became interested in adoption, calling
+for a response from SENAME in terms of better informa­
+tion and clarification about the circumstances of children in
+alternative care and the role of adoption.
+In this context, the widely recognized “SENAME cri­
+sis” highlighted issues that had persisted for decades, well
+known to both system users and legal and psychosocial
+experts. In response, the Chilean government established
+the National Council for Children (NCC) in 2014 to design
+a national policy and coordinate public organizations pro­
+viding services in this area. The NCC drew up a National
+Policy for Children and Adolescents 2015–2025, prioritiz­
+ing the family and community as fundamental environments
+for the exercise of children’s rights. However, in 2018, the
+Committee on the Rights of the Child (CRC Committee)
+visited Chile and published a report concluding that the
+Chilean state had systematically violated the rights of chil­
+dren in residential care and had failed to take the necessary
+actions to facilitate family reunification. This report also
+highlighted the need to restore aspects of the identities of
+children and adolescents unnecessarily placed in residential
+care. It recommended that the Chilean state: (a) establish
+reparation mechanisms for current and past victims, pri­
+oritizing their right to be heard and express their pain; and
+(b) develop a reparation strategy including actions in health
+(particularly psychological care), education, housing, jus­
+tice, and economic compensation.
+In 2018, the Chilean government, in collaboration with
+various state and civil society stakeholders, established
+the National Agreement for Childhood (NAC), setting out
+a comprehensive roadmap aimed at adequately protecting
+children, including a commitment to create a new Child
+Protection Service (SPE). In the field of adoption, NAC
+outlined several critical objectives: (a) review adoption
+legislation to adapt its structure and objectives to the best
+interests of the child and the restoration of their right to live
+in a family, simplifying procedures to reduce waiting times
+and defining forms of adoption as resolved by the National
+Congress; (b) establish a protocol of maximum urgency for
+1 3
+
+[Página 3]
+A Better Adoption? Evolution, Challenges, and Projections of Chilean Adoption Policies and Practices
+the network report (or child certificate) issued by the Civil
+Registry and Identification Service and a shortening of the
+timeframe for the notification process; and (c) adequately
+regulate international adoption and allow Chile to be a
+receiving country for adoptions (NAC, 2018).
+The Chilean Adoption System: Evolution,
+Panorama, and Challenges
+Forced Adoptions of the Past: an Outstanding Debt
+Adoption in Chile has evolved significantly over time,
+reflecting socio-cultural changes that have redefined family
+structures, childhood, and child protection policies. Initially
+influenced by Spanish and Roman law, adoption was not
+included in the Chilean Civil Code. It was first regulated
+in 1934 through Law 5.343, which introduced contractual
+adoption. This model maintained ties with the birth family,
+causing dissatisfaction among adoptive families due to the
+social stigma surrounding adoption. In 1943, Law 7.613
+refined this framework by establishing classical adoption,
+a solemn contract with patrimonial and non-patrimonial
+effects that did not confer civil status (Galleguillos, 2016;
+Turner, 2012; von Schakmann, 2015).
+Following the world wars, adoption shifted to a social
+protection approach, focusing on orphaned or abandoned
+children. In Chile, this was reflected in the 1965 Law
+16.346, which introduced “adoptive legitimation.” This sys­
+tem granted adopted children the civil status of legitimate
+offspring, severing ties with their biological families and
+erasing records of their original parentage under the prin­
+ciple of “absolute secrecy.” During this period, contractual
+adoption and adoptive legitimation coexisted, while the
+lack of international adoption regulation facilitated irregular
+practices, such as identity falsification and child trafficking
+(Galleguillos, 2016; Turner, 2012; von Schakmann, 2015).
+Globally, adoption has faced scrutiny due to evidence
+suggesting that it may not always serve the best interests
+of the child (Palacios et al., 2019). In particular, Chile has
+a notorious history of forced and irregular adoption prac­
+tices (Salvo Agoglia & Alfaro, 2019). In the 1980s, Chile
+was among the top eight countries sending children for
+intercountry adoption (ICA) (Selman, 2016). The modus
+operandi, similar to practices observed in other countries,
+often involved informing women after childbirth that their
+babies had been stillborn or persuading them that adoption
+by a “well-constituted” family was the best option for their
+child (Villalta, 2010). Networks of child trafficking interme­
+diaries exploited women’s vulnerabilities, taking babies and
+young children to meet the demands of overseas and Chilean
+families (Salvo Agoglia & Alfaro, 2019; von Schakmann,
+2015). These practices typically occurred in public hospi­
+tals, private clinics, childcare centers, or child protection
+residences administered and/or supervised by the Chilean
+state. Religious congregations also played a significant role,
+especially in rural areas where they administered these pro­
+tection homes (INDH, 2023). Cases have been documented
+where social workers, accompanied by Carabineros (Chil­
+ean police), forcibly took children from rural families fol­
+lowing unfavorable social reports, enabling the courts to
+grant custody to a third party (INDH, 2023). This process
+often involved various religious figures, doctors, and inter­
+mediaries using falsified birth records or certificates vali­
+dated by the Civil Registry Service (INDH, 2023). These
+practices were legitimized by pre-existing narratives about
+maternal love, abandonment, neglect, and poverty (Villalta,
+2010; Alfaro & Salvo Agoglia, 2023).
+In 1988, two years before the end of the dictatorship, Chile
+sought to address irregularities in intercountry adoption by
+enacting Law 18.703, which formalized the procedures for
+sending children abroad for adoption (Galleguillos, 2016;
+von Schakmann, 2015). The law marked a significant shift
+by replacing the principle of secrecy with the principle of
+confidentiality, ensuring that information about original par­
+entage was preserved and safeguarded by the Civil Registry.
+Additionally, it assigned specific responsibilities for interna­
+tional adoptions to a public agency. Under this framework,
+SENAME was tasked with processing all applications for the
+departure of adoptable children, ensuring they were accom­
+panied by the necessary documentation. These applications
+were then forwarded to the corresponding court, along with
+SENAME’s technical opinion on whether the departure
+was appropriate. However, this opinion was not binding.
+At the same time, Chilean families were showing increas­
+ing interest in adopting and were applying directly to the
+courts or approaching private institutions such as the Casa
+Nacional del Niño, a child protection center then managed
+by the Corporation for Assistance to Minors (CORDAM).
+Due to its long history, this organization was responsible for
+“redistributing” children considered abandoned or orphaned
+through informal agreements (Galleguillos & Jaque, 2017).
+Thus, the new legislation did not regulate the procedures for
+applications for adoption or the evaluation and selection of
+adoptive families residing in Chile.
+A decade ago, in 2014, the issue of irregular adoptions
+began to gain public prominence, largely due to media
+coverage, driven particularly by the numerous allegations
+implicating a priest, Gerardo Joannon, as an intermediary
+(Galleguillos, 2016; Salvo Agoglia & Alfaro, 2019). This
+led to the formation of various collectives and groups such
+as the NGO Nos Buscamos (We Seek Each Other) and the
+foundation now known as Hijos y Madres del Silencio (Chil­
+dren and Mothers of Silence). They were later joined by new
+1 3
+
+[Página 4]
+I. S. Agoglia et al.
+After several years of stagnation, initiatives on this sub­
+ject were reactivated between 2023 and 2024. In 2023,
+Hijos y Madres del Silencio, submitted a bill to the Cham­
+ber of Deputies to enshrine the “Right to Identity of Ori­
+gin” (Bulletin 16243-17, 2023), ensuring the right of all
+individuals to search for their origins. Another significant
+milestone occurred on September 20, 2023, when Hijos y
+Madres del Silencio presented to the United Nations and the
+Committee on Enforced Disappearances in Geneva, mark­
+ing the first anniversary of the Joint Declaration on Illegal
+Intercountry Adoptions. This presentation highlighted the
+declaration’s importance for victims and outlined actions
+for its implementation.
+Despite the limited response from the Chilean state, the
+approval of the Protocol for Consular Attention in Mat­
+ters of Forced or Irregular Adoptions in October 2023
+(Exempt Resolution 2.272/2023) stands out as a positive
+development. Drafted by the General Directorate of Con­
+sular Affairs, Immigration, and Chileans Abroad (DIGE­
+CONSU), the protocol provides guidance for consular staff
+to support individuals seeking their origins from abroad. It
+addresses the material and emotional challenges these indi­
+viduals face and aims to offer timely and respectful assis­
+tance while navigating complex situations. Additionally,
+in 2024, the Ministry of Justice and Human Rights estab­
+lished the first Inter-Institutional Working Group on Forced
+or Irregular Adoptions (Exempt Resolution 720/2024). The
+Working Group has three key functions: (a) to act as a for­
+mal platform for dialogue among public sector entities, civil
+society, academia, and international organizations; (b) to
+develop proposals enabling the state to effectively address
+forced or irregular adoptions; and (c) to coordinate agreedupon actions to ensure a cohesive response.
+This phenomenon, which has affected numerous Chilean
+families across generations, represents an outstanding debt
+for the State, whose response has so far been fragmented
+and limited. Despite significant progress—driven largely by
+the advocacy of victims’ groups and certain actors within
+the legislative and judicial branches—Chile continues to
+face the need for a formal, comprehensive, and coordinated
+response. While these initiatives represent important steps
+forward, many of the advances have been driven by victims’
+advocacy rather than through a coordinated state effort.
+Responses remain fragmented, lacking a comprehensive
+policy framework for truth, justice, and reparation. How­
+ever, the establishment of the Inter-Institutional Working
+Group, along with similar initiatives, presents an opportu­
+nity to develop a robust public policy framework to effec­
+tively address these crimes against humanity (UNICEF,
+2025).
+groups of people who had been sent abroad for adoption
+and were searching for their origins, such as Chilean Adop­
+tees Worldwide, Chilenos Adoptados en Cerdeña (Chileans
+Adopted in Sardinia), and Chileadoption.se. Thousands of
+new cases confirmed that this was not an isolated phenome­
+non, but a systematic, large-scale, and decades-long practice
+(Salvo Agoglia & Alfaro, 2019). Much of the knowledge
+about this serious problem comes from journalistic investi­
+gations by national media such as CIPER and international
+media, such as Deutsche Welle, Radio France International,
+and Radio-Canada, as well as reports, series, and documen­
+taries that include Adoptados, La Historia que Nos Falta
+(TVN, 2023a) and Traficantes de Niños (TVN, 2023b). The
+public disclosure of the life stories of numerous individu­
+als severely affected by these practices has had a profound
+impact on public opinion.
+Throughout this decade, victims’ groups—which esti­
+mate the number of cases to exceed 20,000—have gradu­
+ally gained political traction in their pursuit of truth, justice,
+and reparation, highlighting the significant political and
+ethical debt of the Chilean state for these serious human
+rights violations. Their tireless work has facilitated hun­
+dreds of reunions between birth relatives, enabled by the
+private coordination of DNA testing through commercial
+laboratories such as 23andMe, given Chile’s ongoing lack
+of a free public DNA bank. These groups have established a
+strong national and international presence, shaping policies
+to recognize these illegal acts as crimes against humanity
+and making known the state’s role(Salvo Agoglia & Alfaro,
+2019; Gesteira et al., 2021).In particular, the advocacy
+efforts of Hijos y Madres del Silencio played a pivotal role
+in influencing the Chilean Congress, leading to the creation
+of the first Special Commission in November 2018.
+The Special Commission was tasked with investigating
+state involvement in irregularities surrounding child adop­
+tion, registration, and unauthorized departures, aiming to
+uncover these violations and assess the state’s role in facili­
+tating them. In 2019, the Special Commission’s final report
+revealed that child abductions occurred not only during the
+Chilean dictatorship but also beyond, identifying state agents
+as participants in the illegal surrender of children, constitut­
+ing systematic human rights violations and potential crimes
+against humanity (Special Commission of the Chamber of
+Deputies, 2019, p. 134). It recommended strengthening the
+Search for Origins Program and establishing a DNA genetic
+fingerprint bank to support victims. While the Commission
+marked a milestone in exposing state accountability and
+the need for justice, its non-binding recommendations have
+largely gone unimplemented, hindered by exogenous politi­
+cal and social factors such as social unrest and the COVID19 pandemic.
+1 3
+
+[Página 5]
+A Better Adoption? Evolution, Challenges, and Projections of Chilean Adoption Policies and Practices
+technical evaluation and preparation of prospective parents;
+and (4) search for origins. To implement PAG, SENAME
+progressively established Adoption Units (UADOPs) in
+each region of the country. Additionally, in 2008, the NAD
+developed an innovative program (PRI) to prepare children
+in care for adoption (Salvo Agoglia & Labrenz, 2023). In
+2016, SENAME launched the Program to Strengthen Adop­
+tive Parenthood (FPA), implemented by the Chilean Foun­
+dation for Adoption (FADOP). This initiative marked the
+first pilot of post-adoption services in Chile and also con­
+tributed to the establishment of one of the country’s first
+associations of adoptive families, Corporación Enlace. In
+2018, the National Adoption Directorate (NAD) announced
+its commitment to providing post-adoption support for up
+to four years following the adoption placement. However,
+no formal protocols or specific technical guidelines have
+been established to effectively address the diverse needs and
+types of interventions that adoptive families may require
+during the post-adoption period.
+Although limited research has been conducted on the
+impact of Law 19.620 in the 26 years since its enactment,
+it is evident that several modifications are necessary to
+ensure that adoption practices effectively meet the needs of
+adopted children and their families (Martínez Mora, 1999).
+One of the main issues identified since the implementation
+of Law 19.620 has been a lack of adequate funding to meet
+the established standards. SENAME (2000–2021) had to
+gradually create Adoption Regional Units (UADOPs) to
+implement the programs required by law without having
+sufficient pre-established resources (Vergara, 2011). Piché
+(2021) noted that resource centralization in the Santiago
+Metropolitan Region has affected adoption management in
+other regions. Another critical issue with the current legis­
+lation, raised by numerous key stakeholders, concerns the
+excessive length that has begun to characterize adoptabil­
+ity declaration processes. Different key stakeholders have
+urged the importance of avoiding “bottlenecks” in decisionmaking processes and procedures so as “not to arrive late”,
+negatively impacting the lives of children by unnecessar­
+ily delaying the termination of parental rights, contested
+adoptions, and the declaration of adoptability. Conversely,
+other stakeholders highlight the risk of “express” adoptions,
+which might not comply with the subsidiarity principle and
+could even result in a new form of forced separation from
+birth families, often in vulnerable conditions. This is partic­
+ularly concerning given a lack of high-quality interventions
+for family reunification, which would violate one of the core
+principles of the UNCR (1989) by not guaranteeing the right
+of the birth family to receive adequate state support to care
+for and raise their children (Fernández, 2023; Illanes, 2019;
+Soto, 2021). This issue is undoubtedly rooted in a long­
+standing structural problem: the absence, for decades, of a
+Chilean Adoption Policies in Times of Democracy
+After 17 years of military dictatorship, Chile regained its
+democracy in 1990 and the government ratified the United
+Nations Convention on the Rights of the Child (UNCRC)
+that same year. In 1991, SENAME began promoting domes­
+tic adoption, especially after taking over direct administra­
+tion of the Casa Nacional del Niño (von Schakmann, 2015),
+the main residence from which many children were adopted
+internationally. A public campaign to promote domestic
+adoption, “Démosle una familia a un niño que no la tiene”
+(“Let’s give a family to a child who doesn’t have one”) was
+launched. A few years later, the ratification of the Hague
+Adoption Convention (1993) through Decree 1215/1999,
+issued by the Foreign Ministry, represented a “before and
+after” on domestic and international adoption procedures
+in Chile, establishing the foundations for a “new ethics of
+adoption” (Piché, 2021; ISS, 2015). From this milestone
+onwards, important efforts were made to reduce intercoun­
+try adoptions in favor of domestic adoptions. This also put
+an end to the intermediation of private individuals, whether
+for-profit or non-profit, who until then had intervened in
+Chile, particularly in the case of adoptions by families resid­
+ing abroad.
+In parallel, the Chilean state’s ratification of these instru­
+ments sparked broader discussion about the need to estab­
+lish new regulation to govern adoption in Chile. As a result,
+work began on a reform of Law 18.703/1988 with the inten­
+tion of complying with new international provisions and
+standards. On October 27, 1999, Law 19.620 marked an
+unprecedented turning point by introducing international
+standards, including the principle of dual subsidiarity in
+adoption - first, prioritizing family reunification over adop­
+tion, and second, addressing adoption at the local/domestic
+level. It also granted significant powers to SENAME, mak­
+ing it the governing body for public adoption policies and the
+central authority for international adoption processes. This
+permitted the incorporation of safeguards regarding applica­
+tions from receiving states that had also ratified the Hague
+Adoption Convention (Galleguillos, 2016). Simultaneously,
+the National Adoption Department (NAD) of SENAME, as
+the central authority, strengthened its technical work based
+on international standards and built a relationship of greater
+trust with various entities and international organizations,
+especially the Hague Conference.
+Law 19.620 and its Regulation (Supreme Decree
+944/2000; Articles 6 and 7) established that SENAME’s
+Global Adoption Program (PAG) would consist of activi­
+ties to provide children or adolescents with suitable families
+for their care. Specifically, Article 7 outlined the minimum
+activities to be conducted: (1) support and guidance for
+the birth family; (2) reception and care of the child; (3)
+1 3
+
+[Página 6]
+I. S. Agoglia et al.
+First, Law 21.302, which came into force on January 5,
+2021, established the National Service for the Specialized
+Protection of Children and Adolescents (SPE). This service
+operates as a decentralized legal public entity, with its own
+assets, and reports to the Chilean Ministry of Social Devel­
+opment and Family. With the SPE’s implementation, adop­
+tion became one of its specialized lines of action, requiring
+close coordination with the alternative care line of action.
+Article 25 of Law 21.302/2021 specifically defines the adop­
+tion process as any activity aimed at providing a child with a
+family—regardless of its composition—that offers affection
+and the necessary care to meet the child’s or adolescent’s
+emotional and material needs when such support cannot be
+provided by their birth family. This provision underscores
+that adoption is always a measure of last resort (subsidiary
+in nature), intended to restore the child’s right to live in a
+family environment, irrespective of the family’s structure
+(e.g., single-parent or same-sex parent).
+The SPE officially began operations in September 2021.
+In this context, NAD has faced a significant restructuring,
+facing numerous challenges both at the central coordination
+level of the Adoption Line and within professional teams,
+which were reduced by approximately 50%. Additionally,
+two major external factors impacted the transition to the
+SPE: the social unrest of 2019 (“estallido social”) and the
+global COVID-19 pandemic. These crises necessitated the
+implementation of exceptional measures to ensure the con­
+tinued operability of the Adoption Line, with the primary
+goal of safeguarding the best interests of adoptable chil­
+dren—whether awaiting placement with a family or navi­
+gating the early stages of post-adoption.
+Second, the introduction of Law 21.430 on Guarantees
+and Comprehensive Protection of the Rights of Children
+and Adolescents in 2022 constituted another critical devel­
+opment. This law provides a comprehensive legal frame­
+work for guaranteeing the defense and protection of the
+rights of children. Numerous elements of Law 21.430/2022
+are highly relevant to the Adoption Line, despite pending
+legal reform. Notably, Article 7 introduces a definition of
+the best interests of the child, which did not exist previously.
+Additionally, the law emphasizes the right of children and
+adolescents to identity. Article 7 stipulates that, in determin­
+ing their best interest, consideration must be given to “the
+identity of the child or adolescent and the needs arising from
+it, whether physical, emotional, social, cultural, or of ethnic
+origin”. In addition, Article 26, which focuses exclusively
+on the Right to Identity, makes special mention of adoption
+while Article 27 reinforces the principles and standards of
+international law and, particularly, the subsidiarity of adop­
+tion compared to other measures by enshrining the Right to
+Live in a Family. Before this legislation, this right had to
+be inferred indirectly from the UNCRC (1989), or the UN
+comprehensive child protection system. This gap resulted in
+significant fragmentation and a lack of dialogue between the
+alternative care system and the adoption sector. One of the
+most critical consequences has been the unwarranted delays
+in protection processes and in determining the family situa­
+tion and permanency plans for many children (Piché, 2021).
+In response to this challenge, NAD initiated efforts to
+develop mechanisms and strategies aimed at improving the
+timely coordination and articulation of actions within both
+alternative care and adoption. In 2015, the Integrated Moni­
+toring System (SIM) was created. The SIM was designed
+to track professional interventions from alternative care
+through adoption, focusing on timely family clarification
+and adoptability processes based on the highest standards.
+However, SIM was never fully implemented. Instead, in
+2023, a new monitoring system was launched to coordinate
+procedures related to decision-making and permanency
+(SPE, 2023).
+In summary, adoption has gradually shifted from pri­
+oritizing the desires or interests of adoptive individuals to
+focusing on the protection, care, and well-being of each
+child or adolescent (Corral, 2001). However, these advances
+have not entirely displaced discourses and practices rooted
+in a tutelary approach, particularly given the absence of a
+broader, more comprehensive regulatory framework for the
+child protection system. The process to transform adoption
+and child protection has been characterized by dualities,
+controversies, and tensions between declarative commit­
+ments, institutional practices, and the systemic changes
+required to implement a public policy that fully embraces
+a rights-based approach, both in relation to childhood and
+adoption.
+The New Legal and Institutional Framework
+for Child Protection in Chile: Pending
+Reforms in the Adoption System
+As discussed above, Chile has made significant progress
+in recent years in establishing a System of Guarantees and
+Comprehensive Protection of the Rights of Children and
+Adolescents. This system encompasses a framework of
+policies, institutions, and regulations for the respect, pro­
+motion, and protection of the rights of children and ado­
+lescents. Over the past decade, two fundamental milestones
+have been achieved: the creation of the National Service
+for the Specialized Protection of Children and Adolescents
+(Law 21.302/2021) and the enactment of the Law on Guar­
+antees and Comprehensive Protection of the Rights of Chil­
+dren and Adolescents (Law 21.430/2022). In addition, a new
+adoption law has been under discussion in Chile since 2013.
+1 3
+
+[Página 7]
+A Better Adoption? Evolution, Challenges, and Projections of Chilean Adoption Policies and Practices
+including the Principle of the Best Interests of the Child, the
+Principle of Subsidiarity in Adoption, the Right to Live in
+a Family, the Principle of Child Participation (Articles 11,
+12, and 13), and the Right to Identity (Article 14). Addi­
+tionally, the bill introduces the creation and regulation of
+post-adoption contact, emphasizing its importance from
+the adoptability assessment stage through to the issuance
+of general adoption eligibility certificates (Articles 27, 45,
+46, 48, 49, and 50). This reflects a progressive approach to
+maintaining connections that may support the well-being of
+adopted children.
+The Adoption Bill also provides a clearer definition of
+its scope, clarifies key concepts, and introduces structural
+modifications to the procedures and requirements govern­
+ing all processes under this law, including the streamlining
+of the child’s adoptability process. Furthermore, in line with
+international recommendations, the draft makes significant
+progress in recognizing and safeguarding the right to cul­
+tural identity (as outlined in the Amicable Settlement Agree­
+ment between the State of Chile and Gabriela Blas Blas). It
+also establishes criminal penalties for the illegal acquisition
+of a child or adolescent for adoption purposes (Article 68),
+in accordance with the Hague Adoption Convention (1993)
+and the recommendations of the Committee on the Rights of
+the Child (2022), among other international guidelines. At
+the same time, the Senate is debating a related bill concern­
+ing the Family Courts, aimed at adapting their procedures
+to the provisions of Law 21.430/2022 (Bulletin 16.286-07).
+This initiative seeks, among other objectives, to revise the
+procedures for implementing protective measures to prevent
+children from remaining in alternative care for extended
+periods.
+Chilean Adoption in Figures: Recent
+Transformations1
+Over the past two decades, profound socio-cultural transfor­
+mations have occurred in the realm of kinship, fundamen­
+tally reshaping how people define and form their families.
+In the specific context of adoption, there has been a notice­
+able increase in the heterogeneity and diversification of
+1  SENAME Collects Quantitative Data on Adoption and Publishes It
+in an Annual Statistical Report of Which the Latest Edition Covers
+Data from 2020. Additionally, the Research Team Has Incorporated
+Information from Reports Obtained Through Public Records Requests.
+Below, We Present some Key Results from Annual Reports between
+2010 and 2020, Sourced from Two Databases: (a) the SENAINFO
+Platform, an Information System that Registers Data from Programs;
+and (b) the ADOPSEN Platform, a Database Specific To Adoption that
+Tracks Children Served by the Adoption Department and Prospective
+Adoptive Parents. The Statistics for 2021–2023 Were Provided by the
+SPE for UNICEF Chile
+Guidelines for alternative care for children (2009). Conse­
+quently, the Chilean state is committed to its protective role
+for the family and to supporting the care of children and
+adolescents when the family cannot provide it on its own.
+Finally, Articles 28 and 32 explicitly enshrine, the Right to
+be Heard and the Right to Participation, creating a crucial
+framework for reinforcing these rights in judicial proce­
+dures and technical processes related to adoption.
+Taken together, Law 21.302/2021 and Law 21.430/2022
+represent a significant commitment to enhancing the wellbeing and protection of children in Chile. These legal frame­
+works align the country with international human rights
+standards and address long-standing challenges within the
+child protection system. This milestone was acknowledged
+in the CRC Committee’s latest observations to the Chilean
+state, which also emphasized the need for the prompt and
+comprehensive implementation of these laws, as well as the
+systematic evaluation of the impacts of recent legal, policy,
+and institutional reforms concerning the rights of children
+(CRC Committee, 2022). However, the mere introduction
+of the 2022 law does not, in itself, guarantee a robust system
+of comprehensive protection. To achieve this, it is essential
+to develop an institutional framework and an operational
+model designed to uphold the rights of all children and ado­
+lescents through an integrated, coherent, and coordinated
+system. This, in turn, requires concerted efforts from all
+branches of the state (Estrada & Jara, 2023).
+Finally, the Chilean government submitted an Adoption
+Bill (Bulletin 9119-18) to the Chamber of Deputies on Octo­
+ber 2013. Since then, stakeholders from different sectors
+(including the state, civil society, academia, and interna­
+tional organizations) have conducted a thorough diagnosis
+of the aspects that need to be addressed by new legislation
+to respond to the current and future challenges of adoption
+processes, ensuring full guarantee of the rights of children
+and adolescents requiring adoption. Legislative reform—
+now expected to be imminent following reactivation of the
+discussion—is key if the Adoption Line is to align its pro­
+cesses and actions with broader regulatory and institutional
+changes and international standards.
+After more than twelve years of extensive debate, the cur­
+rent draft of the Adoption Bill has successfully established
+a comprehensive regulatory framework. This framework
+aligns with the highest international standards, incorpo­
+rates recommendations made to the Chilean state by vari­
+ous organizations, and meets the requirements of the new
+national regulatory frameworks for child protection in Chile.
+It addresses the critical challenges facing the current Chil­
+ean adoption system. Notably, this Adoption Bill represents
+a significant step forward in modernizing the institutional
+framework for childhood and adolescence. It incorporates
+fundamental principles and rights across its provisions,
+1 3
+
+[Página 8]
+I. S. Agoglia et al.
+and adolescents to grow and develop in their country of ori­
+gin. According to Galleguillos and Jaque (2017), statistics
+for 1988–1999 show 4,812 overseas adoptions, equivalent
+to 83% of total adoptions, compared to just 1,372 domestic
+adoptions (17%). Table 1 compares domestic and intercoun­
+try adoptions in Chile in 2010–2023.
+As seen in Table 1, a total of 5,977 adoptions took place
+in 2010–2023. Of these, 5,114 (85.6%) were domestic adop­
+tions and 863 (14.4%) were intercountry adoptions, clearly
+demonstrating the application in practice of the subsidiar­
+ity principle of intercountry adoption relative to domestic
+adoption. The children and adolescents adopted by overseas
+applicants corresponded almost exclusively to the group
+identified as “priority adoptions” (traditionally referred to
+as “special adoptions” in the international literature). This
+group includes children over eight years of age, sibling
+groups, or those with complex health issues for whom, until
+a few years ago, it was much more difficult to find domes­
+tic adoptive families. Furthermore, following the global
+trend of the past decade, Chile has seen a total decline in
+intercountry adoptions during and after the COVID-19 pan­
+demic. In 2022, there were 188 domestic adoptions and only
+four intercountry adoptions.
+Birth Families: from Voluntary Relinquishment To
+Contested Adoptions
+In Chile, the birth families of the children and adolescents
+most likely to enter the alternative care system and subse­
+quently be adopted correspond largely to the most excluded
+sectors of society. They are characterized by high levels of
+poverty, low educational attainment, problematic drug use,
+and criminal backgrounds. Additionally, in the past decade,
+and especially following the social unrest and the COVID19 pandemic, the profound transformations taking place
+in Chilean society have intensified. These changes appear
+to have influenced the characteristics and, particularly, the
+degree of marginalization of many of the birth families of
+children and adolescents in adoptability situations. Key fac­
+tors include the penetration of drug trafficking networks and
+the migration phenomenon, which have led to an increase
+in transracial domestic adoptions, particularly involving
+children from Colombia, Peru, Bolivia, Brazil, Haiti, and
+the Dominican Republic (SENAME, 2021a). In this con­
+text, the last few decades have brought a shift in Chile, as
+in many other countries, from the predominance of an adop­
+tion model based on voluntary relinquishment to one based
+primarily on the “termination of parental rights” before the
+adoptability procedure referred to internationally as “nonconsensual” or “contested” adoptions (Pösö et al., 2021).
+Although Law 19.620 (1999) stipulates that adoption is
+voluntary and the adoptability procedure is also conceived
+actors, processes, and practices. This is reflected in vari­
+ous dimensions, including the characteristics and needs of
+children and adolescents—such as older age groups, sibling
+groups, ethnic and racial diversity, health conditions, and/
+or disabilities—the procedures or modalities through which
+adoption is established, ranging from cases of abandonment
+and voluntary relinquishment to contested adoptions, and
+the evolving profiles of families seeking to adopt, including
+married couples, single-parent families, same-sex couples,
+and families with biological or previously adopted children.
+This increasingly diverse landscape challenges and destabi­
+lizes long-standing cultural, legal, and institutional norms
+that historically shaped adoption practices. At the same
+time, it provides an opportunity to adopt a renewed, broader
+perspective on how the rights of children, adolescents, and
+their significant relationships are recognized and exercised
+within contemporary adoption processes.
+In this section, we analyze the main socio-demographic
+trends in adoption in Chile between 2010 and 2023. This
+analysis is based on publicly available official statistics and
+focuses on four key areas: (1) the shift from intercountry
+adoptions to domestic adoptions from care; (2) the transi­
+tion from voluntary relinquishment to contested adoptions;
+(3) the characteristics of adoptable children in Chile; and (4)
+the profiles of adoptive parents in Chile.
+The Shift from ICA To Adoptions from Care
+The proportional increase in domestic as opposed to inter­
+national adoptions is a key feature of the period, reflecting
+the dual principle of subsidiarity and the right of children
+Table 1  Proportion of domestic adoptions V/s intercountry adoptions
+2010–2023
+Year
+Intercountry
+Adoption
+%
+Domestic
+Adoption
+%
+Total
+Adop­
+tions
+16.6%
+83.4%
+18.5%
+81.5%
+19.5%
+80.5%
+18.2%
+81.7%
+21.5%
+80.5%
+20%
+80%
+16.3%
+83.7%
+9.6%
+90.4%
+10%
+90%
+4%
+96%
+3.4%
+96.6%
+7.2%
+92.8%
+2.1%
+97.9%
+1.7%
+98.3%
+Total
+14.4%
+5,114
+85.6%
+5,977
+Note: This table was generated from data based on the annual reports
+from SENAME (2010–2020) and information provided by SPE
+(2021–2023) for UNICEF (2025)
+1 3
+
+[Página 9]
+A Better Adoption? Evolution, Challenges, and Projections of Chilean Adoption Policies and Practices
+et al., 2010). Similarly, there is ongoing debate about the
+criteria used to terminate parental rights when the parents
+contest an adoption process.
+When protection measures are initiated in the family
+courts, birth families should undergo a complex process of
+assessment and intervention of their parenting skills. In this
+process, expert reports are considered key tools, although
+workloads and professional turnover can affect their quality
+and usefulness in guiding judicial decisions. As noted by
+Soto (2021), the prevailing approach has emphasized indi­
+vidual responsibility in evaluating parental care and skills,
+often neglecting the unique and contextual factors inherent
+to child-rearing. In psychosocial interventions with birth
+families, the relationship is frequently marred by distrust
+and tension, due primarily to the significant stigma they face.
+Also, birth families are expected to meet standards that are
+unattainable without access to a comprehensive platform of
+public policies and programs that safeguard their fundamen­
+tal rights, including housing, health, education, and protec­
+tion against gender violence (Galleguillos & Jaque, 2017).
+This hinders the implementation of effective family reunifi­
+cation interventions, often resulting in prolonged residential
+institutionalization or, more recently, in the extension of the
+initially planned time in foster families (Soto, 2021).
+Characteristics of Chilean Children Adopted from
+Care
+In recent decades, changes in adoption policies and prac­
+tices in most Western countries have resulted in a growing
+number of adoptive placements involving older children
+and children who have suffered previous trauma and other
+adversities in early childhood (Smith, 2014). This results
+in more complex parenting and family challenges and a
+higher risk of adoption instability or breakdown. Children
+adopted from care have faced significant adversity in their
+pre-adoption lives, in both their birth families and while in
+foster care (Escobar & Santelices, 2013; Neil et al., 2020).
+In Chile, various factors, including the time associated with
+contentious adoption processes in which “parental disquali­
+fication” and the subsequent determination of adoptability
+take place, have meant a progressive increase since 2014 in
+“older” children (e.g., over three years of age) and sibling
+groups requiring adoption (Fernández, 2023; Galleguillos
+& Jaque, 2017). Table 3 shows the number of adoptions in
+2010–2023 by child age.
+Table 3 indicates that, in 2010–2023, 36.8% of children
+and adolescents were over four years of age at the time of
+their placement with adoptive parents. In the last three years
+(2021–2023), which coincide with the pandemic and postpandemic periods and the sharp decrease in international
+adoptions, this figure increased to 41% in 2021, 50% in 2022,
+in this manner, the procedure can involve a lengthy judicial
+process with opposition from the birth family, transforming
+a process originally conceived as voluntary into a conten­
+tious trial. In these circumstances, some birth families may
+file appeals to overturn the family judge’s initial decision
+or present a cassation appeal to the Supreme Court against
+the ruling of the respective Court of Appeals. Table 2 below
+shows the evolution of the causes that initiated the subse­
+quent adoptability procedure for children and adolescents
+in 2010–2023, indicating that, out of a total of 8,150 adopt­
+ability cases, the vast majority corresponded to causes that
+resulted in contentious adoptions (80.3%) rather than noncontentious adoptions (19.7%). It is important to note that
+the shift in the historical tendency for children to be volun­
+tarily relinquished predates the start of the reporting period
+of this study (2010). Thus, the trend towards overwhelm­
+ingly contested adoptions reflects contemporary trends that
+have been present in Chile for a decade.
+Contested adoptions are a highly controversial issue in
+which the legal relationship between parents, children, and
+the state becomes critical. Adopting a child without paren­
+tal consent is the most intrusive measure the state can take
+against a family, especially considering birth parents’ lack
+of opportunities for effectively opposing the adoption. How­
+ever, it is a measure widely used in Chile, as well as in other
+countries. This debate has had an impact on the academic
+and political agenda in Chile. Various authors have ques­
+tioned the ambiguity of the concept of “parental incapacity”
+as used in current legislation, which refers to “physical or
+moral incapacity” and is based on the doctrine of irregular
+status, using anachronistic and vague criteria that stigma­
+tize children, adolescents, and their birth families (Marchant
+Table 2  Causes of adoptability 2010–2023
+Year
+Relin­
+quishment
+cases
+%
+Termination of
+parental rights
+cases
+%
+Total
+23.08
+76.92
+17.03
+82.07
+16.98
+83.02
+1.042
+16.81
+83.19
+20.85
+79.15
+17.16
+82.84
+19.3
+80.7
+20.2
+79.8
+19.1
+80.9
+21.4
+78.6
+24.4%
+75.5%
+22%
+78%
+24.8%
+75.2%
+25%
+75%
+Total
+1,606
+19.7%
+6,544
+80.3%
+8,150
+Note: This table was generated from data based on the annual reports
+from SENAME (2010–2020) and information provided by SPE
+(2021–2023) for UNICEF (2025)
+1 3
+
+[Página 10]
+I. S. Agoglia et al.
+couples with reproductive challenges and a homogeneous
+socioeconomic profile. Today, there is greater diversity
+among prospective adoptive families, including those with
+varying levels of education, socioeconomic backgrounds,
+and sexual orientations (e.g. common-law couples, single
+individuals, older couples with previous children, same-sex
+couples, and people with disabilities). The psychosocial
+evidence shows that capacity for care and parenting should
+be the main criterion when evaluating suitability for adop­
+tive parenting, especially as society becomes more open
+regarding the sexual orientation, gender, and marital status
+of applicants (Palacios et al., 2019). In Chile, in December
+2021, Law 21.400 was approved, legalizing same-sex mar­
+riages and allowing both parents in a same-sex marriage to
+obtain legal status as parents. The increase in single-parent
+and same-sex adoptions could also enhance permanency
+options for adoptable children by increasing the number of
+potential families to whom they can be matched. Beyond
+recognizing the rights of individuals from different groups
+to adopt, an increase in the diversity of applicants’ charac­
+teristics may broaden the spectrum of families capable of
+meeting the needs and guaranteeing the rights of adoptable
+children in accordance with their best interests. Alongside
+the growing legitimization of family diversity in general
+and the new regulatory frameworks, the drastic decrease in
+and 42% in 2023. Moreover, in Chile, the time children wait
+to be adopted is correlated with their age. For children eli­
+gible for adoption aged under one year, the average time
+between termination of parental rights and placement with
+the adoptive family was 1.33 months. However, it reached
+an average of 4.16 months for one to three-year-olds, 7.73
+months for four to seven-year-olds, and over a year for those
+aged eight or older (SENAME, 2021a). Between 2010 and
+2014, 246 adoptable children remained in temporary care
+after unsuccessful efforts to find an adoptive family. Of these
+children, 17% were between four and eight years old, while
+a striking 83% were nine years old or older (Galleguillos,
+2016). Despite the NAD having implemented various strat­
+egies over the years to promote permanence, a significant
+number of adoptable older children have still not been suc­
+cessfully placed, either domestically or internationally. This
+remains one of the most pressing challenges in the current
+adoption landscape.
+Characteristics of Chilean Prospective and Adoptive
+Parents
+The growing diversity in family structures has also influ­
+enced the profile of adoptive applicants. Over the past
+decade, adoption has ceased to be exclusive to heterosexual
+Table 3  Adoptions by child age group
+Year
+< 1
+%
+1–3 years old
+%
+4–7 years old
+%
+8 years +
+%
+No Info
+%
+Total
+38.17
+34.39
+21.27
+7.35
+0.0
+33.03
+33.18
+23.93
+9.84
+0.0
+33.72
+34.55
+23.31
+7.93
+0.5
+30.20
+33.39
+26.85
+9.56
+0.0
+29.84
+31.02
+27.80
+11.36
+0.0
+26.27
+30.20
+31.57
+11.96
+0.0
+28.39
+33.89
+25.21
+12.50
+0.0
+30.61
+32.94
+28.27
+8.18
+0.0
+33.70
+29.65
+26.14
+10.51
+0.0
+30.51
+33.61
+24.58
+11.30
+0.0
+30.62
+32.17
+29.46
+7.75
+0.0
+30.43
+28.50
+28.98
+12.08
+0.0
+21.35
+28.65
+31.25
+18.75
+0.0
+31.17
+26.84
+26.84
+15.15
+0.0
+Total
+1,857
+31.07
+1,926
+32.22
+1,573
+26.32
+10.44
+0.5
+5,977
+Note: This table was generated from data based on the annual reports from SENAME (2010–2020) and information provided by SPE (2021–
+2023) for UNICEF (2025)
+Table 4  Domestic adoptions by parental marital status
+Year
+Married (heterosexual)
+%
+Single
+%
+Divorced
+%
+Total
+85.50
+13.50
+1.50
+88.0
+10.90
+1.10
+89.20
+10.40
+0.40
+Total
+87.46
+11.59
+0.95
+Note: There were no adoptive parents with reported widow status or with an unknown marital status in the sample. These data were provided
+by the SPE for UNICEF (2025).
+1 3
+
+[Página 11]
+A Better Adoption? Evolution, Challenges, and Projections of Chilean Adoption Policies and Practices
+emotional and psychological needs during transitional
+periods. Moreover, a political debate has emerged regard­
+ing whether foster families should be allowed to adopt the
+children in their care, particularly when it has been deter­
+mined that reunification with their birth families is not pos­
+sible. During discussions on the Adoption Bill, an article
+was included to permit this option, sparking considerable
+controversy across various sectors. More recently, the SPE
+has formally regulated this possibility through a specific
+procedure for foster families interested in adopting (SPE,
+2024), making it essential to periodically evaluate how the
+implementation of this protocol evolves.
+In summary, these debates underscore the ongoing ten­
+sion between international and local standards and the spe­
+cific needs of children and adolescents in situations that may
+shift from temporary to permanent care. Additionally, the
+adoption of new approaches and legal frameworks pres­
+ents significant challenges for adoptive families, who must
+navigate a system increasingly centered on the principles of
+subsidiarity and family reunification, as well as the evolving
+perception of adoption—not merely as a means of forming a
+family but as an integral component of the child protection
+framework.
+Challenges for Present and Future Chilean
+Adoption Policies and Practices: Towards
+Child-Centered Adoption
+Policies of Truth, Justice, and Reparation for Past
+Illicit Adoptions
+According to Simmons and Dibben (2018), the historical
+evidence of forced adoptions of children haunts many coun­
+tries around the world, and Chile is no exception. Given the
+gravity and traumatic nature of these human rights viola­
+tions, the Chilean state must be ethically committed to for­
+mulating and implementing policies and mechanisms for
+truth, justice, and comprehensive reparation. Addressing the
+legacy of illicit adoptions in Chile requires thorough rec­
+ognition of past wrongs and a concerted effort to provide
+justice and reparation for the victims.
+Over three decades after ratifying the UNCRC in 1990
+and the Hague Convention in 1993, the Chilean state has
+an evident and urgent debt in this matter. It is essential to
+address the history of unethical adoption practices, learn
+international adoptions and the progressive reduction in the
+total number of adoptions, both domestically and interna­
+tionally, have led to a broadening of the range of character­
+istics of prospective parents, resulting in greater diversity in
+adoptive family structures.
+Although the figures undoubtedly show that married—
+mostly heterosexual—couples predominated during the
+period analyzed, the number of single-parent adoptions
+(single, widowed, and divorced individuals, all of whom
+may have a stable relationship or cohabitation) is steadily
+increasing and reached 13.5% of total adoptions in 2021, in
+relation to previous data showing only 3% (Salvo Agoglia,
+2018). More recently, international restrictions on move­
+ment in response to COVID-19 created a favorable scenario
+for exploring new single-parent and same-sex adoptions
+domestically.
+In addition, ongoing discussions about allowing foster
+families to adopt could potentially introduce a new profile
+of adoptive parents in the near future. Since the implementa­
+tion of new Chilean de-institutionalization policies starting
+in 2019, data on entries into and services within the alterna­
+tive care system have shown substantial progress. In 2020,
+the number of children with foster families reached 6,501,
+up from 3,147 in 2010, accounting for 59.1% of alternative
+care (UNICEF, 2020). As a result, it is much more likely
+that, before being adopted, a child will be temporarily cared
+for by a foster family, which is undoubtedly the most favor­
+able situation for their overall well-being. Table  5 shows
+data from the last two years (2022–2023), indicating that,
+in almost a third of cases, children are temporarily cared for
+by a foster family before their adoption. Although two years
+are insufficient to identify a sustained trend, considering the
+continuity of policies, the number of children adopted who
+were previously cared for by foster families has shown a
+progressive increase in recent years.
+Due to deficiencies in the judicial process, family fos­
+ter care often extends beyond its planned duration, leading
+many children to form significant bonds with their foster
+family. According to their technical guidelines, foster fam­
+ily programs (FAEs) should last only 18 months but, in
+practice, more than 50% exceed this (Illanes, 2021). In
+this context, the foster family often establishes a stable and
+secure bond for the children before a possible adoption
+(Boswell & Cudmore, 2014). Given this reality, it is cru­
+cial to promote effective communication and collaboration
+between foster and adoptive families to support the child’s
+Table 5  Adoptions by last registered placement type among children and adolescents, 2022–2023
+Year
+Foster Family
+%
+Residence
+%
+Collaborator
+%
+No info
+%
+Total
+25.50
+64.60
+9.90
+0.0
+31.20
+57.20
+9.50
+2.10
+Source: These data were provided by the SPE for UNICEF (2025).
+1 3
+
+[Página 12]
+I. S. Agoglia et al.
+Information System (SIIA) is considered an important step
+forward, it is undeniable that public statistical records for
+information, tracking, and monitoring of the Adoption Line
+need to be progressively strengthened within the frame­
+work of a specialized social protection information system.
+Therefore, the Chilean state has the obligation and need to
+build statistical records that include as many variables as
+possible to systematize the socio-demographic landscape,
+permitting diagnostics that guide policies, plans, and crosscutting strategies for the Adoption Line.
+Supporting Birth Families in Contested Adoptions
+Contested adoption remains an ongoing challenge in
+Chile, and it is crucial to strengthen the support provided
+to affected birth families. Although birth parents receive
+legal aid through the assignment of a lawyer during the
+process to terminate parental rights, this is not sufficiently
+specialized legal counsel, and there are no emotional sup­
+port services available. In addition, currently, the Program
+for Support and Orientation of Birth Families (SENAME,
+2019) is only available to those that voluntarily relinquish
+their child. Even in cases where the termination of parental
+rights is justified by the child’s best interests, it is essen­
+tial to acknowledge the suffering this can cause for some
+birth families, who experience a process of grief and loss
+that requires specialized support (Cossar & Neil, 2010).
+Moreover, as shown by psychosocial evidence in countries
+such as the United Kingdom, the involvement of the birth
+family can also include collaboration in making realistic
+plans regarding child-rearing, having other children, and
+finding ways to make sense of the situation (Cossar & Neil,
+2010). Services to help birth families process grief and loss
+when their parental rights have been terminated are crucial
+for developing and providing holistic services that address
+underlying needs and the root causes of the maltreatment
+that led to the child’s removal. Even in cases where par­
+ents cannot regain custody of their children and reunite with
+them, they may benefit from support related to grief over
+the loss of their child, as well as ongoing issues such as sub­
+stance use, mental health problems, violence, or victimiza­
+tion. Additionally, services that assist with origin searches
+(currently available for adoptees aged 18 or older) or postadoption contact between children and their birth relatives
+(a provision already agreed upon by a broad sector in the
+new adoption bill, suggesting its future implementation)
+are important when considering the ethical obligation to
+support children who are able to maintain ongoing contact
+with their birth families. This gap should be a priority for
+the SPE and aligns with its current process to strengthen
+technical standards for working with the birth families of
+children in alternative care (UNICEF, 2021). Therefore, we
+from past lessons, and adopt a “Never Again” approach. The
+transition to a new regulatory and operational framework
+for adoption in Chile must necessarily involve address­
+ing this outstanding debt of recognition, truth, justice, and
+reparation. This includes drawing up a historical account
+that acknowledges how a lack of regulation led to numer­
+ous illicit practices, the consequences of which continue to
+affect thousands of people today.
+To strengthen and consolidate trust in Chile’s current
+and future adoption system, it is crucial to ensure the state’s
+unwavering commitment to reviewing, investigating, and
+fully redressing past child trafficking practices. This process
+should be comprehensive and involve a detailed work plan
+with short, medium, and long-term goals, which should be
+guided by recommendations from different international and
+local bodies, ensuring a robust and transparent approach to
+justice and reparation. By committing to this path, the Chil­
+ean state can foster a more trustworthy and equitable adop­
+tion system, restoring trust among its citizens and ensuring
+that such violations never occur again.
+The Need To “Invest” in Adoption
+It is crucial to allocate the necessary human, financial,
+and infrastructure resources for the proper functioning of
+the System of Guarantees. This involves hiring qualified
+personnel in key positions both centrally and locally, with
+sufficient hours to perform their duties, accompanied by
+continuous training and education processes and the provi­
+sion of adequate infrastructure and materials in sufficient
+quantities. In particular, the Chilean state has a duty to invest
+in strengthening the technical and operational components
+of the Adoption Line, ensuring that children and their fami­
+lies have all the means and resources necessary to properly
+restore the right to live in a family.
+In parallel, in line with the recommendations of the
+United Nations Committee on the Rights of the Child,
+disaggregated and comparable data is required to identify
+groups of children with special protection needs. Article 31
+of Law 21.302 (2021) specifies that the SPE must create and
+manage an integrated information, tracking, and monitor­
+ing system that is secure, interoperable, easily accessible,
+and up-to-date so that decision-making on policies, plans,
+programs, and services can be based on reliable, systematic,
+rigorous, and timely evidence. This includes, among other
+elements, integrated information systems to track the devel­
+opmental trajectories of each child and adolescent through­
+out their lives. To this end, it is essential to define a limited
+set of key variables, available online, with due protection of
+children’s right to privacy and ethical information manage­
+ment that avoids stigmatization. Also, although the creation
+and progressive implementation of the Integrated Adoption
+1 3
+
+[Página 13]
+A Better Adoption? Evolution, Challenges, and Projections of Chilean Adoption Policies and Practices
+past decade, and especially after the COVID-19 pandemic,
+Chilean children who previously would have been adopted
+by families abroad have started to be adopted domestically.
+This shift reflects the changing expectations and motiva­
+tions of adoptive families, who are beginning to understand
+and value this type of adoption.
+Considering that all decisions must be made within a
+child-centered timeframe, early placement, stability, and
+legal and relational permanency in an adoptive family
+should always be prioritized in the case of children for whom
+parental rights have already been terminated (Palacios et al.,
+2019). It is also crucial to bear in mind the principle that it
+is never too late to restore the right to live in a family. Doors
+should, therefore, not be closed prematurely. This calls for
+carefully designed strategies at different levels of the system
+that seek, for example, to raise awareness, provide infor­
+mation, and actively find suitable applicants and candidates
+for children and adolescents who do not initially match the
+typical expectations of adoptive families. Since research
+in this area is still at its early stages in Chile, it is vital to
+continue exploring this modality, especially for older chil­
+dren or adolescents who, instead of prolonged family fos­
+ter care, could be adopted by their foster families, provided
+it is in their best interests. Additionally, it is essential for
+public policymakers, professional teams, and families to
+consider that most of the children and adolescents requiring
+foster care have special needs in that, for example, they are
+older or have disabilities. Finally, enhancing the integration
+between family foster care and adoption within a System of
+Guarantees involves improving coordination and collabora­
+tion between the Alternative Care and Adoption areas. This
+would reinforce the role of both foster and adoptive families
+in the temporary or permanent care of children, strengthen
+communication and transitions between the two measures,
+and, in specific cases, permit evaluation of the possibility
+of transitioning from foster care to adoption, taking into
+account a comprehensive vision of the child’s adoptability
+based on a detailed and exhaustive analysis of each case.
+Informing, Preparing, Listening To, and Involving
+Children in Adoption
+According to Helland et al. (2023), who examined adop­
+tion proceedings from care in seven European countries—
+Austria, the United Kingdom, Estonia, Finland, Germany,
+Norway, and Spain—children are largely invisible in these
+processes. These authors found that decisions are based on
+scant information about crucial aspects for the children,
+such as their needs, adaptation to a new family, and bonds.
+It is essential to listen to and consider the voices of chil­
+dren in the adoption process, enabling them to participate
+actively in decisions that affect their lives and ensuring that
+recommend: (1) an update of the technical guidelines of
+programs that target the birth families of adopted children;
+(2) careful evaluation of which organizations and/or profes­
+sionals should provide support pre- and post-relinquishment
+and/or post-termination of parental rights, considering that
+there is a significant conflict of interest in contested adop­
+tions and parents may not want to continue to receive ser­
+vices from the same entity (SPE) that was responsible for
+the removal of their children.
+Strengthening Adoptions of Children from Care
+While only a minority of protective trajectories lead to
+adoption, various authors have emphasized the importance
+of clear, timely, and decisive planning when this is the case.
+This approach ensures that all decisions are made within a
+timeframe centered on the child, prioritizing early place­
+ment, stability, and legal and relational permanence in an
+adoptive family, with their overall well-being as the ultimate
+goal (Jiménez & Palacios, 2020). It is essential to minimize
+exposure to adverse circumstances in order to reduce harm
+and create meaningful opportunities for the recovery and
+development of children and adolescents undergoing such
+life experiences. This helps to reduce delays in decisionmaking and implementation during and after the adoptability
+process (Palacios et al., 2019). First, there is a need for col­
+laborative decision-making to ensure that children and ado­
+lescents in alternative care systems receive the most suitable
+solutions within the most appropriate timeframe. Second,
+it is essential to standardize criteria and standards to guide
+the decision-making process for: (a) children or adolescents
+for whom adoptability proceedings could be initiated, and
+(b) those who have already been declared adoptable. For
+both groups, policies, strategies, and guidelines should be
+designed and implemented to ensure the restoration of their
+right to live in a family.
+Restoring the right to live in a family requires the devel­
+opment and implementation of more homogeneous poli­
+cies, strategies, and standards to guide decision-making
+processes for initiating adoptability cases, particularly for
+older children and adolescents. Professional teams need to
+adopt innovative practices for searching for, preparing, and
+supporting adoptive families for older children and ado­
+lescents who have already been or may be declared adopt­
+able. At the institutional level, SENAME implemented two
+isolated campaigns in the 2010s to encourage the adoption
+of “older” children but these initiatives had little social or
+technical impact. They remained unfamiliar to families
+interested in adopting and to teams of adoption profession­
+als, particularly because the latter were not involved in their
+design and because the initiatives were not systematically
+replicated over time (Fernández, 2023). However, over the
+1 3
+
+[Página 14]
+I. S. Agoglia et al.
+has been reflected in the children’s characteristics: those on
+adoption lists are often aged over three, come with siblings,
+have longer institutionalization experiences, and are more
+likely to present complex trauma. To improve outcomes for
+adopted children, it is necessary to focus on child protection
+practices before and after adoption (Neil et al., 2020), work
+preventively, and offer different types of support to children
+and their families, taking into account the negative impact
+of adoption breakdown. The preparation of adoptive parents
+and children for adoptive placement is also critical to facili­
+tate an easier transition to the new family and reduce the
+risk of placement breakdown (Brodzinsky & Smith, 2019).
+Given the diversification of the profiles of children and
+adoptive parents, professional support for adoptive parent­
+hood must adapt to the heterogeneity of children and adop­
+tion candidates.
+In recent years, the Chilean government has made sig­
+nificant progress in the professionalization of adoption
+resources, updating its processes and norms, including
+the suitability and assessment of prospective parents. An
+accreditation process of all adoption assessment proce­
+dures is currently underway, following a deep revision to
+strengthen many legal and professional processes. For this
+purpose, specialized groups of adoption professionals were
+convened, including private organizations (OCASs) and
+researchers, among other key actors. The new norm derived
+from these discussions emphasizes the continuity and inte­
+gration of all preparative, training, and support services (preand post-adoption), contrasting with the previous view of
+assessment as an isolated event (SENAME, 2018). In 2017,
+NAD also approved a new Model of Formative Evaluation
+of Suitability for Adoption (EFI Model). In 2019–2020, this
+model was submitted to an independent evaluation process
+but could not be implemented before restructuring child
+protection to the SPE. Therefore, modifications to the ori­
+entation and preparation of prospective parents are under­
+way, based on a clear identification of changes over the past
+decade and a review of the heterogeneous needs of children
+eligible for adoption.
+A review of technical sources confirms the existence of
+various technical developments in post-adoption support,
+including experiences from pilot programs (Pilot Program
+for Strengthening Adoptive Parenting, SENAME-FADOP,
+2016) as well as innovative child-centered programs such as
+PRI (UNICEF, 2025). However, post-adoption support cur­
+rently tends to take the form of either a response to the fam­
+ily’s spontaneous needs or crisis intervention. The Chilean
+state does not yet provide and implement post-adoption sup­
+port services continuously or in line with the required stan­
+dards. So far, the technical resources developed have not
+been implemented in the way that adoptive families need
+and professional teams deem appropriate. Indeed, in recent
+their perspectives are valued and respected (Featherstone et
+al., 2018).
+In 2008, SENAME launched the Program initially called
+Abandonment Repair and integration of children into alter­
+native families (PRI). This program aimed to address the
+absence of specialized services for children institutionalized
+in residential care before adoption, who often have more
+complex needs that may increase the risk of adoption dis­
+ruptions. Initially, PRI was primarily aimed at preparing
+children and adolescents for adoption abroad. Over the past
+decade, however, given the broader transformations in both
+international and domestic adoption discussed above, it has
+shifted its focus almost exclusively to domestic adoption
+processes. Sixteen years ago, PRI was undoubtedly a pio­
+neering specialized program not only in Chile but also at the
+Latin American level, as it was the first program to conduct
+specialized therapeutic interventions to prepare children
+(over three years old) for adoption from residential care.
+However, in recent years, broader structural financing issues
+within the SPE and particularly the Adoption Line have been
+reflected in inadequate funding for the program, limiting its
+great usefulness and relevance. As a result, it suffers from a
+high turnover of professionals with a low level of special­
+ization (typically recent graduates who join the program to
+gain experience but are not retained due to low remunera­
+tions), implying a risk of interventions of diminished quality
+and, for some children and adolescents, a new loss of bonds
+(Salvo Agoglia & LaBrenz, 2023). Therefore, it is the duty
+of the Chilean state to ensure that PRI receives full attention
+from the Service and the Adoption Line if it is truly to be a
+high-quality preventive program that supports the trajecto­
+ries of children and adolescents adopted from care. Addition­
+ally, PRI guidelines urgently need revision to standardize
+interventions, ensuring that minimum standards and criteria
+are met through fidelity and implementation measures, and
+to improve transitions and post-adoption contacts between
+children and their significant others. PRI professionals must
+also ensure that children are continuously informed about
+decisions regarding their care and must guarantee their right
+to be heard in the adoption process. Finally, it is essential
+that policymakers and professionals of the new SPE evalu­
+ate PRI’s results from the standpoint of its users in order to
+gather information on how children change over the course
+of the services and how they and the families perceive these
+services (Salvo Agoglia & LaBrenz, 2023).
+Strengthening Pre- and Post-adoption Services
+International standards of good practice in adoption require
+that preparation and support be integrated into specialized,
+competent, and accessible services. In Chile, the increase
+in adoption cases involving deprivation of parental rights
+1 3
+
+[Página 15]
+A Better Adoption? Evolution, Challenges, and Projections of Chilean Adoption Policies and Practices
+and provide adequate training so that the professional teams
+of the Adoption Line, the family courts, and children’s legal
+representatives have the skills required to inform, evalu­
+ate, define, plan, mediate, and update post-adoption contact
+agreements, always centered on the child’s best interests.
+Additionally, it is crucial to include mechanisms to listen
+to and understand the needs and perspectives of children
+and adolescents regarding contact with significant persons
+(birth families, foster families, residential caregivers, peers)
+while balancing the needs and possibilities of the involved
+adults. Detailed technical guidelines should also be created
+by the SPE to guide mediation or accompaniment processes.
+Given that few studies in Chile have included the opinions
+of adopted children and adolescents (Salvo Agoglia &
+Labrenz, 2023), future research should continue to explore
+this topic, paying special attention to the voices of children
+and all those involved in these processes.
+Conclusion
+As in other parts of the world, the historical and contem­
+porary manifestations of adoption in Chile are marked by
+strong ambivalence, both in the development of international
+and national policies and in the political sphere of family
+life (Lambert, 2020; Fonseca, 2019). Therefore, the process
+of building a family through adoption is, and likely will con­
+tinue to be, a culturally, legally, socially, and relationally
+controversial and dilemmatic process. As discussed in this
+article, the adoption model that has historically prevailed
+in Chile was adult-centric, closed, and secretive. However,
+this began to change with the adoption of the human rights
+standards enshrined in the UNCRC (1989), the Hague Con­
+vention (1993), the UN Guidelines for alternative care for
+children (2009), and Law 19.620 (1999). In recent decades,
+significant efforts have been made to modernize the adop­
+tion system with a focus on the child’s best interests.
+Despite these advances, gaps and contradictions persist,
+hindering the effective implementation of new approaches
+necessary for children, adolescents, and their families. As
+the Chilean child protection system undergoes reform and
+adoptions experience significant transformations, new chal­
+lenges and opportunities are arising. The transformation
+process initiated in 2021 offers a unique opportunity to
+advance towards child-centered adoptions.
+Although Chile ratified the UNCRC over three decades
+ago, serious contradictions, systemic tensions, and critical
+issues persist. Disparities exist between the declarative level
+of the new child protection legislation and actual institu­
+tional and professional practices and the real experiences of
+adopted children, young people, adults, and their significant
+figures. This is partly because the cultural change processes
+years, rather than being strengthened, these services have
+become more precarious. It is, therefore, urgent to provide
+post-adoption services that are more timely, continuous,
+and accessible, with an ecological approach that includes
+the child as the center of various meaningful relationships.
+Adoption breakdown remains infrequent but its rate has
+been increasing slowly and, as children with more complex
+needs are adopted, a specialized preventive approach that
+offers support to the Chilean children and their families
+throughout the adoption trajectory is ever more essential.
+Ensuring the Child’s Right To Identity: Towards Postadoption Contacts
+Law 19.620 (1999) based on a closed adoption model, was
+introduced a quarter of a century ago when it was unthink­
+able for adopted children to maintain post-adoption contact
+with their birth families or other significant individuals.
+However, this approach has since changed significantly over
+time. In February 2020, DEADOP-SENAME informed the
+Hague Conference that, although Chile had not modified its
+legislation, norms, or practices on open adoption, domestic
+adoptions of this type were already taking place, involving
+particularly older children. In addition, de-institutionaliza­
+tion policies may mean an increase in the number of chil­
+dren moving from a foster family to adoption, a transition
+that can create challenges as children experience separation
+from temporary foster caregivers with whom they have
+bonded. In this scenario, the legal framework for adop­
+tion should permit and support contact with birth families,
+except in cases where that may directly conflict with the
+child’s best interests (Neil, 2018), and with other significant
+individuals such as the former foster family. The initial draft
+of the Adoption Bill (2013) did not include this possibility.
+However, following advocacy by various civil society and
+academic actors, post-adoption contact was incorporated. In
+2024, the government presented a proposal for “voluntary
+post-adoption contacts” (Articles 45–50). Article 45 states
+that “when the child’s best interests so advise, the family
+court handling the adoption procedure may, in its judgment,
+establish conditions for maintaining post-adoption contact
+between the adoptee and one or more specified individuals.”
+The inclusion of post-adoption contact in the new Chil­
+ean legal adoption framework would permit its application
+in specific cases that benefit the child. However, this is eas­
+ier said than done, especially given the high percentage of
+contested adoptions. It implies problematizing and disman­
+tling the approach of a “clean break” with the past and cre­
+ating the necessary socio-cultural, legal, institutional, and
+technical conditions to strengthen processes of search for
+origins and post-adoption contact through concrete actions.
+Therefore, it is essential to establish specialized protocols
+1 3
+
+[Página 16]
+I. S. Agoglia et al.
+reports, and manuals produced by governmental (SENAME
+and SPE) and international organizations (UNICEF), as well
+as on our own research data. While this information offers
+valuable insights into how the adoption system is structured
+in legal and policy documents, there is currently a lack
+of studies examining the implementation and real-world
+effects of adoption policies—research that is both necessary
+and highly relevant for understanding the system’s practical
+impact.
+Future Directions
+There are several recommendations for future studies. As
+adoption continues to evolve, research should be closely
+linked to recommendations for policy and practice. Chilean
+adoption researchers should actively contribute to improv­
+ing the experience of the adoptive triad and other significant
+individuals. They should also provide practical guidance
+to professionals who make decisions and support adoption
+processes. Additionally, it is crucial to evaluate the out­
+comes of the Chilean state’s specialized pre- and post-adop­
+tion services, and studies should consider the perspectives
+of service users, especially adopted persons throughout their
+life cycle.
+Author Contributions  Material preparation and data collection were
+carried out by Irene Salvo Agoglia. Data analysis was conducted by
+all three authors. The first draft of the manuscript was written by Irene
+Salvo Agoglia, Catherine LaBrenz, and Anne-Marie Piché. All authors
+provided feedback and critical revisions on previous versions of the
+manuscript. Finally, all authors have read and approved the final ver­
+sion of the manuscript.
+Funding Statement  Open Access Funding provided by Universitat
+Autonoma de Barcelona.
+The authors disclosed receipt of the following financial support for
+the research, authorship, and publication of this article: this work was
+supported by the European Commission’s Horizon Europe Research
+and Innovation Programme under the Marie Skłodowska-Curie grant
+agreement No. 101105284. The funding sources had no direct involve­
+ment in the study design, data collection, analysis, or interpretation,
+nor in the writing of this manuscript or the decision to submit the ar­
+ticle for publication.
+Declarations
+Conflict of interest  The authors declare that they have no conflict of
+interest.
+Ethical approval  Ethics approval was obtained via Autonomous Uni­
+versity of Barcelona, CEREC Protocol number: CEEAH 6785.
+Open Access  This article is licensed under a Creative Commons
+Attribution 4.0 International License, which permits use, sharing,
+adaptation, distribution and reproduction in any medium or format,
+as long as you give appropriate credit to the original author(s) and the
+source, provide a link to the Creative Commons licence, and indicate
+underlying adoption are not linear and because this mod­
+ernization process has occurred in a context of long debate
+about a new regulatory framework.
+After more than a decade of legislative debate on a new
+Adoption Law, its enactment is urgent to ensure child-cen­
+tered adoption policies and practices that are harmonized
+with the new legal and institutional framework for child
+protection (Law 21.302, 2021; Law 21.430, 2022). The
+absence of a regulatory framework aligned with the new
+paradigm of children’s and adolescents’ rights makes it dif­
+ficult to harmonize the Adoption Line with the new Sys­
+tem of Guarantees towards which the country is moving.
+In other words, the integration of adoption as a component
+within this broader system requires the urgent introduction
+of new adoption regulation. In this final phase of parliamen­
+tary discussion, there is a broad consensus that a draft law
+has been achieved—expected to be enacted in 2025—that
+is sufficiently solid, rigorous, mature, and well-articulated
+to better address the various critical issues identified. This
+proposal is thus better positioned to respond to the needs
+and uphold the rights of children and adolescents who may
+require adoption to have their right to live in a family fully
+restored.
+From an ecological perspective on adoption, it is crucial
+at the practical level to continue strengthening programs and
+practices that support the adoption process and enrich the
+identities and meaningful relationships of each child. This
+includes fostering connections with birth families, residen­
+tial caregivers, foster families, adoptive families, and other
+significant people in the child’s life. There are also important
+opportunities to enhance the participation of adoptable and
+adopted children, ensuring they are consistently informed
+and meaningfully involved in decisions related to their care
+and adoption. Additionally, policymakers must consider the
+negative impact of disinvestment in adoption personnel, par­
+ticularly given the increasing complexity of adoption cases
+today. In this regard, it is essential to strengthen the spe­
+cialization and quality standards of services provided to all
+individuals involved in the adoption process. This requires
+the allocation of adequate resources and the engagement of
+competent, well-trained adoption professionals.
+Limitations
+This article does not aim to simplify or generalize the com­
+plexity of specialized adoption policies and interventions
+in Chile, nor does it seek to conclude the various ongoing
+debates in this field. On the contrary, it seeks to provide
+a broad overview of the evolution, trends, and key issues
+within the often dilemmatic context of adoption in con­
+temporary Chilean society. The analysis is based on data,
+1 3
+
+[Página 17]
+A Better Adoption? Evolution, Challenges, and Projections of Chilean Adoption Policies and Practices
+Featherstone, B., Gupta, A., & Mills, S. (2018). The role of the social
+worker in adoption– ethics and human rights: An enquiry. BASW.
+Fonseca, C. (2019). Re)descobrindo a Adoção no Brasil Trinta Anos
+depois do Estatuto Da Criança e do adolescente. Runa, 40(2),
+17–38. ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​3​4​0​9​6​/​r​u​n​a​.​v​4​0​i​2​.​7​1​1​0
+Galleguillos, M. F. (2016). Promising practice: the situation of Chile
+in the face of irregular circumstances in adoption. In Baglietto
+C, Cantwell N, Dambach M (Eds.) (2016). Responding to illegal
+adoptions: A professional handbook (147–150). Geneva, Swit­
+zerland: International Social Service.
+Galleguillos, M. F., & Jaque, N. (2017). Hacia la construcción de un
+sistema nacional de adopción. In I. Salvo Agoglia (Ed.), Adopcio­
+nes en Chile: Políticas, intervenciones e investigación (pp.55–
+88). Ediciones Universidad Alberto Hurtado.
+García-Quiroga, M., & Hamilton-Giachritsis, C. (2014). In the name
+of the children: Public policies for children in out-of-home care in
+Chile. Historical review, present situation and future challenges.
+Children and Youth Services Review, 44, 422–430. ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​
+/​1​0​.​1​0​1​6​/​j​.​c​h​i​l​d​y​o​u​t​h​.​2​0​1​4​.​0​7​.​0​0​9
+Gesteira, S., Salvo Agoglia, I., Villalta, C., & Alfaro Monsalve, K.
+(2021). Child appropriations and irregular adoptions: Activism
+for the right to identity, justice, and reparation in Argentina and
+Chile. Childhood, 28(4), 585–599. ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​1​1​7​7​/​0​9​0​7​5​
+6​8​2​2​1​1​0​2​8​6​4​8
+Helland, H. S., Križ, K., & Skivenes, M. (2023). Gauging the child’s
+presence and voice in adoption proceedings of children from care
+in seven European countries: applying a child equality perspec­
+tive. In N. Lowe & C. Fenton-Glynn (Eds.), Research Handbook
+on Adoption Law (190–211). Edward Elgar Publishing.
+Illanes, A. (2019). El derecho a vivir En Familia y La subsidiaridad de
+La Adopción a La Luz Del interés superior Del Niño. Revista De
+La Facultad De Jurisprudencia, 6, 37–69.
+Illanes, A. (2021). El derecho a vivir en familia de niños, niñas y ado­
+lescentes sin cuidados parentales. La restitución del derecho a
+vivir en familia: equilibrando soluciones y tiempos en función
+del interés superior del niño. Santiago de Chile: Fundación
+PROACOGIDA.
+INDH (2023). Annual Report 2023: The Human Rights Situation in
+Chile. Santiago, Chile: National Institute of Human Rights.​h​t​t​p​
+s​:​/​/​b​i​b​l​i​o​t​e​c​a​d​i​g​i​t​a​l​.​i​n​d​h​.​c​l​/​i​t​e​m​s​/​4​f​6​9​f​3​9​6​-​6​9​1​4​-​4​8​b​7​-​8​e​1​5​-​b​9​7​
+0​2​f​d​e​6​d​1​3
+International Social Service (2015). Manifesto for an ethics of inter­
+country adoption. ​h​t​t​p​s​:​/​/​a​s​s​e​t​s​.​h​c​c​h​.​n​e​t​/​d​o​c​s​/​a​1​9​1​d​1​b​1​-​e​9​6​8​-​4​7​
+4​0​-​8​a​0​0​-​a​7​4​9​5​9​6​5​d​d​9​3​.​p​d​f
+Jiménez-Etcheverría, P., & Palacios, J. (2020). Psychological adjust­
+ment, attachment difficulties, and perceptions of family rela­
+tionships in adopted and institution-reared children: The case of
+Chile. Children and Youth Services Review, 116, 1–11. ​h​t​t​p​s​:​/​/​d​o​i​
+.​o​r​g​/​1​0​.​1​0​1​6​/​j​.​c​h​i​l​d​y​o​u​t​h​.​2​0​2​0​.​1​0​5​1​0​2
+Lambert, C. (2020). The Ambivalence of Adoption: Adoptive Fami­
+lies’ Stories. Sociology, 54(2), 363-379. ​h​t​t​p​s​:​/​/​d​o​i​.​o​r​g​/​1​0​.​1​1​7​7​/​
+0​0​3​8​0​3​8​5​1​9​8​8​0​1​0​7
+Law 19.620 (1999). Dicta normas sobre adopción de menores. Biblio­
+teca Nacional del Congreso, August 5. ​h​t​t​p​s​:​/​/​w​w​w​.​b​c​n​.​c​l​/​l​e​y​c​h​i​
+l​e​/​n​a​v​e​g​a​r​?​i​d​N​o​r​m​a​=​1​4​0​0​8​4
+Law 21.302. (2021). Crea el Servicio Nacional De Protección Espe­
+cializada a La Niñez y Adolescencia y modifica normas legales
+que indica (Vol. 5). Biblioteca Nacional del Congreso.
+Law 21.400. (2021). Modifica diversos cuerpos legales para regular,
+en igualdad de condiciones, el matrimonio entre personas del
+mismo sexo (Vol. 10). Biblioteca Nacional del Congreso.
+Law 21.430 (2022). Guarantees and Integral Protection of the Rights
+of Children and Adolescents. Biblioteca Nacional del Congreso. ​
+h​t​t​p​s​:​/​/​w​w​w​.​p​a​r​a​l​a​c​o​n​f​i​a​n​z​a​.​o​r​g​/​w​p​-​c​o​n​t​e​n​t​/​u​p​l​o​a​d​s​/​2​0​2​1​/​0​3​/​B​
+o​l​e​t​i​n​-​1​0​3​1​5​-​1​8​-​P​r​o​y​e​c​t​o​-​d​e​-​l​e​y​-​q​u​e​-​c​r​e​a​-​S​i​s​t​e​m​a​-​d​e​-​g​a​r​a​n​t​i​a​
+s​-​d​e​-​l​a​-​n​i​n​e​z​.​p​d​f
+if changes were made. The images or other third party material in this
+article are included in the article’s Creative Commons licence, unless
+indicated otherwise in a credit line to the material. If material is not
+included in the article’s Creative Commons licence and your intended
+use is not permitted by statutory regulation or exceeds the permitted
+use, you will need to obtain permission directly from the copyright
+holder. To view a copy of this licence, visit ​h​t​t​p​:​/​/​c​r​e​a​t​i​v​e​c​o​m​m​o​n​s​.​o​
+r​g​/​l​i​c​e​n​s​e​s​/​b​y​/​4​.​0​/.

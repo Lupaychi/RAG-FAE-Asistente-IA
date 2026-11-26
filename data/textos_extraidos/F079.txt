@@ -1,0 +1,16 @@
+=== FUENTE F079 | CATEGORÍA: CAT-02 | NIVEL: solo_metadatos | IDIOMA: en ===
+TÍTULO: Evaluating trauma-informed training for foster parents – A controlled pilot study of the Resource Parent Curriculum in Sweden
+AUTOR: Angelöw, A., Niwhede, V. & Psouni, E. (2023)
+DOI: 10.1016/j.childyouth.2023.106891
+URL: https://doi.org/10.1016/j.childyouth.2023.106891
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Evaluating trauma-informed training for foster parents – A controlled pilot study of the Resource Parent Curriculum in Sweden
+Autor/Institución: Angelöw, A., Niwhede, V. & Psouni, E. (2023) | País: Suecia
+Sección: Autocuidado y Bienestar (Internacional)
+Objetivo / Aporte: Evaluar psicoeducación informada en trauma para cuidadores.
+Muestra y Metodología: 44 cuidadores; 24 intervención/20 control | Piloto cuasi-experimental controlado
+Hallazgos y Bienestar: Mejoras inmediatas en parentalidad informada en trauma y autoeficacia; efectos disminuyen a 2 meses.
+Burnout / Trauma Secundario: No ETS directo; apunta a autoeficacia/prevención de estrés.
+Recomendaciones Prácticas FAE: Formación con refuerzos periódicos y acompañamiento posterior, no cursos aislados.
+

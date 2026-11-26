@@ -1,0 +1,27 @@
+{
+  "id_fuente": "F046",
+  "categoria_id": "CAT-03",
+  "seccion": "Planificación de la permanencia y adopción desde acogimiento",
+  "titulo": "Pagé, G., Poirier, M.-A., y Chateauneuf, D. (2019). Being a foster-to-adopt parent: Experiences of (un)certainty and their influence on the sense of being the parent. Adoption Quarterly, 22(2), 95–115.",
+  "autores": "Pagé, G., Poirier, M.-A., y Chateauneuf, D",
+  "anio": "2019",
+  "pais": "Internacional",
+  "doi": "10.1080/10926755.2019.1579132",
+  "url_original": "https://scholar.google.com/scholar?q=Being+a+foster-to-adopt+parent%3A+Experiences+of+%28un%29certainty+and+their+influence+on+the+sense+of+being+the+parent",
+  "url_final": "https://doi.org/10.1080/10926755.2019.1579132",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "API_Official_Abstract (Crossref/OpenAlex/EuropePMC)",
+  "licencia_o_condicion": "Paywall (Solo Abstract Público)",
+  "idioma": "en",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 200,
+  "origenes_matriz": [
+    "Matriz_FAE_transiciones_USS(Transiciones)",
+    "Matriz_referencias_virtuales",
+    "Referencias_virtuales_DOCX"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Pagé, G., Poirier, M.-A., y Chateauneuf, D. (2019). Being a foster-to-adopt parent: Experiences of (un)certainty and their influence on the sense of being the parent. Adoption Quarterly, 22(2), 95–115.\nAutor/Institución: Pagé, G., Poirier, M.-A., y Chateauneuf, D (2019) | País: Internacional\nSección: Planificación de la permanencia y adopción desde acogimiento\nObjetivo / Aporte: Incertidumbre de las familias acogedoras que transitan a la adopción (programa Banque mixte, Quebec).\nMuestra y Metodología:  | Documento/estudio según fuente\nHallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.\nBurnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.\nRecomendaciones Prácticas FAE: Incertidumbre de las familias acogedoras que transitan a la adopción (programa Banque mixte, Quebec).",
+  "texto_extraido": "The Mixed-Bank Program (Quebec, Canada) is based on concurrent planning principles. While the primary goal of this placement is reunification of the child with their birth parents, the low probability of this happening calls for simultaneously planning for an alternative solution, such as adoption. As a result, foster-to-adopt families have to deal with the uncertainty of the adoptability of the child and having no legal status nor control over the situation. In a qualitative study focusing on understanding how foster families from the Mixed-Bank Program develop the sense of being the parent of the child they care for, 25 semi-structured interviews with foster parents from 20 different families were conducted. As part of grounded theory methodology, a typology of profiles according to the level of uncertainty was constructed: (1) experience of certainty, (2) experience of momentary uncertainty, and (3) chronic uncertainty. This article presents these profiles and discusses the following challenges: the willingness to settle for permanence without adoption in all profiles, the link between the level of uncertainty and the assiduity of birth parents to supervised visits with the child, and the lack of power and control over the fulfillment of the goal of having or completing a family.",
+  "bibliografia_documento": ""
+}

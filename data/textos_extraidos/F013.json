@@ -1,0 +1,27 @@
+{
+  "id_fuente": "F013",
+  "categoria_id": "CAT-03",
+  "seccion": "Investigación nacional",
+  "titulo": "Salvo Agoglia, I., y LaBrenz, C. (2023). Walking toward adoption: A critical analysis of the PRI program in Chile. Adoption Quarterly, 28(2), 178–199. https://doi.org/10.1080/10926755.2023.2261916",
+  "autores": "Salvo Agoglia, I., y LaBrenz, C",
+  "anio": "2023",
+  "pais": "Chile",
+  "doi": "10.1080/10926755.2023.2261916",
+  "url_original": "https://doi.org/10.1080/10926755.2023.2261916",
+  "url_final": "https://doi.org/10.1080/10926755.2023.2261916",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "API_Official_Abstract (Crossref/OpenAlex/EuropePMC)",
+  "licencia_o_condicion": "Paywall (Solo Abstract Público)",
+  "idioma": "en",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 143,
+  "origenes_matriz": [
+    "Matriz_FAE_transiciones_USS(Transiciones)",
+    "Matriz_referencias_virtuales",
+    "Referencias_virtuales_DOCX"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Salvo Agoglia, I., y LaBrenz, C. (2023). Walking toward adoption: A critical analysis of the PRI program in Chile. Adoption Quarterly, 28(2), 178–199. https://doi.org/10.1080/10926755.2023.2261916\nAutor/Institución: Salvo Agoglia, I., y LaBrenz, C (2023) | País: Chile\nSección: Investigación nacional\nObjetivo / Aporte: Análisis crítico del programa PRI, que acompaña la integración a la familia adoptiva.\nMuestra y Metodología:  | Documento/estudio según fuente\nHallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.\nBurnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.\nRecomendaciones Prácticas FAE: Análisis crítico del programa PRI, que acompaña la integración a la familia adoptiva.",
+  "texto_extraido": "Evidence shows that adoption is primarily a beneficial measure to ensure relational permanency for children who cannot return to their birth family. At the same time, it is one of the most radical experiences a child will ever have, requiring specialized preparation and support. This process is best supported by competent adoption professionals who understand the fundamental issues of adoption, such as loss, gain, identity, and significant relationships, and who promote the child’s agency and participation throughout the process. This paper provides a critical analysis of Chile’s PRI Program, created in 2008 to support and prepare children in residential and foster care for adoption. First, we present critical considerations and topics about the process of preparing children for adoption. Second, we explore PRI’s main objectives, components, and contributions. Finally, we discuss the challenges of this innovative program and present recommendations for its enhancement.",
+  "bibliografia_documento": ""
+}

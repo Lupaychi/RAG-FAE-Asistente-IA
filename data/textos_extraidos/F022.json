@@ -1,0 +1,27 @@
+{
+  "id_fuente": "F022",
+  "categoria_id": "CAT-03",
+  "seccion": "Literatura iberoamericana",
+  "titulo": "Montserrat Boada, C. (2006). Acogimiento en familia extensa: Un estudio desde la perspectiva de los acogedores, de los niños y niñas acogidos y de los profesionales que intervienen. Intervención Psicosocial, 15(2).",
+  "autores": "Montserrat Boada, C",
+  "anio": "2006",
+  "pais": "España",
+  "doi": "10.4321/s1132-05592006000200006",
+  "url_original": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1132-05592006000200006",
+  "url_final": "https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1132-05592006000200006",
+  "tipo_acceso": "REPOSITORIO",
+  "metodo_extraccion": "Solo_Ficha_Matriz_Original",
+  "licencia_o_condicion": "Metadatos Bibliográficos",
+  "idioma": "es",
+  "nivel_contenido": "solo_metadatos",
+  "num_paginas": 0,
+  "num_palabras_texto_extraido": 0,
+  "origenes_matriz": [
+    "Matriz_FAE_transiciones_USS(Transiciones)",
+    "Matriz_referencias_virtuales",
+    "Referencias_virtuales_DOCX"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Montserrat Boada, C. (2006). Acogimiento en familia extensa: Un estudio desde la perspectiva de los acogedores, de los niños y niñas acogidos y de los profesionales que intervienen. Intervención Psicosocial, 15(2).\nAutor/Institución: Montserrat Boada, C (2006) | País: España\nSección: Literatura iberoamericana\nObjetivo / Aporte: Incorpora la perspectiva de los propios niños y niñas en la evaluación del acogimiento.\nMuestra y Metodología:  | Documento/estudio según fuente\nHallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.\nBurnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.\nRecomendaciones Prácticas FAE: Incorpora la perspectiva de los propios niños y niñas en la evaluación del acogimiento.",
+  "texto_extraido": "",
+  "bibliografia_documento": ""
+}

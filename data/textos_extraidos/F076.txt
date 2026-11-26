@@ -1,0 +1,16 @@
+=== FUENTE F076 | CATEGORÍA: CAT-02 | NIVEL: solo_metadatos | IDIOMA: en ===
+TÍTULO: Satisfaction, willingness, and well-being: Examining the perceptions of a statewide sample of public and private foster parents
+AUTOR: Griffiths, A., Holderfield-Gaither, E., Funge, S. P. & Warfel, E. T. (2021)
+DOI: 10.1016/j.childyouth.2020.105886
+URL: https://doi.org/10.1016/j.childyouth.2020.105886
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Satisfaction, willingness, and well-being: Examining the perceptions of a statewide sample of public and private foster parents
+Autor/Institución: Griffiths, A., Holderfield-Gaither, E., Funge, S. P. & Warfel, E. T. (2021) | País: EE.UU.
+Sección: Autocuidado y Bienestar (Internacional)
+Objetivo / Aporte: Examinar satisfacción, disposición y bienestar de padres de acogida públicos/privados.
+Muestra y Metodología: 255 padres/madres de acogida | Encuesta cuantitativa estatal
+Hallazgos y Bienestar: Sentido de logro e impacto personal predicen satisfacción; bienestar es dimensión relevante de retención.
+Burnout / Trauma Secundario: No ETS directo.
+Recomendaciones Prácticas FAE: Monitorear satisfacción/bienestar y fortalecer reconocimiento, logro y soporte institucional.
+

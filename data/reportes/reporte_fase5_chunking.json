@@ -1,0 +1,40 @@
+{
+  "fecha_ejecucion": "2026-11-11T16:36:39.589102",
+  "total_filas_brutas_matrices": 246,
+  "fuentes_unicas_procesadas": 99,
+  "orientaciones_preacogimiento": 10,
+  "deduplicacion": {
+    "nivel_1_por_fuente_eliminados": 144,
+    "nivel_2_sha256_exacto_eliminados": 0,
+    "nivel_3a_minhash_casi_duplicados_eliminados": 0,
+    "pares_casi_duplicados_muestra": []
+  },
+  "total_fragmentos_finales": 925,
+  "distribucion_por_categoria": {
+    "CAT-01": 391,
+    "CAT-02": 187,
+    "CAT-03": 116,
+    "CAT-04": 161,
+    "CAT-05": 70
+  },
+  "distribucion_por_nivel_contenido": {
+    "texto_completo": 842,
+    "solo_metadatos": 17,
+    "resumen_abstract": 66
+  },
+  "distribucion_por_tipo_documento": {
+    "orientacion_preacogimiento": 10,
+    "ficha_bibliografica": 99,
+    "norma": 319,
+    "orientacion_tecnica": 103,
+    "revision": 89,
+    "articulo_empirico": 252,
+    "libro": 1,
+    "guia_practica": 52
+  },
+  "estadisticas_tokens_cl100k": {
+    "min": 144,
+    "promedio": 485.5,
+    "max": 600
+  }
+}

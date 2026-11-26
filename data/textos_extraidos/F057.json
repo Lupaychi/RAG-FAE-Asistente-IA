@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F057",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (España)",
+  "titulo": "Acogimiento familiar en Andalucía",
+  "autores": "Palacios, J. & Jiménez Morago, J. M.",
+  "anio": "2007",
+  "pais": "España",
+  "doi": "",
+  "url_original": "https://www.observatoriodelainfancia.es/oia/esp/documentos_ficha.aspx?id=1602",
+  "url_final": "https://www.observatoriodelainfancia.es/oia/esp/documentos_ficha.aspx?id=1602",
+  "tipo_acceso": "OTRO",
+  "metodo_extraccion": "Ficha_Resumen_OTRO (trafilatura)",
+  "licencia_o_condicion": "Ficha Pública Institucional",
+  "idioma": "es",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 141,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Acogimiento familiar en Andalucía\nAutor/Institución: Palacios, J. & Jiménez Morago, J. M. (2007) | País: España\nSección: Autocuidado y Bienestar (España)\nObjetivo / Aporte: Describir perfiles, procesos y resultados del acogimiento familiar en Andalucía.\nMuestra y Metodología: 218 NNA y familias (según síntesis nacional que cita el estudio) | Estudio regional con entrevistas/evaluaciones\nHallazgos y Bienestar: Alta satisfacción general, pero necesidades de apoyo y diferencias entre familia extensa y ajena.\nBurnout / Trauma Secundario: No mide burnout/ETS.\nRecomendaciones Prácticas FAE: Mejorar formación, información, supervisión y apoyo según modalidad de acogimiento.",
+  "texto_extraido": "Año: 2007\nAutor: Palacios, Jesús\nOtros autores: Morago Jiménez, Jesús M.\nLugar de Edición: Sevilla\nEditorial: Consejería para la Igualdad y Bienestar Social. Junta de Andalucía\nAño de edición: 2007\nTipo: Resúmenes\nPáginas: 34 p.\nÁmbito geográfico: Autonómico\nIdioma: Español\nFuente: Observatorio de la Infancia y Adolescencia de Andalucía (OIA-A)\nFormato: Electrónico\nTemáticas: Bienestar social, protección y prevención, Red familiar\nDescriptores: acogimiento familiar, Comunidad Autónoma de Andalucía\nResumen: En este resumen se presentan los principales datos y conclusiones de la investigación. En primer lugar, se hace una breve presentación de los objetivos, de la muestra y la metodología del estudio. A continuación se exponen los datos referidos a los padres y madres de los acogidos, a los acogedores y acogedoras, y a los chicos y chicas acogidos. Finalmente, se resumen las conclusiones más relevantes a que la investigación ha dado lugar.",
+  "bibliografia_documento": ""
+}

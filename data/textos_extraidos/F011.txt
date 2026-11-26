@@ -1,0 +1,16 @@
+=== FUENTE F011 | CATEGORÍA: CAT-03 | NIVEL: solo_metadatos | IDIOMA: en ===
+TÍTULO: LaBrenz, C. A., Salvo Agoglia, I., y Faulkner, M. (2025). Systemic family engagement to preserve and reunify families: Lessons from the U.S. and Chile. Children and Youth Services Review, 168, 108034. https://doi.org/10.1016/j.childyouth.2024.108034
+AUTOR: LaBrenz, C. A., Salvo Agoglia, I., y Faulkner, M (2025)
+DOI: 10.1016/j.childyouth.2024.108034
+URL: https://doi.org/10.1016/j.childyouth.2024.108034
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: LaBrenz, C. A., Salvo Agoglia, I., y Faulkner, M. (2025). Systemic family engagement to preserve and reunify families: Lessons from the U.S. and Chile. Children and Youth Services Review, 168, 108034. https://doi.org/10.1016/j.childyouth.2024.108034
+Autor/Institución: LaBrenz, C. A., Salvo Agoglia, I., y Faulkner, M (2025) | País: Chile
+Sección: Investigación nacional
+Objetivo / Aporte: Fundamenta el trabajo con familias de origen en los procesos de revinculación.
+Muestra y Metodología:  | Documento/estudio según fuente
+Hallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.
+Burnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.
+Recomendaciones Prácticas FAE: Fundamenta el trabajo con familias de origen en los procesos de revinculación.
+

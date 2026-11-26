@@ -1,0 +1,20 @@
+=== FUENTE F062 | CATEGORÍA: CAT-02 | NIVEL: resumen_abstract | IDIOMA: es ===
+TÍTULO: La experiencia del acogimiento familiar en España: análisis de las vulnerabilidades de un modelo de acogida permanente
+AUTOR: López López, M. & Fernández del Valle, J. (2016)
+DOI: 
+URL: https://grupogifi.es/investigacion/la-experiencia-del-acogimiento-familiar-en-espana-analisis-de-las-vulnerabilidades-de-un-modelo-de-acogida-permanente/
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: La experiencia del acogimiento familiar en España: análisis de las vulnerabilidades de un modelo de acogida permanente
+Autor/Institución: López López, M. & Fernández del Valle, J. (2016) | País: España
+Sección: Autocuidado y Bienestar (España)
+Objetivo / Aporte: Examinar motivación, estrés, recompensas, satisfacción y necesidades de familias acogedoras.
+Muestra y Metodología: 200 familias acogedoras (ajenas y extensas) | Entrevista semiestructurada; análisis descriptivo
+Hallazgos y Bienestar: Fuentes problemáticas: compensación, información inicial, contacto con familia de origen y sensibilidad profesional.
+Burnout / Trauma Secundario: Aborda fuentes de estrés, no ETS/burnout clínico.
+Recomendaciones Prácticas FAE: Mejorar información, sensibilidad profesional, apoyo económico y gestión del contacto con familia de origen.
+
+--- CONTENIDO EXTRAÍDO (RESUMEN_ABSTRACT) ---
+Antecedentes: la voz de las familias acogedoras es una herramienta valiosa para el desarrollo y mejora de los servicios de acogida. Evaluar periódicamente la satisfacción de los acogedores puede facilitar la identificación de riesgos en la acogida. Método: este artículo informa sobre la experiencia de 200 familias de acogida españolas (ajenas y extensas) en relación a su motivación para convertirse en acogedores, fuentes de estrés y recompensas, satisfacción con los servicios y necesidades. Se empleó una entrevista semiestructurada. El carácter de este estudio es fundamentalmente descriptivo, de modo que se han empleado análisis de frecuencias para cada grupo de variables. Resultados: los acogedores demostraron un alto grado de satisfacción con los programas de acogida. Las áreas más problemáticas fueron la compensación financiera, la información inicial proporcionada sobre el niño acogido, el contacto con la familia de origen y la sensibilidad de los profesionales. Conclusiones: se revelan diferencias con respecto a la literatura internacional relacionadas con las particularidades de los servicios de acogida españoles. Los resultados pueden ser de gran utilidad para la implementación de cambios en políticas que podrían contribuir a elevar los niveles de satisfacción de los acogedores y a aumentar la eficacia de los programas de acogida.
+Palabras clave: acogimiento familiar, satisfacción de los usuarios, motivación para acoger, evaluación de necesidades.
+Autor de correspondencia: m.lopez.lopez@rug.nl

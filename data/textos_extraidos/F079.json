@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F079",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Internacional)",
+  "titulo": "Evaluating trauma-informed training for foster parents – A controlled pilot study of the Resource Parent Curriculum in Sweden",
+  "autores": "Angelöw, A., Niwhede, V. & Psouni, E.",
+  "anio": "2023",
+  "pais": "Suecia",
+  "doi": "10.1016/j.childyouth.2023.106891",
+  "url_original": "https://doi.org/10.1016/j.childyouth.2023.106891",
+  "url_final": "https://doi.org/10.1016/j.childyouth.2023.106891",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "Solo_Ficha_Matriz_Original",
+  "licencia_o_condicion": "Metadatos Bibliográficos",
+  "idioma": "en",
+  "nivel_contenido": "solo_metadatos",
+  "num_paginas": 0,
+  "num_palabras_texto_extraido": 0,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Evaluating trauma-informed training for foster parents – A controlled pilot study of the Resource Parent Curriculum in Sweden\nAutor/Institución: Angelöw, A., Niwhede, V. & Psouni, E. (2023) | País: Suecia\nSección: Autocuidado y Bienestar (Internacional)\nObjetivo / Aporte: Evaluar psicoeducación informada en trauma para cuidadores.\nMuestra y Metodología: 44 cuidadores; 24 intervención/20 control | Piloto cuasi-experimental controlado\nHallazgos y Bienestar: Mejoras inmediatas en parentalidad informada en trauma y autoeficacia; efectos disminuyen a 2 meses.\nBurnout / Trauma Secundario: No ETS directo; apunta a autoeficacia/prevención de estrés.\nRecomendaciones Prácticas FAE: Formación con refuerzos periódicos y acompañamiento posterior, no cursos aislados.",
+  "texto_extraido": "",
+  "bibliografia_documento": ""
+}

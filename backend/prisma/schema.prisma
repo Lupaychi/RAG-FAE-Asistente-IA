@@ -1,0 +1,363 @@
+// Prisma Schema — Asistente RAG FAE Chile (PostgreSQL 17 + pgvector)
+// Alineado con spec.md §6 y PRI-01 (sin columnas para nombre, RUT, fecha de nacimiento ni ubicación del NNA)
+
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["postgresqlExtensions"]
+}
+
+datasource db {
+  provider   = "postgresql"
+  url        = env("DATABASE_URL")
+  extensions = [vector, pgcrypto]
+}
+
+model Dupla {
+  id               String            @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  nombrePrograma   String            @map("nombre_programa") @db.VarChar(200)
+  region           String            @db.VarChar(100)
+  telefonoWhatsapp String            @map("telefono_whatsapp") @db.VarChar(40)
+  correoContacto   String            @map("correo_contacto") @db.VarChar(180)
+  horarioAtencion  String            @map("horario_atencion") @db.VarChar(200)
+  activa           Boolean           @default(true)
+  creadoEn         DateTime          @default(now()) @map("creado_en") @db.Timestamptz
+  actualizadoEn    DateTime          @updatedAt @map("actualizado_en") @db.Timestamptz
+  cuentas          Cuenta[]
+  integrantes      IntegranteDupla[]
+  invitaciones     Invitacion[]
+
+  @@map("duplas")
+}
+
+model Cuenta {
+  id                String                   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  correo            String                   @unique @db.VarChar(255)
+  passwordHash      String                   @map("password_hash")
+  rol               String                   @db.VarChar(20) // familia | dupla | curador | admin_tecnico
+  duplaId           String?                  @map("dupla_id") @db.Uuid
+  correoVerificado  Boolean                  @default(false) @map("correo_verificado")
+  mfaSecretoCifrado String?                  @map("mfa_secreto_cifrado")
+  mfaHabilitado     Boolean                  @default(false) @map("mfa_habilitado")
+  intentosFallidos  Int                      @default(0) @map("intentos_fallidos") @db.SmallInt
+  bloqueadaHasta    DateTime?                @map("bloqueada_hasta") @db.Timestamptz
+  activa            Boolean                  @default(true)
+  ultimoAccesoEn    DateTime?                @map("ultimo_acceso_en") @db.Timestamptz
+  creadoEn          DateTime                 @default(now()) @map("creado_en") @db.Timestamptz
+  dupla             Dupla?                   @relation(fields: [duplaId], references: [id], onDelete: SetNull)
+  integrante        IntegranteDupla?
+  perfilEtapa       PerfilEtapa?
+  conversaciones    Conversacion[]
+  consentimientos   AceptacionConsentimiento[]
+  sesiones          Sesion[]
+  tokensRecuperacion TokenRecuperacion[]
+
+  @@map("cuentas")
+}
+
+model Sesion {
+  id                 String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  cuentaId           String    @map("cuenta_id") @db.Uuid
+  tokenHash          String    @unique @map("token_hash") @db.VarChar(128)
+  csrfTokenHash      String    @map("csrf_token_hash") @db.VarChar(128)
+  rol                String    @db.VarChar(20)
+  mfaVerificado      Boolean   @default(false) @map("mfa_verificado")
+  ultimaActividadEn  DateTime  @default(now()) @map("ultima_actividad_en") @db.Timestamptz
+  expiraEn           DateTime  @map("expira_en") @db.Timestamptz
+  revocadaEn         DateTime? @map("revocada_en") @db.Timestamptz
+  creadoEn           DateTime  @default(now()) @map("creado_en") @db.Timestamptz
+  cuenta             Cuenta    @relation(fields: [cuentaId], references: [id], onDelete: Cascade)
+
+  @@index([cuentaId])
+  @@index([expiraEn])
+  @@map("sesiones")
+}
+
+model TokenRecuperacion {
+  id         String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  cuentaId   String    @map("cuenta_id") @db.Uuid
+  tokenHash  String    @unique @map("token_hash") @db.VarChar(128)
+  expiraEn   DateTime  @map("expira_en") @db.Timestamptz
+  usadoEn    DateTime? @map("usado_en") @db.Timestamptz
+  creadoEn   DateTime  @default(now()) @map("creado_en") @db.Timestamptz
+  cuenta     Cuenta    @relation(fields: [cuentaId], references: [id], onDelete: Cascade)
+
+  @@index([expiraEn])
+  @@map("tokens_recuperacion")
+}
+
+model IntegranteDupla {
+  id            String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  duplaId       String   @map("dupla_id") @db.Uuid
+  cuentaId      String   @unique @map("cuenta_id") @db.Uuid
+  nombreVisible String   @map("nombre_visible") @db.VarChar(150)
+  profesion     String   @db.VarChar(80)
+  activo        Boolean  @default(true)
+  creadoEn      DateTime @default(now()) @map("creado_en") @db.Timestamptz
+  dupla         Dupla    @relation(fields: [duplaId], references: [id], onDelete: Cascade)
+  cuenta        Cuenta   @relation(fields: [cuentaId], references: [id], onDelete: Cascade)
+
+  @@map("integrantes_dupla")
+}
+
+model Invitacion {
+  id                 String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  duplaId            String    @map("dupla_id") @db.Uuid
+  emitidaPorCuentaId String    @map("emitida_por_cuenta_id") @db.Uuid
+  tokenHash          String    @unique @map("token_hash") @db.VarChar(128)
+  etiquetaInterna    String?   @map("etiqueta_interna") @db.VarChar(120)
+  expiraEn           DateTime  @map("expira_en") @db.Timestamptz
+  usadaEn            DateTime? @map("usada_en") @db.Timestamptz
+  revocadaEn         DateTime? @map("revocada_en") @db.Timestamptz
+  creadoEn           DateTime  @default(now()) @map("creado_en") @db.Timestamptz
+  dupla              Dupla     @relation(fields: [duplaId], references: [id], onDelete: Cascade)
+
+  @@map("invitaciones")
+}
+
+model ConsentimientoVersionado {
+  version            String                     @id @db.VarChar(20)
+  titulo             String                     @db.VarChar(200)
+  textoLenguajeSimple String                    @map("texto_lenguaje_simple")
+  vigente            Boolean                    @default(true)
+  publicadoEn        DateTime                   @default(now()) @map("publicado_en") @db.Timestamptz
+  aceptaciones       AceptacionConsentimiento[]
+
+  @@map("consentimientos_versionados")
+}
+
+model AceptacionConsentimiento {
+  id                    String                   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  cuentaId              String                   @map("cuenta_id") @db.Uuid
+  versionConsentimiento String                   @map("version_consentimiento") @db.VarChar(20)
+  aceptadoEn            DateTime                 @default(now()) @map("aceptado_en") @db.Timestamptz
+  cuenta                Cuenta                   @relation(fields: [cuentaId], references: [id], onDelete: Cascade)
+  consentimiento        ConsentimientoVersionado @relation(fields: [versionConsentimiento], references: [version])
+
+  @@unique([cuentaId, versionConsentimiento])
+  @@map("aceptaciones_consentimiento")
+}
+
+// PRI-01 & PRI-02: Solo tramo de edad, tipo de acogimiento y mes/año de inicio
+model PerfilEtapa {
+  cuentaId        String   @id @map("cuenta_id") @db.Uuid
+  tramoEdadNna    String?  @map("tramo_edad_nna") @db.VarChar(10) // 0-2 | 3-5 | 6-11 | 12-17
+  tipoAcogimiento String?  @map("tipo_acogimiento") @db.VarChar(20) // externa | extensa
+  mesInicio       Int?     @map("mes_inicio") @db.SmallInt
+  anioInicio      Int?     @map("anio_inicio") @db.SmallInt
+  egresado        Boolean  @default(false)
+  actualizadoEn   DateTime @updatedAt @map("actualizado_en") @db.Timestamptz
+  cuenta          Cuenta   @relation(fields: [cuentaId], references: [id], onDelete: Cascade)
+
+  @@map("perfiles_etapa")
+}
+
+model Conversacion {
+  id               String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  cuentaId         String    @map("cuenta_id") @db.Uuid
+  tituloResumido   String?   @map("titulo_resumido") @db.VarChar(160)
+  cifradoEnReposo  Boolean   @default(true) @map("cifrado_en_reposo")
+  nivelMaxSemaforo String    @default("verde") @map("nivel_max_semaforo") @db.VarChar(10)
+  creadoEn         DateTime  @default(now()) @map("creado_en") @db.Timestamptz
+  actualizadoEn    DateTime  @updatedAt @map("actualizado_en") @db.Timestamptz
+  expiraEn         DateTime  @map("expira_en") @db.Timestamptz
+  cuenta           Cuenta    @relation(fields: [cuentaId], references: [id], onDelete: Cascade)
+  mensajes         Mensaje[]
+
+  @@index([cuentaId])
+  @@index([expiraEn])
+  @@map("conversaciones")
+}
+
+model Mensaje {
+  id             String       @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  conversacionId String       @map("conversacion_id") @db.Uuid
+  rolMensaje     String       @map("rol_mensaje") @db.VarChar(15)
+  contenido      String       // Almacenado cifrado en reposo (AES-256-GCM) cuando cifradoEnReposo = true (PRI-10)
+  formatoVisual  String       @default("texto") @map("formato_visual") @db.VarChar(20)
+  nivelSemaforo  String       @map("nivel_semaforo") @db.VarChar(10)
+  citasJson      Json         @default("[]") @map("citas_json")
+  calificacion   String?      @db.VarChar(12) // util | no_util
+  creadoEn       DateTime     @default(now()) @map("creado_en") @db.Timestamptz
+  conversacion   Conversacion @relation(fields: [conversacionId], references: [id], onDelete: Cascade)
+
+  @@index([conversacionId])
+  @@map("mensajes")
+}
+
+// Canales oficiales de derivación — nunca vectorizados ni generados por LLM (COR-10, HU-39, HU-57)
+model CanalDerivacion {
+  id                 String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  codigo             String   @unique @db.VarChar(80)
+  nombre             String   @db.VarChar(180)
+  telefono           String?  @db.VarChar(40)
+  enlaceWeb          String?  @map("enlace_web")
+  alcance            String   @default("nacional") @db.VarChar(20) // nacional | regional
+  region             String?  @db.VarChar(100)
+  tipoCanal          String   @default("emergencia") @map("tipo_canal") @db.VarChar(30)
+  descripcionSimple  String   @map("descripcion_simple")
+  horario            String   @db.VarChar(120)
+  gratuito           Boolean  @default(true)
+  nivelesSemaforo    String[] @default([]) @map("niveles_semaforo")
+  usoRecomendado     String?  @map("uso_recomendado")
+  estadoVerificacion String   @default("por_validar") @map("estado_verificacion") @db.VarChar(35) // verificada_fuente_oficial | fuente_secundaria | por_validar
+  fuenteVerificacion String?  @map("fuente_verificacion")
+  notaVerificacion   String?  @map("nota_verificacion")
+  ordenPrioridad     Int      @default(100) @map("orden_prioridad") @db.SmallInt
+  activo             Boolean  @default(true)
+  actualizadoEn      DateTime @updatedAt @map("actualizado_en") @db.Timestamptz
+
+  @@index([estadoVerificacion, activo])
+  @@map("canales_derivacion")
+}
+
+// Guiones fijos de contención en emergencia — nunca generados por LLM (HU-57, RNF-02)
+model GuionContencion {
+  codigo        String   @id @db.VarChar(60) // general_rojo | riesgo_vital | posible_delito_contra_nna | ideas_de_hacerse_dano
+  titulo        String   @db.VarChar(200)
+  texto         String
+  pasosJson     Json     @map("pasos_json")
+  canalesIds    String[] @default([]) @map("canales_ids")
+  validadoPor   String?  @map("validado_por") @db.VarChar(150)
+  activo        Boolean  @default(true)
+  actualizadoEn DateTime @updatedAt @map("actualizado_en") @db.Timestamptz
+
+  @@map("guiones_contencion")
+}
+
+// Catálogo de tipos de establecimiento (HU-55, PRI-13)
+model TipoEstablecimiento {
+  id                  String            @id @db.VarChar(40)
+  nombre              String            @db.VarChar(160)
+  nivelesSemaforo     String[]          @default([]) @map("niveles_semaforo")
+  atiendeUrgenciaVital Boolean          @default(false) @map("atiende_urgencia_vital")
+  nota                String?
+  establecimientos    Establecimiento[]
+
+  @@map("tipos_establecimiento")
+}
+
+// Establecimientos públicos oficiales (MINSAL, Carabineros, PDI, OPD, FAE) — sin coordenadas del usuario (PRI-13)
+model Establecimiento {
+  id                 String              @id @db.VarChar(80)
+  tipoId             String              @map("tipo_id") @db.VarChar(40)
+  nombre             String              @db.VarChar(220)
+  direccion          String              @db.VarChar(255)
+  comuna             String              @db.VarChar(120)
+  region             String              @db.VarChar(120)
+  latitud            Float
+  longitud           Float
+  telefono           String?             @db.VarChar(40)
+  horario            String              @db.VarChar(160)
+  atiendeUrgencia    Boolean             @default(false) @map("atiende_urgencia")
+  fuente             String
+  fechaActualizacion DateTime            @map("fecha_actualizacion") @db.Date
+  verificadoPor      String?             @map("verificado_por") @db.VarChar(150)
+  activo             Boolean             @default(true)
+  actualizadoEn      DateTime            @updatedAt @map("actualizado_en") @db.Timestamptz
+  tipo               TipoEstablecimiento @relation(fields: [tipoId], references: [id])
+
+  @@index([region, tipoId])
+  @@map("establecimientos")
+}
+
+model Documento {
+  idFuente          String          @id @map("id_fuente") @db.VarChar(50)
+  titulo            String
+  autores           String
+  anio              Int             @db.SmallInt
+  pais              String          @default("Chile") @db.VarChar(80)
+  tipoFuente        String          @map("tipo_fuente") @db.VarChar(50)
+  categoriaId       String          @map("categoria_id") @db.VarChar(10)
+  nivelPrioridad    Int             @map("nivel_prioridad") @db.SmallInt
+  vigencia          String          @default("vigente") @db.VarChar(15)
+  notaVigencia      String?         @map("nota_vigencia")
+  enlaceVerificable String          @map("enlace_verificable")
+  licencia          String          @db.VarChar(160)
+  hashArchivoSha256 String          @map("hash_archivo_sha256") @db.VarChar(64)
+  idioma            String          @default("es") @db.VarChar(10)
+  nivelContenido    String          @map("nivel_contenido") @db.VarChar(25)
+  activo            Boolean         @default(true)
+  fechaIngesta      DateTime        @default(now()) @map("fecha_ingesta") @db.Timestamptz
+  vectores          VectorRagFae[]
+
+  @@map("documentos")
+}
+
+// Tabla vectorial principal compatible con pgvector
+model VectorRagFae {
+  id           Int                          @id @default(autoincrement())
+  chunkId      String                       @unique @map("chunk_id") @db.VarChar(50)
+  idFuente     String?                      @map("id_fuente") @db.VarChar(50)
+  categoriaId  String                       @map("categoria_id") @db.VarChar(10)
+  seccion      String?                      @db.VarChar(255)
+  fuente       String?                      @db.VarChar(255)
+  pageContent  String                       @map("page_content")
+  metadataJson Json?                        @map("metadata_json")
+  embedding    Unsupported("vector(1536)")?
+  documento    Documento?                   @relation(fields: [idFuente], references: [idFuente], onDelete: Cascade)
+
+  @@index([categoriaId])
+  @@map("vectores_rag_fae")
+}
+
+// Métricas anónimas sin FK a cuentas/conversaciones (PRI-06, PRI-07, PRI-09)
+model MetricaAnonima {
+  id                 BigInt   @id @default(autoincrement())
+  fecha              DateTime @default(now()) @db.Date
+  categoriaId        String?  @map("categoria_id") @db.VarChar(10)
+  tramoEdadNna       String?  @map("tramo_edad_nna") @db.VarChar(10)
+  nivelSemaforo      String   @map("nivel_semaforo") @db.VarChar(10)
+  sinEvidencia       Boolean  @default(false) @map("sin_evidencia")
+  consultaAnonimizada String? @map("consulta_anonimizada")
+  util               Boolean?
+  latenciaTotalMs    Int?     @map("latencia_total_ms")
+  creadoEn           DateTime @default(now()) @map("creado_en") @db.Timestamptz
+
+  @@index([fecha, categoriaId])
+  @@map("metricas_anonimas")
+}
+
+// Palabras clave anonimizadas y agregadas — nunca rojo, sin texto completo ni cuenta (HU-60, HU-61, PRI-06, PRI-07)
+model PalabraClaveAgregada {
+  id                 BigInt   @id @default(autoincrement())
+  termino            String   @db.VarChar(80)
+  categoriaId        String   @default("SIN_CAT") @map("categoria_id") @db.VarChar(12)
+  tramoEdadNna       String   @default("no_definido") @map("tramo_edad_nna") @db.VarChar(15)
+  semanaIso          String   @map("semana_iso") @db.VarChar(10) // ej. 2026-W48
+  nivelSemaforo      String   @map("nivel_semaforo") @db.VarChar(10) // solo verde | amarillo (jamás rojo)
+  conteo             Int      @default(1)
+  conteoSinEvidencia Int      @default(0) @map("conteo_sin_evidencia")
+  actualizadoEn      DateTime @updatedAt @map("actualizado_en") @db.Timestamptz
+
+  @@unique([termino, categoriaId, tramoEdadNna, semanaIso, nivelSemaforo])
+  @@index([semanaIso, categoriaId])
+  @@index([termino])
+  @@map("palabras_clave_agregadas")
+}
+
+// Parámetros configurables sin desplegar código (HU-48, RNF-16, HU-55)
+model ParametroSistema {
+  clave         String   @id @db.VarChar(80)
+  valor         String
+  descripcion   String?
+  actualizadoPor String? @map("actualizado_por") @db.VarChar(150)
+  actualizadoEn DateTime @updatedAt @map("actualizado_en") @db.Timestamptz
+
+  @@map("parametros_sistema")
+}
+
+// Auditoría inmutable de acciones administrativas — jamás almacena texto de chat (HU-47, RNF-18)
+model AuditoriaInmutable {
+  id           BigInt   @id @default(autoincrement())
+  actorCuentaId String? @map("actor_cuenta_id") @db.Uuid
+  actorRol     String   @map("actor_rol") @db.VarChar(25)
+  accion       String   @db.VarChar(120)
+  recurso      String   @db.VarChar(120)
+  resultado    String   @db.VarChar(30) // ok | denegado | error
+  detalleJson  Json     @default("{}") @map("detalle_json")
+  creadoEn     DateTime @default(now()) @map("creado_en") @db.Timestamptz
+
+  @@index([creadoEn])
+  @@index([actorRol, accion])
+  @@map("auditoria_inmutable")
+}

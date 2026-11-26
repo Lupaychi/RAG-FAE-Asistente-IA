@@ -1,0 +1,635 @@
+{
+  "motor_vectorial": "Pinecone Integrated Embedding (Document Index)",
+  "modelo_embedding": "text-embedding-3-small (OpenAI Hosted by Pinecone)",
+  "dimensiones": 1536,
+  "metrica": "cosine",
+  "index_name": "text-embedding-3-small",
+  "namespace": "fae-chile",
+  "total_fragmentos_indexados": 925,
+  "estadisticas_similitud_top1_en_15_consultas": {
+    "min_top1": 0.4628,
+    "media_top1": 0.6706,
+    "max_top1": 0.8282,
+    "std_top1": 0.0894,
+    "referencia_fake_embeddings_anterior": {
+      "media": 0.0002,
+      "std_teorica_1_sqrt_1536": 0.0255
+    },
+    "es_embedding_real_verificado": true
+  },
+  "prueba_discriminacion_parafrasis": {
+    "query_prueba": "¿Qué hacer frente a una pataleta o desborde emocional intenso de un niño pequeño en acogimiento?",
+    "top1_similitud_crianza_practica_CAT04": 0.6666,
+    "top1_similitud_norma_legal": 0.5303,
+    "diferencia_discriminativa": 0.1363
+  },
+  "consultas_prueba_15": [
+    {
+      "id": "Q01",
+      "query": "¿Qué hacer frente a una pataleta o desborde emocional intenso de un niño pequeño en acogimiento?",
+      "categoria_esperada": "CAT-04",
+      "top_3": [
+        {
+          "rank": 1,
+          "chunk_id": "EXT-02_s003_c003",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.6666,
+          "fuente": "Chile Crece Contigo - Ministerio de Desarrollo Social y Familia (2022). Guía práctica: Manejo respetuoso de las pataletas, comprensión del desarrollo emocional y co-regulación adulta",
+          "pagina_o_articulo": "p. 1",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.crececontigo.gob.cl/tema/manejo-respetuoso-de-las-pataletas/",
+          "preview": "Contexto: Guía práctica: Manejo respetuoso de las pataletas, comprensión del desarrollo emocional y co-regulación adulta (Chile Crece Contigo - Ministerio de Desarrollo Social y Fami, 2022) | Crianza práctica: Regulación emocional y prevención de rabietas (p. ..."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "EXT-01_s002_c002",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.655,
+          "fuente": "Chile Crece Contigo - Ministerio de Desarrollo Social y Familia (2021). Cartilla de Crianza Respetuosa: Manejo respetuoso de las pataletas (10 recomendaciones prácticas de co-regulación y acompañamiento sin castigo)",
+          "pagina_o_articulo": "p. 2",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.crececontigo.gob.cl/wp-content/uploads/2022/04/10-Pataletas_2021.pdf",
+          "preview": "Contexto: Cartilla de Crianza Respetuosa: Manejo respetuoso de las pataletas (10 recomendaciones prácticas de co-regulación y acompañamiento sin casti (Chile Crece Contigo - Ministerio de Desarrollo Social y Fami, 2021) | Crianza práctica: Manejo respetuoso de..."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "EXT-01_s003_c003",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.6409,
+          "fuente": "Chile Crece Contigo - Ministerio de Desarrollo Social y Familia (2021). Cartilla de Crianza Respetuosa: Manejo respetuoso de las pataletas (10 recomendaciones prácticas de co-regulación y acompañamiento sin castigo)",
+          "pagina_o_articulo": "p. 2",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.crececontigo.gob.cl/wp-content/uploads/2022/04/10-Pataletas_2021.pdf",
+          "preview": "Contexto: Cartilla de Crianza Respetuosa: Manejo respetuoso de las pataletas (10 recomendaciones prácticas de co-regulación y acompañamiento sin casti (Chile Crece Contigo - Ministerio de Desarrollo Social y Fami, 2021) | Crianza práctica: Manejo respetuoso de..."
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "query": "¿Cómo manejar una crisis emocional o conducta desafiante en un adolescente acogido sin usar castigos?",
+      "categoria_esperada": "CAT-04",
+      "top_3": [
+        {
+          "rank": 1,
+          "chunk_id": "EXT-03_s017_c017",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.6067,
+          "fuente": "UNICEF Chile (2020). ¿Te suena familiar? Guía para la familia: comunicación efectiva, historia familiar, resolución de conflictos sin violencia y crianza en niñez y adolescencia",
+          "pagina_o_articulo": "p. 46",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.unicef.org/chile/media/4761/file/Te%20suena%20familiar.pdf",
+          "preview": "Contexto: ¿Te suena familiar? Guía para la familia: comunicación efectiva, historia familiar, resolución de conflictos sin violencia y crianza en niñe (UNICEF Chile, 2020) | Crianza práctica: Comunicación sobre historia familiar, límites y adolescentes (p. 46)..."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "EXT-03_s018_c018",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.6002,
+          "fuente": "UNICEF Chile (2020). ¿Te suena familiar? Guía para la familia: comunicación efectiva, historia familiar, resolución de conflictos sin violencia y crianza en niñez y adolescencia",
+          "pagina_o_articulo": "p. 47",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.unicef.org/chile/media/4761/file/Te%20suena%20familiar.pdf",
+          "preview": "Contexto: ¿Te suena familiar? Guía para la familia: comunicación efectiva, historia familiar, resolución de conflictos sin violencia y crianza en niñe (UNICEF Chile, 2020) | Crianza práctica: Comunicación sobre historia familiar, límites y adolescentes (p. 47)..."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "EXT-05_s009_c009",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.587,
+          "fuente": "Child Welfare Information Gateway (U.S. Department of Health and Human Services) (2020). Parenting a Child Who Has Experienced Trauma: Practical Guide for Foster and Adoptive Parents (Trauma triggers, challenging behaviors, emotional regulation, and ",
+          "pagina_o_articulo": "p. 8",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://artifacts.childwelfare.gov/public/documents/parenting-child-whos-experienced-trauma.pdf",
+          "preview": "Contexto: Parenting a Child Who Has Experienced Trauma: Practical Guide for Foster and Adoptive Parents (Trauma triggers, challenging behaviors, emoti (Child Welfare Information Gateway (U.S. Department of Health, 2020) | Crianza informada en trauma, apego y a..."
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "query": "¿Cómo preparar gradualmente a un niño o niña para la despedida y transición hacia una familia adoptiva?",
+      "categoria_esperada": "CAT-03",
+      "top_3": [
+        {
+          "rank": 1,
+          "chunk_id": "EXT-06_s006_c006",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.7281,
+          "fuente": "Servicio Nacional de Protección Especializada a la Niñez y Adolescencia (Mejor Niñez) (2024). Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Familiar (Resolución ",
+          "pagina_o_articulo": "p. 9",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://servicioproteccion.gob.cl/601/articles-4963_archivo_01.pdf?ts=1786722117",
+          "preview": "Contexto: Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Famil (Servicio Nacional de Protección Especializada a la Niñez y A, 2024) | Intervención con Niños y niñas Institu..."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "EXT-06_s015_c015",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.7145,
+          "fuente": "Servicio Nacional de Protección Especializada a la Niñez y Adolescencia (Mejor Niñez) (2024). Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Familiar (Resolución ",
+          "pagina_o_articulo": "p. 18",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://servicioproteccion.gob.cl/601/articles-4963_archivo_01.pdf?ts=1786722117",
+          "preview": "Contexto: Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Famil (Servicio Nacional de Protección Especializada a la Niñez y A, 2024) | apego, regulación emocional, desarroll..."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "EXT-06_s009_c009",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.6979,
+          "fuente": "Servicio Nacional de Protección Especializada a la Niñez y Adolescencia (Mejor Niñez) (2024). Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Familiar (Resolución ",
+          "pagina_o_articulo": "p. 13",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://servicioproteccion.gob.cl/601/articles-4963_archivo_01.pdf?ts=1786722117",
+          "preview": "Contexto: Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Famil (Servicio Nacional de Protección Especializada a la Niñez y A, 2024) | Intervención con Niños y niñas Institu..."
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "query": "¿Cómo fortalecer el apego seguro y la confianza en niños que han sufrido trauma o negligencia temprana?",
+      "categoria_esperada": "CAT-04",
+      "top_3": [
+        {
+          "rank": 1,
+          "chunk_id": "F005_s003_c003",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.6685,
+          "fuente": "Servicio Nacional de Menores (2021). Servicio Nacional de Menores. (2021). Orientaciones técnicas programa de familia de acogida especializada (FAE PRO). SENAME.",
+          "pagina_o_articulo": "p. 7",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.sename.cl/web/wp-content/uploads/2021/04/OT-FAE-PRO-2021.pdf",
+          "preview": "Contexto: Servicio Nacional de Menores. (2021). Orientaciones técnicas programa de familia de acogida especializada (FAE PRO). SENAME. (Servicio Nacional de Menores, 2021) | 2.2 Apego, mentalización y regulación emocional. (p. 7) | CAT-04\n\nRomeo (2019) diseña ..."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "EXT-05_s009_c009",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.6567,
+          "fuente": "Child Welfare Information Gateway (U.S. Department of Health and Human Services) (2020). Parenting a Child Who Has Experienced Trauma: Practical Guide for Foster and Adoptive Parents (Trauma triggers, challenging behaviors, emotional regulation, and ",
+          "pagina_o_articulo": "p. 8",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://artifacts.childwelfare.gov/public/documents/parenting-child-whos-experienced-trauma.pdf",
+          "preview": "Contexto: Parenting a Child Who Has Experienced Trauma: Practical Guide for Foster and Adoptive Parents (Trauma triggers, challenging behaviors, emoti (Child Welfare Information Gateway (U.S. Department of Health, 2020) | Crianza informada en trauma, apego y a..."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "F049_s003_c003",
+          "categoria_id": "CAT-02",
+          "similitud_coseno": 0.6441,
+          "fuente": "Zavala Rubilar, M. I. (2015). Acogimiento familiar en Chile: perfiles familiares y ajuste de los niños y niñas acogidos",
+          "pagina_o_articulo": "p. 112",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://idus.us.es/server/api/core/bitstreams/a8c44d6c-3adf-4e3f-ab80-baf1ba64ac12/content",
+          "preview": "Contexto: Acogimiento familiar en Chile: perfiles familiares y ajuste de los niños y niñas acogidos (Zavala Rubilar, M. I., 2015) | intervención con carácter ambulatorio que realizan su labor de protección integral a la (p. 112) | CAT-02\n\n(2003) se utilizó la ..."
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "query": "¿Cómo hablar con el niño sobre su historia de vida y explicarle por qué está en una familia de acogida?",
+      "categoria_esperada": "CAT-04",
+      "top_3": [
+        {
+          "rank": 1,
+          "chunk_id": "F023_s006_c006",
+          "categoria_id": "CAT-03",
+          "similitud_coseno": 0.6319,
+          "fuente": "Palacios, J (2016). Palacios, J. (2016). La importancia de las transiciones en acogimiento familiar [Documento de conferencia]. Cruz Roja Española; Universidad de Sevilla.",
+          "pagina_o_articulo": "p. 4",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.escueladefamiliasadoptivas.es/wp-content/uploads/2018/07/La-importancia-transiciones-acogimiento-familiar.pdf",
+          "preview": "Contexto: Palacios, J. (2016). La importancia de las transiciones en acogimiento familiar [Documento de conferencia]. Cruz Roja Española; Universidad  (Palacios, J, 2016) | Literatura iberoamericana (p. 4) | CAT-03\n\nA los acogedores les será mucho más fácil es..."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "EXT-03_s006_c006",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.6245,
+          "fuente": "UNICEF Chile (2020). ¿Te suena familiar? Guía para la familia: comunicación efectiva, historia familiar, resolución de conflictos sin violencia y crianza en niñez y adolescencia",
+          "pagina_o_articulo": "p. 17",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.unicef.org/chile/media/4761/file/Te%20suena%20familiar.pdf",
+          "preview": "Contexto: ¿Te suena familiar? Guía para la familia: comunicación efectiva, historia familiar, resolución de conflictos sin violencia y crianza en niñe (UNICEF Chile, 2020) | Crianza práctica: Comunicación sobre historia familiar, límites y adolescentes (p. 17)..."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "F023_s005_c005",
+          "categoria_id": "CAT-03",
+          "similitud_coseno": 0.6149,
+          "fuente": "Palacios, J (2016). Palacios, J. (2016). La importancia de las transiciones en acogimiento familiar [Documento de conferencia]. Cruz Roja Española; Universidad de Sevilla.",
+          "pagina_o_articulo": "p. 3",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.escueladefamiliasadoptivas.es/wp-content/uploads/2018/07/La-importancia-transiciones-acogimiento-familiar.pdf",
+          "preview": "Contexto: Palacios, J. (2016). La importancia de las transiciones en acogimiento familiar [Documento de conferencia]. Cruz Roja Española; Universidad  (Palacios, J, 2016) | Literatura iberoamericana (p. 3) | CAT-03\n\nExisten algunos materiales que pueden ser de..."
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "query": "¿Qué recomendaciones existen para acompañar las visitas y el contacto con la familia de origen?",
+      "categoria_esperada": "CAT-04",
+      "top_3": [
+        {
+          "rank": 1,
+          "chunk_id": "F023_s007_c007",
+          "categoria_id": "CAT-03",
+          "similitud_coseno": 0.5767,
+          "fuente": "Palacios, J (2016). Palacios, J. (2016). La importancia de las transiciones en acogimiento familiar [Documento de conferencia]. Cruz Roja Española; Universidad de Sevilla.",
+          "pagina_o_articulo": "p. 4",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.escueladefamiliasadoptivas.es/wp-content/uploads/2018/07/La-importancia-transiciones-acogimiento-familiar.pdf",
+          "preview": "Contexto: Palacios, J. (2016). La importancia de las transiciones en acogimiento familiar [Documento de conferencia]. Cruz Roja Española; Universidad  (Palacios, J, 2016) | Literatura iberoamericana (p. 4) | CAT-03\n\n[Página 4]\nrechazo a los cuidados y atencion..."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "F005_s012_c012",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.565,
+          "fuente": "Servicio Nacional de Menores (2021). Servicio Nacional de Menores. (2021). Orientaciones técnicas programa de familia de acogida especializada (FAE PRO). SENAME.",
+          "pagina_o_articulo": "p. 44",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.sename.cl/web/wp-content/uploads/2021/04/OT-FAE-PRO-2021.pdf",
+          "preview": "Contexto: Servicio Nacional de Menores. (2021). Orientaciones técnicas programa de familia de acogida especializada (FAE PRO). SENAME. (Servicio Nacional de Menores, 2021) | intervención, la cual conoce y analiza la documentación judicial de la medida de prote..."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "F023_s005_c005",
+          "categoria_id": "CAT-03",
+          "similitud_coseno": 0.5581,
+          "fuente": "Palacios, J (2016). Palacios, J. (2016). La importancia de las transiciones en acogimiento familiar [Documento de conferencia]. Cruz Roja Española; Universidad de Sevilla.",
+          "pagina_o_articulo": "p. 3",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.escueladefamiliasadoptivas.es/wp-content/uploads/2018/07/La-importancia-transiciones-acogimiento-familiar.pdf",
+          "preview": "Contexto: Palacios, J. (2016). La importancia de las transiciones en acogimiento familiar [Documento de conferencia]. Cruz Roja Española; Universidad  (Palacios, J, 2016) | Literatura iberoamericana (p. 3) | CAT-03\n\nExisten algunos materiales que pueden ser de..."
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "query": "¿Cómo afrontar el duelo y el desgaste emocional de los cuidadores cuando el niño egresa del hogar de acogida?",
+      "categoria_esperada": "CAT-02",
+      "top_3": [
+        {
+          "rank": 1,
+          "chunk_id": "F005_s016_c016",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.6583,
+          "fuente": "Servicio Nacional de Menores (2021). Servicio Nacional de Menores. (2021). Orientaciones técnicas programa de familia de acogida especializada (FAE PRO). SENAME.",
+          "pagina_o_articulo": "p. 65",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.sename.cl/web/wp-content/uploads/2021/04/OT-FAE-PRO-2021.pdf",
+          "preview": "Contexto: Servicio Nacional de Menores. (2021). Orientaciones técnicas programa de familia de acogida especializada (FAE PRO). SENAME. (Servicio Nacional de Menores, 2021) | Intervención psicoeducativa con familia extensa, aborda en primer lugar la capacitació..."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "F023_s006_c006",
+          "categoria_id": "CAT-03",
+          "similitud_coseno": 0.6492,
+          "fuente": "Palacios, J (2016). Palacios, J. (2016). La importancia de las transiciones en acogimiento familiar [Documento de conferencia]. Cruz Roja Española; Universidad de Sevilla.",
+          "pagina_o_articulo": "p. 4",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.escueladefamiliasadoptivas.es/wp-content/uploads/2018/07/La-importancia-transiciones-acogimiento-familiar.pdf",
+          "preview": "Contexto: Palacios, J. (2016). La importancia de las transiciones en acogimiento familiar [Documento de conferencia]. Cruz Roja Española; Universidad  (Palacios, J, 2016) | Literatura iberoamericana (p. 4) | CAT-03\n\nA los acogedores les será mucho más fácil es..."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "F005_s007_c007",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.6465,
+          "fuente": "Servicio Nacional de Menores (2021). Servicio Nacional de Menores. (2021). Orientaciones técnicas programa de familia de acogida especializada (FAE PRO). SENAME.",
+          "pagina_o_articulo": "p. 22",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.sename.cl/web/wp-content/uploads/2021/04/OT-FAE-PRO-2021.pdf",
+          "preview": "Contexto: Servicio Nacional de Menores. (2021). Orientaciones técnicas programa de familia de acogida especializada (FAE PRO). SENAME. (Servicio Nacional de Menores, 2021) | Intervención. (p. 22) | CAT-04\n\nLos profesionales que acompañan e intervienen en esta\n..."
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "query": "¿Qué factores previenen el burnout y el estrés parental en madres y familias de acogida?",
+      "categoria_esperada": "CAT-02",
+      "top_3": [
+        {
+          "rank": 1,
+          "chunk_id": "F048_s001_c001",
+          "categoria_id": "CAT-02",
+          "similitud_coseno": 0.6599,
+          "fuente": "Jiménez, J. M. & Zavala, M. I. (2011). Estrés parental y apoyo social en familias extensas acogedoras chilenas y españolas",
+          "pagina_o_articulo": "Abstract oficial",
+          "nivel_contenido": "resumen_abstract",
+          "url_fuente": "https://doi.org/10.1174/021037011797898458",
+          "preview": "Contexto: Estrés parental y apoyo social en familias extensas acogedoras chilenas y españolas (Jiménez, J. M. & Zavala, M. I., 2011) | Resumen / Abstract Oficial (Abstract oficial) | CAT-02\n\nEste artículo se centra en el análisis del estrés parental y el apoyo..."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "F077_ficha_c000",
+          "categoria_id": "CAT-02",
+          "similitud_coseno": 0.6422,
+          "fuente": "Mancinelli, E., Dell’Arciprete, G. & Salcuni, S. (2021). A Systematic Review on Foster Parents’ Psychological Adjustment and Parenting Style—An Evaluation of Foster Parents and Foster Children Variables",
+          "pagina_o_articulo": "Ficha bibliográfica y síntesis ejecutiva",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8535523/fullTextXML",
+          "preview": "Contexto: A Systematic Review on Foster Parents’ Psychological Adjustment and Parenting Style—An Evaluation of Foster Parents and Foster Children Variables (Mancinelli, E., Dell’Arciprete, G. & Salcuni, S., 2021) | Ficha Bibliográfica y Síntesis FAE | CAT-02\n\n..."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "F048_ficha_c000",
+          "categoria_id": "CAT-02",
+          "similitud_coseno": 0.6405,
+          "fuente": "Jiménez, J. M. & Zavala, M. I. (2011). Estrés parental y apoyo social en familias extensas acogedoras chilenas y españolas",
+          "pagina_o_articulo": "Ficha bibliográfica y síntesis ejecutiva",
+          "nivel_contenido": "resumen_abstract",
+          "url_fuente": "https://doi.org/10.1174/021037011797898458",
+          "preview": "Contexto: Estrés parental y apoyo social en familias extensas acogedoras chilenas y españolas (Jiménez, J. M. & Zavala, M. I., 2011) | Ficha Bibliográfica y Síntesis FAE | CAT-02\n\n[Ficha Bibliográfica Verificada - F048]\nReferencia: Jiménez, J. M. & Zavala, M. ..."
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "query": "¿Qué establece la Ley 21.302 sobre la creación y funciones del Servicio Nacional de Protección Especializada (Mejor Niñez)?",
+      "categoria_esperada": "CAT-01",
+      "top_3": [
+        {
+          "rank": 1,
+          "chunk_id": "F002_s023_c023",
+          "categoria_id": "CAT-01",
+          "similitud_coseno": 0.8282,
+          "fuente": "Ley N.° 21.302 (2021). Ley N.° 21.302. (2021, 5 de enero). Crea el Servicio Nacional de Protección Especializada a la Niñez y Adolescencia y modifica normas legales que indica. Diario Oficial de la República de Chile.",
+          "pagina_o_articulo": "Artículo 7 (inc. 3)",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1154203",
+          "preview": "Contexto: Ley N.° 21.302. (2021, 5 de enero). Crea el Servicio Nacional de Protección Especializada a la Niñez y Adolescencia y modifica normas legale (Ley N.° 21.302, 2021) | Párrafo 2° - De las funciones del Servicio (Artículo 7) (Artículo 7 (inc. 3)) | CAT-..."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "F002_s003_c003",
+          "categoria_id": "CAT-01",
+          "similitud_coseno": 0.8246,
+          "fuente": "Ley N.° 21.302 (2021). Ley N.° 21.302. (2021, 5 de enero). Crea el Servicio Nacional de Protección Especializada a la Niñez y Adolescencia y modifica normas legales que indica. Diario Oficial de la República de Chile.",
+          "pagina_o_articulo": "Artículo 1 (inc. 2)",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1154203",
+          "preview": "Contexto: Ley N.° 21.302. (2021, 5 de enero). Crea el Servicio Nacional de Protección Especializada a la Niñez y Adolescencia y modifica normas legale (Ley N.° 21.302, 2021) | \"TÍTULO I - NORMAS PRELIMINARES (Artículo 1) (Artículo 1 (inc. 2)) | CAT-01\n\n[Artícu..."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "F002_s005_c005",
+          "categoria_id": "CAT-01",
+          "similitud_coseno": 0.8216,
+          "fuente": "Ley N.° 21.302 (2021). Ley N.° 21.302. (2021, 5 de enero). Crea el Servicio Nacional de Protección Especializada a la Niñez y Adolescencia y modifica normas legales que indica. Diario Oficial de la República de Chile.",
+          "pagina_o_articulo": "Artículo 2 (inc. 2)",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1154203",
+          "preview": "Contexto: Ley N.° 21.302. (2021, 5 de enero). Crea el Servicio Nacional de Protección Especializada a la Niñez y Adolescencia y modifica normas legale (Ley N.° 21.302, 2021) | \"TÍTULO I - NORMAS PRELIMINARES (Artículo 2) (Artículo 2 (inc. 2)) | CAT-01\n\n[Artícu..."
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "query": "¿Cuáles son las garantías y derechos de los niños, niñas y adolescentes según la Ley 21.430?",
+      "categoria_esperada": "CAT-01",
+      "top_3": [
+        {
+          "rank": 1,
+          "chunk_id": "F003_s008_c008",
+          "categoria_id": "CAT-01",
+          "similitud_coseno": 0.7917,
+          "fuente": "Ley N.° 21.430 (2022). Ley N.° 21.430. (2022, 15 de marzo). Sobre garantías y protección integral de los derechos de la niñez y adolescencia. Diario Oficial de la República de Chile.",
+          "pagina_o_articulo": "Artículo 8 (inc. 1)",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1173643",
+          "preview": "Contexto: Ley N.° 21.430. (2022, 15 de marzo). Sobre garantías y protección integral de los derechos de la niñez y adolescencia. Diario Oficial de la  (Ley N.° 21.430, 2022) | Párrafo 1° - De los principios (Artículo 8) (Artículo 8 (inc. 1)) | CAT-01\n\n[Artícul..."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "F003_s041_c041",
+          "categoria_id": "CAT-01",
+          "similitud_coseno": 0.7914,
+          "fuente": "Ley N.° 21.430 (2022). Ley N.° 21.430. (2022, 15 de marzo). Sobre garantías y protección integral de los derechos de la niñez y adolescencia. Diario Oficial de la República de Chile.",
+          "pagina_o_articulo": "Artículo 38 (inc. 1)",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1173643",
+          "preview": "Contexto: Ley N.° 21.430. (2022, 15 de marzo). Sobre garantías y protección integral de los derechos de la niñez y adolescencia. Diario Oficial de la  (Ley N.° 21.430, 2022) | Párrafo 2° - De los derechos y garantías (Artículo 38) (Artículo 38 (inc. 1)) | CAT-..."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "F003_s020_c020",
+          "categoria_id": "CAT-01",
+          "similitud_coseno": 0.7867,
+          "fuente": "Ley N.° 21.430 (2022). Ley N.° 21.430. (2022, 15 de marzo). Sobre garantías y protección integral de los derechos de la niñez y adolescencia. Diario Oficial de la República de Chile.",
+          "pagina_o_articulo": "Artículo 25 (inc. 1)",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1173643",
+          "preview": "Contexto: Ley N.° 21.430. (2022, 15 de marzo). Sobre garantías y protección integral de los derechos de la niñez y adolescencia. Diario Oficial de la  (Ley N.° 21.430, 2022) | Párrafo 2° - De los derechos y garantías (Artículo 25) (Artículo 25 (inc. 1)) | CAT-..."
+        }
+      ]
+    },
+    {
+      "id": "Q11",
+      "query": "¿Qué cambios introduce la Ley 21.760 en materia de adopción y familias de acogida en Chile?",
+      "categoria_esperada": "CAT-01",
+      "top_3": [
+        {
+          "rank": 1,
+          "chunk_id": "F004_ficha_c000",
+          "categoria_id": "CAT-01",
+          "similitud_coseno": 0.7998,
+          "fuente": "Ley N.° 21.760 (2025). Ley N.° 21.760. (2025, 16 de agosto). Ley de adopción. Diario Oficial de la República de Chile.",
+          "pagina_o_articulo": "Ficha bibliográfica y síntesis ejecutiva",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1215777",
+          "preview": "Contexto: Ley N.° 21.760. (2025, 16 de agosto). Ley de adopción. Diario Oficial de la República de Chile. (Ley N.° 21.760, 2025) | Ficha Bibliográfica y Síntesis FAE | CAT-01\n\n[Ficha Bibliográfica Verificada - F004]\nReferencia: Ley N.° 21.760 (2025). Ley N.° 2..."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "F004_s068_c068",
+          "categoria_id": "CAT-01",
+          "similitud_coseno": 0.7929,
+          "fuente": "Ley N.° 21.760 (2025). Ley N.° 21.760. (2025, 16 de agosto). Ley de adopción. Diario Oficial de la República de Chile.",
+          "pagina_o_articulo": "Artículo 76 (inc. 1)",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1215777",
+          "preview": "Contexto: Ley N.° 21.760. (2025, 16 de agosto). Ley de adopción. Diario Oficial de la República de Chile. (Ley N.° 21.760, 2025) | Título IX - Disposiciones finales (Artículo 76) (Artículo 76 (inc. 1)) | CAT-01\n\n[Artículo #98 | Vigencia: 2025-08-16]\nArtículo 7..."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "F004_s003_c003",
+          "categoria_id": "CAT-01",
+          "similitud_coseno": 0.7773,
+          "fuente": "Ley N.° 21.760 (2025). Ley N.° 21.760. (2025, 16 de agosto). Ley de adopción. Diario Oficial de la República de Chile.",
+          "pagina_o_articulo": "Artículo 3",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1215777",
+          "preview": "Contexto: Ley N.° 21.760. (2025, 16 de agosto). Ley de adopción. Diario Oficial de la República de Chile. (Ley N.° 21.760, 2025) | Título I - Disposiciones generales (Artículo 3) (Artículo 3) | CAT-01\n\n[Artículo #5 | Vigencia: 2025-08-16]\nArtículo 3.- Legislac..."
+        }
+      ]
+    },
+    {
+      "id": "Q12",
+      "query": "¿Cuáles son las etapas, requisitos y acciones de preparación previa (preacogimiento) antes de recibir a un niño?",
+      "categoria_esperada": "CAT-04",
+      "top_3": [
+        {
+          "rank": 1,
+          "chunk_id": "EXT-06_s020_c020",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.6599,
+          "fuente": "Servicio Nacional de Protección Especializada a la Niñez y Adolescencia (Mejor Niñez) (2024). Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Familiar (Resolución ",
+          "pagina_o_articulo": "p. 26",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://servicioproteccion.gob.cl/601/articles-4963_archivo_01.pdf?ts=1786722117",
+          "preview": "Contexto: Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Famil (Servicio Nacional de Protección Especializada a la Niñez y A, 2024) | apego, regulación emocional, desarroll..."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "EXT-06_s015_c015",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.6569,
+          "fuente": "Servicio Nacional de Protección Especializada a la Niñez y Adolescencia (Mejor Niñez) (2024). Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Familiar (Resolución ",
+          "pagina_o_articulo": "p. 18",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://servicioproteccion.gob.cl/601/articles-4963_archivo_01.pdf?ts=1786722117",
+          "preview": "Contexto: Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Famil (Servicio Nacional de Protección Especializada a la Niñez y A, 2024) | apego, regulación emocional, desarroll..."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "EXT-06_s008_c008",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.6444,
+          "fuente": "Servicio Nacional de Protección Especializada a la Niñez y Adolescencia (Mejor Niñez) (2024). Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Familiar (Resolución ",
+          "pagina_o_articulo": "p. 12",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://servicioproteccion.gob.cl/601/articles-4963_archivo_01.pdf?ts=1786722117",
+          "preview": "Contexto: Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Famil (Servicio Nacional de Protección Especializada a la Niñez y A, 2024) | Intervención con Niños y niñas Institu..."
+        }
+      ]
+    },
+    {
+      "id": "Q13",
+      "query": "¿Cómo viven y perciben los propios niños, niñas y adolescentes la estabilidad y su participación en el acogimiento familiar?",
+      "categoria_esperada": "CAT-05",
+      "top_3": [
+        {
+          "rank": 1,
+          "chunk_id": "F049_s004_c004",
+          "categoria_id": "CAT-02",
+          "similitud_coseno": 0.6925,
+          "fuente": "Zavala Rubilar, M. I. (2015). Acogimiento familiar en Chile: perfiles familiares y ajuste de los niños y niñas acogidos",
+          "pagina_o_articulo": "p. 263",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://idus.us.es/server/api/core/bitstreams/a8c44d6c-3adf-4e3f-ab80-baf1ba64ac12/content",
+          "preview": "Contexto: Acogimiento familiar en Chile: perfiles familiares y ajuste de los niños y niñas acogidos (Zavala Rubilar, M. I., 2015) | Discusión (p. 263) | CAT-02\n\nEn el estudio de Farmer y Moyers, se señaló que estas diferencias podían deberse, por una parte, a ..."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "F049_s003_c003",
+          "categoria_id": "CAT-02",
+          "similitud_coseno": 0.6827,
+          "fuente": "Zavala Rubilar, M. I. (2015). Acogimiento familiar en Chile: perfiles familiares y ajuste de los niños y niñas acogidos",
+          "pagina_o_articulo": "p. 112",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://idus.us.es/server/api/core/bitstreams/a8c44d6c-3adf-4e3f-ab80-baf1ba64ac12/content",
+          "preview": "Contexto: Acogimiento familiar en Chile: perfiles familiares y ajuste de los niños y niñas acogidos (Zavala Rubilar, M. I., 2015) | intervención con carácter ambulatorio que realizan su labor de protección integral a la (p. 112) | CAT-02\n\n(2003) se utilizó la ..."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "F056_s007_c007",
+          "categoria_id": "CAT-02",
+          "similitud_coseno": 0.6769,
+          "fuente": "Molero Mañes, R. J., Moral Valderas, M. J., Albiñana Hernández, P., Sabater Barrocal, Y. & Sospedra Aguado, R. (2007). Situación de los acogimientos en familia extensa en la ciudad de Valencia",
+          "pagina_o_articulo": "p. 5",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://revistas.um.es/analesps/article/download/22451/21721",
+          "preview": "Contexto: Situación de los acogimientos en familia extensa en la ciudad de Valencia (Molero Mañes, R. J., Moral Valderas, M. J., Albiñana Hernánd, 2007) | Resultados (p. 5) | CAT-02\n\nSin embargo, en\ngeneral, al preguntar a los acogedores por su visión sobre el..."
+        }
+      ]
+    },
+    {
+      "id": "Q14",
+      "query": "¿En qué consiste el modelo de Base Segura (Secure Base) y los principios clave de la Universidad de East Anglia (UEA)?",
+      "categoria_esperada": "CAT-03",
+      "top_3": [
+        {
+          "rank": 1,
+          "chunk_id": "F028_ficha_c000",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.4628,
+          "fuente": "Schofield, G., y Beek, M (2014). Schofield, G., y Beek, M. (2014). The secure base model: Promoting attachment and resilience in foster care and adoption. BAAF.",
+          "pagina_o_articulo": "Ficha bibliográfica y síntesis ejecutiva",
+          "nivel_contenido": "resumen_abstract",
+          "url_fuente": "https://research-portal.uea.ac.uk/en/publications/the-secure-base-model-promoting-attachment-and-resilience-in-fost/",
+          "preview": "Contexto: Schofield, G., y Beek, M. (2014). The secure base model: Promoting attachment and resilience in foster care and adoption. BAAF. (Schofield, G., y Beek, M, 2014) | Ficha Bibliográfica y Síntesis FAE | CAT-04\n\n[Ficha Bibliográfica Verificada - F028]\nRe..."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "F025_ficha_c000",
+          "categoria_id": "CAT-03",
+          "similitud_coseno": 0.4559,
+          "fuente": "Beek, M., Neil, E., y Schofield, G (2021). Beek, M., Neil, E., y Schofield, G. (2021). Moving to adoption: Using the UEA model to help children move from foster care to adoption. CoramBAAF.",
+          "pagina_o_articulo": "Ficha bibliográfica y síntesis ejecutiva",
+          "nivel_contenido": "resumen_abstract",
+          "url_fuente": "https://www.corambaaf.org.uk/books/moving-adoption",
+          "preview": "Contexto: Beek, M., Neil, E., y Schofield, G. (2021). Moving to adoption: Using the UEA model to help children move from foster care to adoption. CoramBAAF. (Beek, M., Neil, E., y Schofield, G, 2021) | Ficha Bibliográfica y Síntesis FAE | CAT-03\n\n[Ficha Biblio..."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "F028_s001_c001",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.4367,
+          "fuente": "Schofield, G., y Beek, M (2014). Schofield, G., y Beek, M. (2014). The secure base model: Promoting attachment and resilience in foster care and adoption. BAAF.",
+          "pagina_o_articulo": "Abstract oficial",
+          "nivel_contenido": "resumen_abstract",
+          "url_fuente": "https://research-portal.uea.ac.uk/en/publications/the-secure-base-model-promoting-attachment-and-resilience-in-fost/",
+          "preview": "Contexto: Schofield, G., y Beek, M. (2014). The secure base model: Promoting attachment and resilience in foster care and adoption. BAAF. (Schofield, G., y Beek, M, 2014) | Resumen / Abstract Oficial (Abstract oficial) | CAT-04\n\nThe Secure Base Model: Promotin..."
+        }
+      ]
+    },
+    {
+      "id": "Q15",
+      "query": "¿Qué estrategias de regulación emocional y co-regulación ayudan cuando un niño acogido presenta miedo al abandono?",
+      "categoria_esperada": "CAT-04",
+      "top_3": [
+        {
+          "rank": 1,
+          "chunk_id": "EXT-06_s006_c006",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.6277,
+          "fuente": "Servicio Nacional de Protección Especializada a la Niñez y Adolescencia (Mejor Niñez) (2024). Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Familiar (Resolución ",
+          "pagina_o_articulo": "p. 9",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://servicioproteccion.gob.cl/601/articles-4963_archivo_01.pdf?ts=1786722117",
+          "preview": "Contexto: Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Famil (Servicio Nacional de Protección Especializada a la Niñez y A, 2024) | Intervención con Niños y niñas Institu..."
+        },
+        {
+          "rank": 2,
+          "chunk_id": "F005_s003_c003",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.6229,
+          "fuente": "Servicio Nacional de Menores (2021). Servicio Nacional de Menores. (2021). Orientaciones técnicas programa de familia de acogida especializada (FAE PRO). SENAME.",
+          "pagina_o_articulo": "p. 7",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://www.sename.cl/web/wp-content/uploads/2021/04/OT-FAE-PRO-2021.pdf",
+          "preview": "Contexto: Servicio Nacional de Menores. (2021). Orientaciones técnicas programa de familia de acogida especializada (FAE PRO). SENAME. (Servicio Nacional de Menores, 2021) | 2.2 Apego, mentalización y regulación emocional. (p. 7) | CAT-04\n\nRomeo (2019) diseña ..."
+        },
+        {
+          "rank": 3,
+          "chunk_id": "EXT-06_s009_c009",
+          "categoria_id": "CAT-04",
+          "similitud_coseno": 0.6084,
+          "fuente": "Servicio Nacional de Protección Especializada a la Niñez y Adolescencia (Mejor Niñez) (2024). Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Familiar (Resolución ",
+          "pagina_o_articulo": "p. 13",
+          "nivel_contenido": "texto_completo",
+          "url_fuente": "https://servicioproteccion.gob.cl/601/articles-4963_archivo_01.pdf?ts=1786722117",
+          "preview": "Contexto: Orientaciones Técnicas para el funcionamiento de la modalidad de Familias de Acogida de la Línea de Acción Cuidado Alternativo de tipo Famil (Servicio Nacional de Protección Especializada a la Niñez y A, 2024) | Intervención con Niños y niñas Institu..."
+        }
+      ]
+    }
+  ],
+  "estadisticas_vectores_1536d_postgresql": {
+    "norma_l2_min": 1.0,
+    "norma_l2_media": 1.0,
+    "norma_l2_max": 1.0,
+    "pares_aleatorios_media_coseno": 0.3773,
+    "pares_aleatorios_std_coseno": 0.1278
+  }
+}

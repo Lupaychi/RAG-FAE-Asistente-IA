@@ -1,0 +1,125 @@
+=== FUENTE F028 | CATEGORÍA: CAT-03 | NIVEL: resumen_abstract | IDIOMA: en ===
+TÍTULO: Schofield, G., y Beek, M. (2014). The secure base model: Promoting attachment and resilience in foster care and adoption. BAAF.
+AUTOR: Schofield, G., y Beek, M (2014)
+DOI: 
+URL: https://research-portal.uea.ac.uk/en/publications/the-secure-base-model-promoting-attachment-and-resilience-in-fost/
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Schofield, G., y Beek, M. (2014). The secure base model: Promoting attachment and resilience in foster care and adoption. BAAF.
+Autor/Institución: Schofield, G., y Beek, M (2014) | País: Internacional
+Sección: Modelos y guías de práctica para la transición (internacional)
+Objetivo / Aporte: Marco teórico (apego y resiliencia) que sustenta el acompañamiento sensible antes, durante y después de la transición.
+Muestra y Metodología:  | Documento/estudio según fuente
+Hallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.
+Burnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.
+Recomendaciones Prácticas FAE: Marco teórico (apego y resiliencia) que sustenta el acompañamiento sensible antes, durante y después de la transición.
+
+--- CONTENIDO EXTRAÍDO (RESUMEN_ABSTRACT) ---
+The Secure Base Model: Promoting attachment and resilience in foster care and adoption
+- University of East Anglia
+
+Skip to main navigation
+
+Skip to search
+
+Skip to main content
+
+The Secure Base Model: Promoting attachment and resilience in foster care and adoption
+
+Gillian Schofield
+, Mary Beek
+
+School of Social Work
+Centre for Research on Children and Families
+Child Protection & Family Support
+
+Research output
+:
+Book/Report
+›
+Book
+
+Original language
+English
+Place of Publication
+London
+Publisher
+BAAF
+ISBN (Print)
+9781907585838
+Publication status
+Published -
+24 Jan 2014
+
+Cite this
+
+APA
+
+Author
+
+BIBTEX
+
+Harvard
+
+Standard
+
+RIS
+
+Vancouver
+
+Schofield, G.
+, & Beek, M. (2014).
+The Secure Base Model: Promoting attachment and resilience in foster care and adoption
+. BAAF.
+
+Schofield, Gillian
+; Beek, Mary. /
+The Secure Base Model : Promoting attachment and resilience in foster care and adoption
+. London : BAAF, 2014.
+
+@book{499b1a99ef884231be21f4279afe7ae1,
+title = "The Secure Base Model: Promoting attachment and resilience in foster care and adoption",
+author = "Gillian Schofield and Mary Beek",
+year = "2014",
+month = jan,
+day = "24",
+language = "English",
+isbn = "9781907585838",
+publisher = "BAAF",
+}
+
+Schofield, G
+& Beek, M 2014,
+The Secure Base Model: Promoting attachment and resilience in foster care and adoption
+. BAAF, London.
+
+The Secure Base Model: Promoting attachment and resilience in foster care and adoption.
+/
+Schofield, Gillian
+; Beek, Mary.
+London: BAAF, 2014.
+Research output
+:
+Book/Report
+›
+Book
+
+TY - BOOK
+T1 - The Secure Base Model
+T2 - Promoting attachment and resilience in foster care and adoption
+AU - Schofield, Gillian
+AU - Beek, Mary
+PY - 2014/1/24
+Y1 - 2014/1/24
+M3 - Book
+SN - 9781907585838
+BT - The Secure Base Model
+PB - BAAF
+CY - London
+ER -
+
+Schofield G
+, Beek M.
+The Secure Base Model:
+Promoting attachment and resilience in foster care and adoption
+. London: BAAF, 2014.

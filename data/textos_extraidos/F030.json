@@ -1,0 +1,27 @@
+{
+  "id_fuente": "F030",
+  "categoria_id": "CAT-05",
+  "seccion": "Experiencia de NNA, transiciones y estabilidad",
+  "titulo": "Boswell, S., y Cudmore, L. (2017). Understanding the ‘blind spot’ when children move from foster care into adoption. Journal of Child Psychotherapy, 43(2), 243–257.",
+  "autores": "Boswell, S., y Cudmore, L",
+  "anio": "2017",
+  "pais": "Internacional",
+  "doi": "10.1080/0075417x.2017.1323946",
+  "url_original": "https://scholar.google.com/scholar?q=Understanding+the+%E2%80%98blind+spot%E2%80%99+when+children+move+from+foster+care+into+adoption",
+  "url_final": "https://doi.org/10.1080/0075417x.2017.1323946",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "API_Official_Abstract (Crossref/OpenAlex/EuropePMC)",
+  "licencia_o_condicion": "Paywall (Solo Abstract Público)",
+  "idioma": "en",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 285,
+  "origenes_matriz": [
+    "Matriz_FAE_transiciones_USS(Transiciones)",
+    "Matriz_referencias_virtuales",
+    "Referencias_virtuales_DOCX"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Boswell, S., y Cudmore, L. (2017). Understanding the ‘blind spot’ when children move from foster care into adoption. Journal of Child Psychotherapy, 43(2), 243–257.\nAutor/Institución: Boswell, S., y Cudmore, L (2017) | País: Internacional\nSección: Experiencia de NNA, transiciones y estabilidad\nObjetivo / Aporte: Profundiza en los mecanismos por los que los adultos pierden de vista al niño en la transición.\nMuestra y Metodología:  | Documento/estudio según fuente\nHallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.\nBurnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.\nRecomendaciones Prácticas FAE: Profundiza en los mecanismos por los que los adultos pierden de vista al niño en la transición.",
+  "texto_extraido": "Current social work practice in the UK dictates that when children move from foster care into adoption, the transition takes place within 7 and 14 days, and usually there is no contact between the child and their former carer for several months after the move, if at all. Very little attention or research has been aimed at understanding the rationale for these procedures, or their impact on the children. Joining forces with social work colleagues in a Looked After Children’s team, two child psychotherapists carried out a piece of qualitative research to look at these moves in more detail, and try to tease out how and why these key decisions are made. Analysing data from interviews with foster carers, adopters and social workers, the researchers found that the emotional experience of the child, particularly their experience of losing their foster carer, loses centre stage in people’s minds during this transition, leading to what is described as a ‘blind spot’ across the network. A significant reason for this emerged, in that the children tended to be very compliant both during and after the move and lacking in any obvious distress at losing their former carers, despite having previously been described as passionately attached to them. The research showed that adults across the network, all struggling with intense anxieties of their own, tended to interpret this as evidence that the children were ‘fine’ rather than questioning what might be going on at a deeper level. These research findings are explored in the light of a knowledge base accumulated from a working understanding of attachment and loss in early childhood, and of the psychoanalytical phenomena of individual and organisational defences against loss. Implications for future practice are suggested.",
+  "bibliografia_documento": ""
+}

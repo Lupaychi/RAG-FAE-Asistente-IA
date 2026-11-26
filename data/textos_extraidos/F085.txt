@@ -1,0 +1,666 @@
+=== FUENTE F085 | CATEGORÍA: CAT-02 | NIVEL: texto_completo | IDIOMA: en ===
+TÍTULO: Caring for Traumatized Children: A Systematic Review Exploring Experiences of Secondary Trauma and Compassion Fatigue Among Adoptive and Foster Parents
+AUTOR: O’Marah, R., Hodge, S. & Machin, L. (2025)
+DOI: 10.1080/10926755.2025.2557222
+URL: https://eprints.lancs.ac.uk/id/eprint/232024/1/Clean_Copy_ANONYMOUS_Revision2_Caring_for_Traumatised_Children_1_.pdf
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Caring for Traumatized Children: A Systematic Review Exploring Experiences of Secondary Trauma and Compassion Fatigue Among Adoptive and Foster Parents
+Autor/Institución: O’Marah, R., Hodge, S. & Machin, L. (2025) | País: Internacional
+Sección: Autocuidado y Bienestar (Internacional)
+Objetivo / Aporte: Sintetizar experiencias cualitativas de trauma secundario y fatiga por compasión.
+Muestra y Metodología: 11 estudios cualitativos | Revisión sistemática/meta-etnografía
+Hallazgos y Bienestar: Describe síntomas traumáticos, sacrificio, tensión de apego/identidad y subestimación de necesidades parentales.
+Burnout / Trauma Secundario: Foco directo en trauma secundario y fatiga por compasión.
+Recomendaciones Prácticas FAE: Apoyo específico y validación de impacto traumático; intervención familiar informada en trauma.
+
+--- CONTENIDO EXTRAÍDO (TEXTO_COMPLETO) ---
+[Página 1]
+Caring for Traumatised Children: A Systematic Review Exploring Experiences of
+Secondary Trauma and Compassion Fatigue Among Adoptive and Foster Parents
+
+Abstract
+Emerging research shows adoptive and foster parents experience secondary trauma and
+compassion fatigue from direct or indirect exposure to their child's trauma and the emotional toll
+of caregiving. This review synthesizes qualitative literature on these experiences. Eleven studies
+were analyzed using a meta-ethnographic approach, revealing four themes: 1) parenting while
+navigating the complexities of trauma, 2) underestimating the challenges parents face, 3)
+challenges with the interplay of attachment, relationships and parental identity, 4) balancing
+compassion, sacrifice and heartbreak. Findings emphasize the need for better understanding and
+targeted support to improve outcomes for both parents and children.
+
+Keywords: adoption, adoptive parent, foster parent, secondary trauma, compassion fatigue
+
+The authors report there are no competing interests to declare.
+
+Introduction
+
+[Página 2]
+Background
+Adoption and foster care are widely recognised as crucial pathways for supporting children who
+are unable to live with their birth families. In many cases, children enter care due to abuse, neglect, or
+other adverse childhood experiences (ACEs) that often result in complex trauma. Some studies report that
+over 70% of children in foster care have experienced five or more ACEs, such as exposure to violence,
+parental mental health difficulties, or substance abuse (Bruskas & Tessin, 2013; Lyttle, McCafferty &
+Taylor, 2021).
+These early adversities place children at heightened risk for psychological distress, with common
+diagnoses including post-traumatic stress disorder (PTSD), depression, and attachment-related difficulties
+(Engler et al., 2022; Kirby et al., 2024; Turner et al., 2019). Such experiences can disrupt developmental
+processes, making it difficult for children to develop emotional regulation, impulse control, and social
+skills. Even once placed in stable and nurturing environments, children may continue to show challenges
+such as, emotional dysregulation, interpersonal difficulties, and aggressive or controlling behaviours
+(Lyons et al., 2020; Lyttle et al., 2021).
+The ongoing challenges that may arise from children’s experiences of adversity or disrupted early
+care may place significant psychological and emotional demands on adoptive and foster parents. While
+there is recognition that such experiences can affect children and parental wellbeing, research examining
+the specific trauma-related impacts on adoptive and foster parents, including secondary trauma and
+compassion fatigue, is limited. This review aims to overcome this gap by synthesizing qualitative
+research on adoptive and foster parents’ experiences, with a particular focus on trauma-related impacts, to
+better understand their challenges and inform trauma-informed support and practice.
+Challenges Related to Foster Care
+
+[Página 3]
+Over the past five years, the rate of looked-after children in the United Kingdom (UK) has
+increased from 71.6 to 76.7 per 10,000 children (Department for Education (DfE), 2023; NSPCC
+Learning, 2024). Despite this, recent data from Ofsted (2024) shows that the number of people choosing
+to provide foster care has decreased for three consecutive years. The situation in the United States of
+America (USA) is similar, with the number of children living in the foster care system rising yearly, and
+many living in group residential homes, or other environments, due to lack of available foster parents
+(Department of Health and Human Services, 2024).
+Some existing studies have considered factors impacting foster parent retention. These studies
+find that fosters parents are struggling with the complexity of caring for a child who has experienced
+trauma and adversity, experiencing unique stressors such as family tensions, behavioral challenges,
+liaising with other professionals, and loss, grief, and worry when the child leaves (Adams, Hassett &
+Lumsden, 2018; Lotty, Bantry-White & Dunn-Galvin, 2020). Placement breakdown is also a problem,
+with research finding foster placement breakdown rates to be between 21% and 33% (Montserrat,
+Llosada-Gistau & Fuentes-Peláez, 2020), while others find rates could be as high as 50% (Roe, 2023).
+Recent research identifies several factors that may predict placement disruption, including children's
+behavioral challenges, foster parents' feelings of overwhelm, and the quality of training and support,
+among other factors (Montserrat et al., 2020).
+Challenges Related to Adoption
+Adoption is a legal process that provides children with permanent homes and families, offering
+lifelong benefits for adoptees and adoptive families. This review focuses on domestic adoptions within
+Western contexts, drawing on studies from the UK, USA, Australia, and Canada, which may differ from
+international or voluntary relinquishment adoptions. Practiced globally, it ensures legal, residential, and
+familial stability, securing a permanent and supportive environment for children, and promoting
+psychological, social and emotional development (Lyttle, McCafferty & Taylor, 2024). For adoptive
+families, it enriches their lives with emotional growth, personal fulfillment, and a deeper sense of
+
+[Página 4]
+connection, offering a mutually beneficial relationship. However, many adoptive families are struggling.
+A comparison study of parental stress in adoptive and non-adoptive parents found that adoptive parents
+reported significantly higher levels of parenting-related stress compared to non-adoptive parents, with
+70% of adoptive parents reporting ‘very high levels’ that would be of clinical concern (Harris-Waller,
+Granger & Gurney-Smith, 2016).
+Quantitative data from Adoption UK (2024) finds that only 24% of families reported they were
+‘mostly doing well’, with 38% reporting facing challenges but managing, and the other 38% facing severe
+challenges or reaching crisis point, putting them at risk of placement disruption. Emerging literature,
+including lived experience and adoptee voices, suggests that the adoption process itself can be
+experienced as a significant psychological rupture, particularly in the context of early attachment
+relationships (Brodzinsky, Gunnar & Palacios, 2022; Merritt, 2022). From this perspective, even when
+adoption results in stability, the initial separation from the birth parents can be experienced as traumatic
+by the adoptee, contributing to difficulties with identity, grief, and emotional regulation. This adds further
+complexity to the parenting experience and may partially explain the high levels of stress and emotional
+strain reported by adoptive parents (Harris-Waller et al., 2016; Kohn et al., 2024).
+The challenges adoptive families face are similar to those of foster parents, including children’s
+emotional and behavioral problems, parental stress, and lack of adequate post-adoption support (Lyttle et
+al., 2021; Palacios et al., 2019). Research on the breakdown of adoption placements post-order is scarce
+in the UK, making it challenging to gather meaningful data; however, the 2024 Adoption UK Barometer
+reveals a 7% figure, highlighting that placement breakdowns have doubled since 2021. Placement
+disruptions are influenced by a range of child, parent and systemic factors, including but not limited to
+trauma-related factors (Adoption UK, 2024).
+Defining Secondary Trauma and Compassion Fatigue
+
+[Página 5]
+Secondary trauma refers to the phenomenon of experiencing trauma indirectly through repeated
+or extreme exposure to others’ trauma. Secondary trauma was first formally recognised in the fifth
+version of the Diagnostic and Statistical Manual of Mental Disorders (DSM-5; American Psychiatric
+Association, 2013) and is described as a form of post-traumatic stress disorder (PTSD).
+Secondary trauma and vicarious trauma are sometimes used interchangeably in literature (Bourke,
+Craun & Bride, 2014), while others define them separately with distinct meanings (Branson & Ferreira,
+2019). Some authors distinguish vicarious trauma as a cumulative process resulting from repeated
+exposure to others’ trauma, potentially leading to enduring psychological and cognitive changes (Branson
+& Ferreira, 2019; Leung, Schmidt & Mushquash, 2023). In contrast, secondary trauma is described as an
+acute response to a single exposure, often impacting daily functioning (Branson & Ferreira, 2019). Terms
+such as “filial trauma” and “direct trauma” also appear in the literature on the experiences of adoptive and
+foster parents (Duncan, Fearon & Woolgar, 2024b; Tremblay & Pagé, 2023). Compassion fatigue refers
+to “emotional, physical and psychological exhaustion” following persistent exposure to others’ suffering
+(Xie et al., 2021). It is usually thought of in relation to healthcare workers, and other helping professions,
+and work-related stress; occurring when the emotional toll of caring for others who are suffering becomes
+too much, leading to impaired ability to continue caring and feel compassion for others. Other possible
+symptoms of compassion fatigue include hopelessness, difficulty sleeping, avoidance, and other
+symptoms of anxiety and depression (Agius, Eve & Pearson, 2024; Ondrejková & Halamová, 2022).
+While this review focuses on secondary trauma and compassion fatigue, the literature often uses
+these terms broadly and interchangeably with related constructs such as filial trauma and vicarious
+trauma. While definitions of secondary trauma and compassion fatigue vary across literature, this review
+adopts a socially constructivist stance to capture adoptive and foster parents’ experiences, acknowledging
+that this may differ from more conventional definitions. In line with this perspective, emphasis is placed
+on how these experiences are understood and described by participants themselves. As Brodzinsky,
+Gunnar, and Palacios (2021) highlight, the lived experience of adoption is often shaped by early adversity
+
+[Página 6]
+and complex developmental trauma, which can manifest in diverse and individualised ways. This
+underscores the importance of attending to how trauma is understood and experienced by adoptive and
+foster parents themselves, rather than applying overly rigid or clinical definitions.
+Prevalence of Secondary Trauma and Compassion Fatigue
+Findings from quantitative research show that adoptive parents report significantly higher levels
+of secondary trauma than the general population, as well as significantly lower levels of compassion
+satisfaction (Duncan, 2020; Duncan et al., 2024a). Similarly for foster parents, Bridger and colleagues
+(2020) found that 76.5% of their 187 respondents reported incidence of primary trauma. Their findings
+suggest a notable correlation between primary trauma symptoms and secondary traumatic stress, with
+burnout also emerging as a significant factor associated with secondary trauma symptoms, highlighting
+the complex and overlapping nature of trauma-related experiences for foster carers. This aligns with
+broader research, emphasising that adoptive and foster parents are particularly vulnerable to experiencing
+symptoms of secondary trauma and/or compassion fatigue (Hannah & Woolgar, 2018; Ottaway &
+Selwyn, 2016; Whitt-Woosley, Sprang & Eslinger, 2020).
+The Current Review
+Given the lifelong benefits that adoption and fostering can offer both children and caregivers,
+alongside the growing number of children in care, it is crucial to deepen our understanding of the factors
+contributing to the challenges faced by adoptive and foster parents, in order to reduce the rates of
+placement breakdown (Fisher, 2015). This review aims to explore the experiences of adoptive and foster
+parents coping with secondary trauma and compassion fatigue, examining the impact of these challenges
+on their day-to-day lives and wellbeing, and emphasising the need for greater understanding and support
+for the difficulties they face. Secondary trauma and compassion fatigue describe the psychological and
+emotional toll experienced by caregivers supporting children who have faced trauma, highlighting the
+considerable strain involved in these roles. Given the complexity and individual nature of these
+
+[Página 7]
+experiences, qualitative methods are particularly suited to exploring adoptive and foster parents’ lived
+realities.
+While some reviews have explored interventions aimed at supporting adoptive parents, these have
+often reported methodological limitations and have not specifically addressed trauma-related challenges
+faced by adoptive and foster caregivers (Drozd et al., 2018; Purrington et al., 2024). Furthermore, current
+treatment guidelines for trauma in children and adults (e.g., NICE, 2024) do not explicitly consider
+secondary trauma in caregivers. This highlights a gap in understanding adoptive and foster parents’
+trauma-related experiences, which is essential to inform the development of tailored, trauma-informed
+interventions.
+Methodology
+This review followed Noblit and Hare’s (1988) 7-step method for conducting meta-ethnography,
+translating the studies into one another, identifying common concepts and themes among the studies, and
+allowing opportunity to develop a deeper understanding of the review topic.
+Epistemological Positioning
+This review adopted a social constructivist epistemological position, which focuses on
+understanding the personal experiences of adoptive and foster parents (Pervin & Mokhtar, 2022),
+recognising how these experiences are shaped by both individual factors and broader social and cultural
+contexts (William, 2024). This positioning provides a framework for exploring the complexity and
+variability of experiences like secondary trauma and compassion fatigue, recognising that these
+experiences are influenced by both personal and social factors.
+This positioning aligns with the meta-ethnographic approach, which aims to interpret qualitative
+findings through a lens that embraces complexity and subjectivity, allowing for the generation of new
+insights beyond the original studies (Luong, Bearman, & MacLeod, 2023).
+
+[Página 8]
+Researcher Positionality
+The lead researcher’s interest in adoption research is informed by personal experience growing up
+with an adopted sibling, providing insight into the challenges adoptive families face. Although not an
+adoptive or foster parent, the lead researcher adopted an insider stance while maintaining reflexivity
+through reflective journaling and supervision to critically assess potential biases and remain open to
+diverse perspectives.
+Search Strategy and Selection
+A comprehensive search strategy was developed using a combination of the researcher’s search
+terms and database-specific subject headings. The searches were conducted on 15th November 2024 using
+the following databases: SocINDEX, Medline, PsycInfo, CINAHL, Academic Search Ultimate and Open
+Dissertations. The search terms outlined in Table 1 were used to search titles and abstracts from the above
+databases, along with database-specific subject headings.
+[Table 1]
+Due to the under-researched nature of the review topic, date restrictions were not included in the
+search strategy, nor were publication type (i.e., peer-reviewed articles, published and unpublished
+dissertations were included for consideration). The search was restricted to qualitative and mixedmethods studies (i.e., if the qualitative data could be separated and utilised), as meta-ethnography is a
+method designed to interpret and synthesize qualitative findings.
+Each of the six databases mentioned above were searched separately, yielding a total of 2968
+papers between them. These papers were exported into Rayyan, a free online tool for screening data,
+which identified 876 duplicates, leaving 2092 papers for the researcher to screen by title and/or abstract.
+Table 2 shows inclusion and exclusion criteria used during the screening process.
+[Table 2]
+
+[Página 9]
+Following the title and abstract screening, 88 papers remained for full-text screening using the
+inclusion and exclusion criteria. Of these 88 papers, 43 were excluded because they studied childcare
+professionals that were not the focus of this review. Thirty-one were excluded because they focused on
+needs or challenges not directly related to secondary trauma or compassion fatigue. Finally, two studies
+were excluded because their full texts were not in English, and one was excluded for containing
+quantitative data only. Re-conducting the searches on 29th November 2024 yielded one additional newly
+published paper. Figure 1 shows a PRISMA diagram of the screening and inclusion process (Pagé et al.,
+2021), resulting in 11 included papers. Table 3 shows characteristics of the studies included.
+[Figure 1]
+[Table 3]
+Quality Appraisal
+Quality appraisal was carried out on the 11 included papers using the Critical Appraisal skills
+Program (CASP) tool, due to its evidenced usability within health and social related qualitative reviews
+(Long, French & Brooks, 2020). Duggleby and colleagues (2010) developed a rating scale, which was
+used to score each paper using a three-point scale. Each CASP item was scored from 0 (low) to 3 (high),
+giving a maximum possible score of 30. The papers were assessed and scored by the lead researcher. A
+selection of papers was assessed by a second independent reviewer for quality appraisal, and any
+discrepancies were discussed to support the trustworthiness of the scoring process. CASP scores are
+included in Table 3. While these scores were not used to include or exclude studies, they were used to
+consider the contributions of each study to this review.
+Data Extraction and Analysis
+The 11 included studies were synthesized and analyzed using Noblit and Hare’s (1988) 7-step
+meta-ethnography approach. Meta-ethnography was selected as it allows for the interpretive synthesis of
+qualitative findings, aligning with the review’s social constructivist positioning and enabling a nuanced
+
+[Página 10]
+exploration of individually and socially constructed experiences. Given the limited number of qualitative
+studies in this area, meta-ethnography offers an effective way to generate new conceptual understandings
+beyond individual study findings.
+The 11 papers included were read several times to increase familiarity with the data and the key
+findings. Following this, first-order constructs were extracted from the participants’ direct experiences
+and perspectives, while second-order constructs, being the study authors’ interpretations and theoretical
+explanations of these experiences, were also drawn from each study (Britten et al., 2002). See Table 4 for
+an example of this data extraction process.
+[Table 4]
+In the next stage, the researcher synthesized the second-order constructs by identifying
+commonalities and differences and grouping similar ones together. These were then reviewed and used to
+develop third-order constructs, which are the researcher’s interpretations, aiming to generate novel
+insights and conclusions. This led to the development of four main themes, with their own sub-themes.
+See Table 5 for an example of this stage.
+[Table 5]
+Results
+Analysis of the 11 included papers resulted in the development of four themes: 1) parenting while
+navigating the complexities of trauma, 2) underestimating the challenges parents face, 3) challenges with
+the interplay of attachment, relationships and parental identity, 4) balancing compassion, sacrifice and
+heartbreak. These themes will be discussed in detail below.
+Theme One: Parenting While Navigating the Complexities of Trauma
+This theme explores how adoptive and foster parents navigate the common challenges of
+parenting, with the addition of unique challenges that come with parenting a child who has experienced
+
+[Página 11]
+trauma, all whilst managing their own trauma-related symptoms. All papers contributed to this theme,
+which includes four sub-themes.
+Sub-Theme 1.1: Secondary Trauma and Trauma-Related Symptoms
+Parents reported both direct and indirect trauma-related symptoms. They recalled moments when
+they learned about their child’s trauma, evoking emotional and physical responses like sadness,
+hopelessness (Boeding, 2024), disrupted sleep (Smith, 2024), emotional detachment and avoidance of
+trauma-related thoughts (Agius et al., 2024; Duncan et al., 2024b). Some also experienced flashbacks,
+where thoughts of their child’s past would suddenly surface (Boeding, 2024).
+Parents also reported direct trauma due to their child’s trauma-related behaviors. In all studies,
+parents described physical and emotional abuse from their child. One participant shared, “Lots of kicking,
+lots of punching, lots of biting, lots of hitting, lots of swearing” (Duncan et al., 2024b, p.172). Parents
+experienced hypervigilance as a result of persistent fear and the anticipation of further episodes of
+violence from their child (Boeding, 2024; Redfern, 2013).
+Sub-Theme 1.2: Unique Stressors of Parenting a Child Who Has Experienced Trauma
+Parents felt that they faced all the common stressors of parenting, with the additional trauma and
+attachment related challenges on top (Boeding, 2024; Riggs, 2021). This made it challenging to continue
+viewing themselves as parents rather than therapists or professionals. They felt torn between helping
+therapeutically and maintaining their role as a parent (Agius et al., 2024). This conflicting role made
+parenting feel like an inescapable job: “They live in your home so you can’t separate from it” (Boeding,
+2024, p.175).
+The unpredictability of the child’s moods and behaviors made daily life challenging. Parents were
+shocked by how quickly situations could escalate without recognising triggers: “I was woken up by three
+punches in the face... that was the beginning of my day” (Tremblay & Pagé, 2023, p.696). This
+
+[Página 12]
+unpredictability impacted the family’s social life, with fears of the child becoming violent around others
+(Boeding, 2024).
+Sub-Theme 1.3: Constancy and Permanency of the Challenges Leading to Changes in Parents’
+Cognitions
+Parents described their child’s constant needs requiring continuous attention, leaving no break
+from caregiving and leading to emotional exhaustion (Painter, 2018; Redfern, 2013). They recognized this
+dependency as likely permanent: “A child could be … heavily dependent on you until the day that you die
+…” (Lyttle et al., 2021, p.343). For some, the permanency felt too overwhelming to continue caring;
+“You can carry on when you think there is an end and when you think there is no end it became utterly
+overwhelming” (Cowan, 2022, p.179).
+This constant, permanent pressure led to cognitive changes for some parents, including reduced
+empathy and compassion (Boeding, 2024), lasting effects on self-image and self-worth (Tremblay &
+Pagé, 2023), and experiences of negative rumination, catastrophic thinking, and suicidal thoughts (Agius
+et al., 2024).
+Sub-Theme 1.4: Grief and Loss When the Child Leaves (Unique to Foster Parents)
+Sub-theme four highlights an experience unique to foster parents regarding children transitioning
+out of their care. Foster parents described forming deep attachments with children, despite the difficulties
+of maintaining ‘family life’ without having legal parental responsibilities or the authority to make
+decisions on behalf of the child (Painter, 2018; Redfern, 2013). This led to feelings of guilt and
+abandonment for the child (Tremblay & Pagé, 2023), as well as feelings of grief and loss when the
+children leave their care (Nesmith & Hartley, 2023).
+Theme Two: Underestimating the Challenges Parents Face
+
+[Página 13]
+This theme discusses how adoptive and foster parents perceive others to have a lack of
+understanding about the extent of their challenges and how their child’s trauma impacts them as parents.
+Ten of the 11 papers contributed to this theme, which includes three sub-themes.
+Sub-Theme 2.1: Lack of Understanding of How the Child’s Trauma Impacts Parents
+Parents felt that others external to the family home lacked an understanding of how a child’s
+trauma might affect them as parents. They described feeling isolated by other parents due to others’ lack
+of understanding of the child’s behavior and perceiving it as a result of poor parenting (Duncan et al.,
+2024b). Parents felt that friends and family avoided them due to the complexities of their situation and not
+recognising the extent of their struggles; “You lose people in your network when you have a child like
+that. Because it’s too complicated, for too long” (Tremblay & Pagé, 2023, p.697).
+Services showed a lack of understanding too, with many parents not feeling listened to, or as
+though services did not believe the extent of their challenges and how much they were struggling (Cowan,
+2022; Lyttle et al., 2021). Parents felt that professionals could not fully comprehend the extent of their
+difficulties without being in their positions; “I know that agency workers have training, and see a lot of
+trauma, but unless you live with it day in and day out you really don’t understand how non-stop and
+overwhelming it can be” (Riggs, 2021, p.6).
+Sub-Theme 2.2: Insufficient Preparation and Support from Services
+Pre-adoption or -fostering preparation was perceived to be insufficient with parents reporting, “I
+don't think they talked about it [secondary traumatic stress] at all in our foster care training. I mean, since
+this is anonymous, the training was useless” (Boeding, 2024, p.180). Parents felt unprepared for how
+early childhood trauma would affect their child’s emotions and behavior, and were often unaware of the
+child's past experiences, which could have helped their understanding (Lyttle et al., 2021).
+Similarly, during placements, parents reported that support from services was either insufficient
+or non-existent: “We pick up the phone….there’s nobody there….they are so short staffed….we can’t get
+
+[Página 14]
+anyone to talk to us….to help us when we are saying….’I need some advice’” (Painter, 2018, p.50). This
+lack of support left parents feeling devalued and significantly impacted their mental health: “It has put me
+through a lot of stress, they have turned my life upside down” (Redfern, 2013, p.50). In cases of adoption
+disruption, where the child returned to care, most adoptive parents believed that with the right support,
+they could have continued caring for the child (Cowan, 2022).
+Sub-Theme 2.3: Parents Who Understand, and Parents Who Do Not
+For adoptive and foster parents, a support network of other adoptive and foster parents was
+considered vital. These parents understood their struggles, offered advice, and were non-judgmental;
+“Like foster parent friends, they're really nice to have because they understand what you're going through.
+So, when you're telling them something, they're not like looking at you crazy” (Smith, 2024, p.98). Some
+parents found advice from fellow adoptive and foster parents more valuable than that from professionals
+(Riggs, 2021).
+While this support was positive, it also highlighted judgment from biological parents who lacked
+the same understanding:
+I just don’t go to social events with him ... it wasn’t good for anybody, having him hitting his cousins,
+biting people, kicking off, punching his parents in front of people ... the looks and their opinions of you. So
+yeah, just stopped seeing people (Agius et al., 2024, p.158).
+Many parents distanced themselves from family and friends, avoiding discussions about their
+struggles: “Some of these things I would never discuss with my other friends... people just wouldn’t get it
+unless they are adopters” (Duncan et al., 2024b, p.175). This was to protect themselves from stigma and
+to shield their child from negative reputations (Lyttle et al., 2021).
+Theme Three: Challenges With the Interplay of Attachment, Relationships and Parental Identity
+This theme discusses relational difficulties for adoptive and foster parents, concerning the parentchild attachment, their relationship with themselves as parents, and their relationship with others. While
+
+[Página 15]
+the sub-themes within this theme are closely related, they have been presented separately to reflect
+distinct dimensions of these relational and emotional challenges. All 11 papers contributed to this theme,
+which includes four sub-themes.
+Sub-Theme 3.1: Barriers to Building Parent-Child Attachment
+Parents understood the importance of building the parent-child attachment, especially given the
+relational and attachment difficulties children brought from their early experiences. Developing this
+attachment boosted parents' confidence and positively impacted the child: “The more you care, the better
+you can parent, the more attached they are and the more they heal” (Nesmith & Hartley, 2022, p.1141).
+As the relationship developed, trauma-related symptoms lessened, and the child’s emotions and behaviors
+improved (Smith, 2024).
+However, parents reported that trauma often hindered attachment: “It is like the trauma is always
+present, always waiting to spring out and get you. It drives a wedge between me and [my foster child]”
+(Riggs, 2021, p.5). Constant challenging behaviors, rejection, and testing of the parental bond made
+building an unconditional attachment difficult (Cowan, 2022; Tremblay & Pagé, 2023). Despite investing
+all their energy, parents still faced rejection:
+What [adoptive father] went through was a real sense of failure... When Alexander was taken into the
+secure unit, the first night [adoptive father] lay in bed and sobbed and sobbed and sobbed nearly all night.
+Yet Alexander will say, ‘dad didn’t love me’ ...[adoptive father]’s heart broke (Cowan, 2022, p.198).
+Sub-Theme 3.2: Parents' Relationships with Themselves as Parents
+The 11 studies highlighted how living with a traumatised child impacted parents' sense of self and
+identity. Parents struggled with guilt and shame, or feeling like a "failure” when trauma-related symptoms
+were challenging (Lyttle et al., 2021, p.342); “I end up feeling like I’m failing, if I can’t get through to
+him then I’m obviously doing something wrong” (Duncan et al., 2024b, p.176). Some parents recognised
+
+[Página 16]
+these feelings as symptoms of burnout or compassion fatigue, which impaired their ability to be what they
+perceived as “good” parents (Boeding, 2024, p.176).
+Parents' prior expectations of themselves often led to frustration when they couldn't meet them: “I
+thought I would be an earth mother, very liberal, not telling anyone off ...I am far more shouty than I ever
+thought I would be” (Duncan et al., 2024b, p.176). In some cases, parents set unrealistically high
+expectations to overcompensate for their child's early experiences, leading to self-neglect: “Do I think I
+did a great job? Absolutely. Do I think that it was in any way, shape, or form healthy for me? Absolutely
+not. Like I depleted all my resources on caring for her” (Boeding, 2024, p.166).
+Sub-Theme 3.3: Grief For the Family Life They Were Expecting
+Many parents expressed feelings of grief and loss for the family life they were expecting prior to
+adopting or fostering; “You’re sad for what should’ve been, and you know that’s not gonna happen”
+(Agius et al., 2024, p.157). This was both a grief for the parent they wanted to be, and a grief for their
+dreamed-for child (Tremblay & Pagé, 2023). Anger towards everything the child had put them through
+led to feelings of regret (Riggs, 2021), and resentment (Boeding, 2024). This led to conflicting feelings of
+love and wanting to care for their child, with feelings of dislike and a need to distance self; “I love him, I
+love that child, I really love him…But at the same time, I hate him sometimes! I really hate him too!"
+(Tremblay and Pagé, 2023, p.698);
+And I remember she was really upset over it, and she came to me and was like ‘What should I do?’ And it
+was like I just had this really weird experience where I was like ‘I don’t like you right now. I don’t really
+want to help you’ (Boeding, 2024, p.167).
+Sub-Theme 3.4: Negative Impacts on Other Relationships
+Parents reported negative impacts on other important relationships in their life due to having a
+lack of time and energy to nurture these relationships. Parents felt that when they were not physically with
+the child then they were talking about the child; “[Child] was the topic of conversation for months, and I
+
+[Página 17]
+was tired of it. In my head, my friends were tired of it. I don't know if they really were. But it was
+constant” (Boeding, 2024, p.166).
+Adoptive and foster parents also expressed guilt over the impact on their biological children,
+fearing neglect: “Your birth children could turn around and say, ‘I had a really bad childhood, we had
+foster children, and my parents neglected us’” (Redfern, 2013, p.57). Some also struggled to meet the
+needs of aging parents (Smith, 2024). Relationship strain between couples was common, with conflicts
+about parenting approaches and both partners' exhaustion (Tremblay & Pagé, 2023). Of the seven couples
+in Lyttle and colleagues’ (2021) study, three had separated, and the rest reported relationship strain.
+Theme Four: Balancing Compassion, Sacrifice and Heartbreak
+This theme explores how parents balance their ability for compassion through understanding their
+child’s trauma experience with sacrificing their own needs. It explores the heartbreak of the anger felt
+towards those responsible for hurting the child and when placement disruption is inevitable, as well as
+what drives and motivates parents to carry on through the heartbreak. While this theme includes five subthemes, they have been presented separately to reflect the emotional depth and distinct, yet interrelated,
+coping processes identified across the studies. All eleven papers contributed to this theme, which includes
+five sub-themes.
+Sub-Theme 4.1: Compassion - Separating the Child from the Behavior
+Parents spoke about how gaining an understanding of what their child had been through helped
+them develop insight into their child’s behaviors (Duncan et al., 2024b). This insight worked as a coping
+mechanism for the parents, allowing themselves to separate the child from the behaviors; “Separating
+behaviors from who the child actually is” (Painter, 2018, p.55). It also helped the parents understand that
+the behaviors were not aimed at them personally, rather at who or what they may symbolize; “I can
+depersonalize it a bit, to know that they are reacting more about their birth mother than me; I am just a
+symbol for her” (Duncan et al., 2024b, p.174);
+
+[Página 18]
+His father was in prison. So, he saw me as a replacement for his father, which he didn’t want… I was sort
+of usurping his dad’s place if you like. He resented that in me… It took years to work through that (Painter,
+2018, p.56).
+Sub-Theme 4.2: Child’s Needs Come at the Expense of Own Needs
+The importance of self-care was discussed, with parents acknowledging it as a vital coping mechanism to
+maintain their ability to parent their child and hold compassion;
+Well, it helps me be a better parent. Yeah, because like like I said, if I cannot handle my emotions and my
+stress level not gonna be able to handle them. So I make sure that I've got my stuff together before I try to
+parent my children (Smith, 2024, p.97).
+However, ensuring that time was given for self-care was a challenge, with many parents explaining they
+had no time for self-care between caring for the demanding needs of their child; “Self-care was
+nonexistent, just nonexistent. Everything I did was trying to take care of them, figure out how to for us to
+function” (Boeding, 2024, p.165). Some parents described these sacrifices as life-limiting, with their
+whole lives now revolving around the needs of the child (Riggs, 2021).
+Sub-Theme 4.3: Anger and Resentment Towards Those Who Hurt the Child
+Feelings of anger and resentment towards the biological family who had harmed the child were
+common. There was a sense that these feelings were a coping mechanism in some way, to have
+somewhere to direct the difficult feelings they had from managing the child’s trauma-related challenges;
+“I feel anger in that the legacy for these children and what they have to manage in their daily life as a
+result of early life neglect and abuse” (Duncan et al., 2024b, p.174). There was also a sense of a shift of
+worldview from hearing about the things children had been put through; “Anger at the shitty people who
+have done these kids wrong, like at this horrible world that would let this happen” (Boeding, 2024,
+p.161).
+Sub-Theme 4.4: Driven and Motivated to Make a Difference Despite the Challenges
+
+[Página 19]
+Many parents found motivation in observing the positive impacts they were making and
+witnessing progress in their child, despite all of the challenges (Duncan et al., 2024b). Some parents
+spoke about not noticing these positive impacts at the time, but on reflection or from hearing children
+express how significant their influence was, they realised the extent of their impact;
+He talked to us about things he’d done, that we never thought were particularly important. What a
+wonderful time he had had. We’d gone through absolute hell with that lad!... But you suddenly realize you
+do have an effect on these children (Painter, 2018, p.46).
+There was a sense of determination amongst the parents that they would not be another person to
+let these children down, despite the self-sacrifices they were making; “It’s a responsibility I have taken on
+and I wouldn’t give up…we’re all that she has” (Lyttle et al., 2021, p.342). And even if they are not the
+perfect parents, they will always be better than where the children have come from; “As bad as we are at
+this some days, our worst is better than some kids have on their very best days” (Nesmith & Hartley,
+2022, p.1142).
+Sub-Theme 4.5: When Placement Disruption Becomes Inevitable
+Placement disruption refers to the end of an adoption or foster placement before intended. Parents
+whose placements disrupted described conflicting feelings of relief, guilt, and heartbreak;
+It was a mixture of relief and sorrow... you’re relieved to be able to go take your shower alone...but… you
+say to yourself, ‘ah my god, I didn’t adopt him to send him back into foster care’... but at the same time, it
+was the solution (Tremblay & Pagé, 2023, p.698).
+For some, disruption was necessary to protect themselves; “We were basically just in survival
+mode” (Boeding, 2024, p.168); “if [child] had stayed it would have broke us … we were just so
+exhausted” (Lyttle et al., 2021, p.342).
+Discussion
+
+[Página 20]
+This review synthesizes findings from 11 papers on adoptive and foster parents’ experiences of
+secondary trauma and compassion fatigue, highlighting both direct and indirect trauma experienced due to
+caring for traumatised children. The included papers, nine of which were published in the past three years,
+highlight the ongoing and evolving challenges faced by adoptive and foster parents. The metaethnography process generated four themes: 1) parenting while navigating the complexities of trauma, 2)
+underestimating the challenges parents face, 3) challenges with the interplay of attachment, relationships
+and parental identity, and 4) balancing compassion, sacrifice and heartbreak.
+No clear distinctions were found between papers focusing on secondary trauma, vicarious trauma,
+or compassion fatigue. The terms “direct trauma” and “filial trauma” also appeared, all describing
+overlapping symptoms from similar experiences. This lack of distinction could, at least in part, be a
+product of the qualitative methodology used in these studies, which were designed to be exploratory and
+inductive. Each study aimed to capture the subjective experiences and meanings of participants, which
+may not fit neatly into fixed categories, and different individuals and groups may interpret and describe
+their experiences in varying ways. This reinforces the importance of developing clear yet inclusive
+definitions that acknowledge how parents themselves describe and understand their experiences, while
+promoting consistency in how these concepts are understood by researchers, clinicians, and those with
+lived experience. Other reviews of different populations report similar challenges with the
+interchangeable use of these terms, suggesting that clearer understanding could lead to more research and
+effective support for at-risk populations (Ormiston, Nygaard & Apgar, 2022; Rauvola, Vega & Lavigne,
+2019).
+Moreover, while the focus was on secondary trauma and related constructs, participants’
+accounts frequently included broader caregiving, relational, and systemic challenges that extend beyond
+traditional trauma frameworks, making it difficult to separate trauma-specific experiences from other
+aspects of parenting children who had experienced trauma.
+Impact of Trauma Symptoms
+
+[Página 21]
+In this review, the term “trauma symptoms” refers to both the children’s behaviors that the
+parents understood as resulting from early childhood trauma (such as, violence, rejection and emotional
+dysregulation), and the emotional and cognitive responses of the parents themselves (such as, feelings of
+hopelessness, negative self-image and decreased compassion). While the child’s behaviors may not
+always meet diagnostic criteria for PTSD, the parents and study authors understood these within a traumainformed lens, shaped by their knowledge of the child’s early experiences (Whitt-Woosley et al., 2020).
+Similarly, the impact on parents is interpreted within a secondary trauma and compassion fatigue
+framework, recognising the strain of empathizing with their child’s trauma, and responding empathically
+to challenging behaviors (Leung et al., 2023).The trauma symptoms parents faced had a profound impact
+on their lives and relationships, aligning with existing research (Barrett, Polly-Almanza & Orsi, 2021).
+Many parents felt negatively about their sense of self and their role as parents, often labeling themselves
+as “bad parents”. The constant, overwhelming nature of the child’s needs led to feelings of isolation,
+leaving less time and energy for other relationships. Parents stopped attending social events due to fear of
+judgment about their child’s unpredictable behavior. Family relationships suffered, with some couples
+either breaking up or nearing separation. Parents worried about the effects on their biological children,
+concerned they felt neglected or subjected to abuse from their sibling. Professional lives were also
+disrupted, with many parents having to quit work to meet their child’s needs. These experiences align
+with recent research (Hanlon et al., 2021; Hunsley, Ekas, & Crawley, 2021).
+Experiencing trauma symptoms from their child adds a complex layer to the impact on parents.
+Parents described conflicting feelings, torn between deep love and a desire to care for their child, while
+simultaneously feeling anger and the urge to avoid or distance themselves from their child (Tremblay and
+Pagé, 2023). Parents also reported that the child’s trauma acted as a barrier to building the parent-child
+relationship - specifically, the behaviors they understood as trauma-related (e.g. rejection, emotional
+dysregulation). They acknowledged the importance of developing this bond to improve outcomes for the
+
+[Página 22]
+child, although parents found the constant challenging behaviors and the rejection they faced from the
+children made it difficult (Cowan, 2022).The wider literature also notes these complex, overwhelming
+feelings in carers, which can threaten caregiving relationships (Browning, 2020), as well as lead to
+feelings of guilt and shame (Lyttle et al., 2021).
+Tremblay and Pagé (2023) argue that the term secondary trauma is insufficient to fully capture
+the complexity of the unique experiences these parents face. The authors argue that the additional
+challenges, such as conflicting feelings of love while also hating or fearing your child, are beyond the
+scope of secondary trauma as is defined in literature concerning nurses and other healthcare professionals.
+This critique highlights the value of qualitative research in critically examining and expanding established
+concepts. While terms like secondary trauma are becoming more widely used, the challenges in defining
+them consistently in existing literature underscore the importance of qualitative studies in offering a more
+nuanced, context-specific understanding of these concepts.
+While some emotional and cognitive challenges described by parents, such as exhaustion,
+reduced compassion, and feelings of hopelessness, may overlap with general caregiving stressors, the
+studies situate these experiences within the specific context of trauma. Parents related these impacts
+directly to caring for children with significant trauma histories, particularly exposure to trauma-related
+behaviors like rejection, violence, and emotional dysregulation. This distinction is important because
+prolonged exposure to another’s trauma in caregiving can lead to secondary trauma and compassion
+fatigue symptoms that extend beyond typical parenting stressors (Bride et al., 2004; Whitt-Woosley et al.,
+2020).
+Moreover, participants described broader challenges, including systemic frustrations, and both
+identity and relational challenges, that do not always fit traditional trauma frameworks. From a social
+constructivist perspective, it is important to honor how parents interpret these experiences, often through a
+trauma-informed lens. Given the high prevalence of trauma among fostered and adopted children (Lyttle
+
+[Página 23]
+et al., 2021), trauma-informed approaches remain essential, while also recognizing the need for flexible,
+context-sensitive models that better capture the complex realities of caregiving in these contexts.
+The need for improved support
+Parents described the difficulties of navigating the impacts of trauma symptoms when feeling that
+the extent of their difficulties were misunderstood or underestimated. Feeling misunderstood by
+professionals and the public perpetuates parents' isolation, stigma, and negative self-perceptions, as well
+as limiting both the availability and effectiveness of support from services like social care and health
+services. One participant in Mallette et al. (2020) suggested social workers should receive the same
+training as parents to maintain consistency in caregiving, which is consistent with the current review’s
+finding that parents desire professionals to have a deeper understanding of the challenges they face.
+As in this review, other qualitative literature also finds that informal support from fellow adoptive
+and foster parents is invaluable in reducing stress and improving placement stability (Piel et al., 2017),
+but formal support is still necessary. The importance of practical support from social care services such as
+respite care and financial support is highlighted, as well as emotional support through therapy or
+counselling for parents (Piel et al., 2017). Access to comprehensive support packages, combining formal
+and informal resources, can improve parents' confidence, mental health, and relationships with their
+children, leading to better outcomes for families (Fisher, Van Ryzin & Gunnar, 2011; Mallette, Almond
+& Leonard, 2020).
+Research and Clinical Implications
+The findings of this review highlight important clinical and research implications. Firstly, the
+review emphasizes the need for further research to deepen the understanding of the challenges faced by
+adoptive and foster parents and the profound impact these challenges have on their lives, mental health
+and wellbeing, and relationships. Specifically, there is a gap in research focused on effective interventions
+that address the unique challenges faced by these parents. Future studies should prioritize high-quality
+
+[Página 24]
+research on trauma-related experiences in adoptive and foster parents and evaluate the effectiveness of
+existing support systems.
+From a clinical perspective, this review underscores the need for targeted interventions to support
+adoptive and foster parents in managing trauma-related symptoms. Existing systematic reviews of
+interventions for adoptive parents, such as parent-child relationship-focused interventions (Drozd et al.,
+2018) and family-based therapies (Purrington et al., 2024), have reported some positive outcomes,
+although both highlight poor methodological quality and high risk of bias, urging caution in interpreting
+these findings (Drozd et al., 2018; Purrington et al., 2024).
+Neither of the aforementioned reviews explored interventions specifically addressing forms of
+trauma in adoptive and foster parents. The National Institute for Health and Care Excellence (NICE) in
+the UK recommends psychological therapy as a treatment for PTSD in children and adults; the
+recommended therapies include trauma-focused Cognitive Behavioral Therapy (CBT) and Eye Movement
+Desensitization and Reprocessing (EMDR; NICE, 2024). NICE guidelines do not specifically mention
+secondary trauma, although they do recognise that PTSD may develop from witnessing traumatic events,
+additionally to experiencing them (NICE, 2018). A systematic review investigating interventions for
+work-related trauma found that trauma-focused psychological therapy such as CBT and EMDR, as
+recommended by NICE, are effective for reducing PTSD symptoms and increasing likelihood of returning
+to work (Torchalla & Strehlau, 2018). Additionally, Tsouvelas and colleagues (2019) found group EMDR
+to be effective in reducing symptoms of secondary trauma in professionals working with traumatised
+children. Given the evidence base, these therapies could be adapted to address secondary trauma in
+adoptive and foster parents. Considering the significant challenges these parents face, and the increasing
+numbers of children in care alongside the decreasing number of available caregivers, it is critical that
+effective support strategies for adoptive and foster parents are prioritized and developed urgently.
+Strengths and Limitations of this Review
+
+[Página 25]
+One of the key strengths of this review is how it highlights that trauma is understood and
+experienced differently by different stakeholders, including adoptive and foster parents themselves. A
+clearer view of these varying perspectives is essential for developing trauma-informed interventions and
+support that truly respond to the complex and nuanced realities of caregiving.
+However, there are limitations to consider. The discussed inconsistencies in the definitions of
+secondary trauma and compassion fatigue, and their interchangeable use. The review also identified other
+terms, such as “filial trauma”, that describe similar symptoms and experiences. As a result, there may be
+additional relevant research that employs terms not identified in this review. While this lack of
+standardization in definitions reflects the complex, context-dependent nature of these concepts, it also
+presents a challenge in ensuring all relevant studies are included in reviews such as this. Future research
+should focus on exploring how these concepts are understood and experienced across different social,
+cultural, and relational contexts, recognising that their meanings may differ according to individual
+experiences, and that such diversity enriches our understanding of these complex phenomena and
+emphasizes the need for continued exploration in this area.
+In addition, the often broad or non-specific use of trauma-related terms across literature may
+dilute the clinical and theoretical value. Without careful distinction, there is a risk that trauma responses
+are conflated with the significant yet distinct emotional strain and parenting stress commonly experienced
+by adoptive and foster parents. These parents often face additional pressures, such as navigating complex
+attachment difficulties, managing behavioural challenges linked to early trauma, and working within
+professional systems, which, although trauma-related, may not always amount to clinical trauma
+responses per se. Blurring these boundaries may hinder the development of targeted interventions and
+obscure important differences in how support should be tailored to meet the varying needs of caregivers.
+It is also worth noting that all papers included in this review were conducted in Western
+countries, with the majority being the UK or USA making the results heavily biased on Western culture.
+It may be that systems and services vary in other countries and cultures. Adoption and fostering practices,
+
+[Página 26]
+as well as conceptions of family and the role of state intervention in child welfare, differ across
+jurisdictions. These factors may affect both the experiences of adoptive and foster parents and the
+availability of support services. Future research examining outcomes for parents and children in other
+countries may help inform policies and practice.
+Conclusion
+This systematic meta-ethnography review synthesized 11 papers exploring adoptive and foster
+parents’ experiences of secondary trauma and compassion fatigue, highlighting the profound impact on
+their lives and relationships. The findings emphasize the need for more research to further understand
+parents’ challenges, particularly their experiences of direct and indirect trauma as a result of parenting
+traumatised children.The review also highlights the lack of adequate preparation and on-going support from
+services which perpetuates the challenges parents face, and their feelings of self-doubt and isolation.
+Addressing the specific needs of caregivers could improve outcomes for both the parents and the children,
+leading to less placement difficulties and disruption. It is crucial that future research prioritizes the
+development of targeted interventions and support systems for adoptive and foster families.
+
+[Página 27]

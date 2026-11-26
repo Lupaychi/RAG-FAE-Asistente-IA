@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F066",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Internacional)",
+  "titulo": "Enhancing Foster Parent Training with Parent-Child Interaction Therapy: Evidence from a Randomized Field Experiment",
+  "autores": "Mersky, J. P. et al.",
+  "anio": "2015",
+  "pais": "EE.UU.",
+  "doi": "",
+  "url_original": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4788597/",
+  "url_final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4788597/",
+  "tipo_acceso": "OTRO",
+  "metodo_extraccion": "Solo_Ficha_Matriz_Original",
+  "licencia_o_condicion": "Metadatos Bibliográficos",
+  "idioma": "en",
+  "nivel_contenido": "solo_metadatos",
+  "num_paginas": 0,
+  "num_palabras_texto_extraido": 0,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Enhancing Foster Parent Training with Parent-Child Interaction Therapy: Evidence from a Randomized Field Experiment\nAutor/Institución: Mersky, J. P. et al. (2015) | País: EE.UU.\nSección: Autocuidado y Bienestar (Internacional)\nObjetivo / Aporte: Evaluar PCIT adaptada como complemento a formación habitual.\nMuestra y Metodología: 129 díadas cuidador-NNA | Ensayo aleatorizado de campo\nHallazgos y Bienestar: PCIT breve y extendida redujeron significativamente estrés parental y mejoraron prácticas de crianza.\nBurnout / Trauma Secundario: No mide burnout/ETS; reduce estrés parental.\nRecomendaciones Prácticas FAE: Incluir entrenamiento experiencial basado en evidencia y herramientas de regulación/parentalidad.",
+  "texto_extraido": "",
+  "bibliografia_documento": ""
+}

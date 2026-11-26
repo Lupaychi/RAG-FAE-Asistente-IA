@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F080",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Internacional)",
+  "titulo": "Points of foster parent stress in the system: A qualitative interpretive meta-synthesis",
+  "autores": "Findley, E. & Praetorius, R. T.",
+  "anio": "2023",
+  "pais": "Internacional",
+  "doi": "10.1016/j.childyouth.2023.106966",
+  "url_original": "https://doi.org/10.1016/j.childyouth.2023.106966",
+  "url_final": "https://doi.org/10.1016/j.childyouth.2023.106966",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "Solo_Ficha_Matriz_Original",
+  "licencia_o_condicion": "Metadatos Bibliográficos",
+  "idioma": "en",
+  "nivel_contenido": "solo_metadatos",
+  "num_paginas": 0,
+  "num_palabras_texto_extraido": 0,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Points of foster parent stress in the system: A qualitative interpretive meta-synthesis\nAutor/Institución: Findley, E. & Praetorius, R. T. (2023) | País: Internacional\nSección: Autocuidado y Bienestar (Internacional)\nObjetivo / Aporte: Sintetizar cualitativamente puntos de estrés de padres de acogida dentro del sistema.\nMuestra y Metodología: 21 estudios cualitativos; 572 padres de acogida | Meta-síntesis interpretativa cualitativa\nHallazgos y Bienestar: Cuatro focos: reconocimiento/inclusión, falta de apoyo, falta de información y estrés de crianza.\nBurnout / Trauma Secundario: No ETS específico; estrés sistémico como foco directo.\nRecomendaciones Prácticas FAE: FAE debe reducir estresores sistémicos: información, inclusión en decisiones, respuesta profesional y soporte.",
+  "texto_extraido": "",
+  "bibliografia_documento": ""
+}

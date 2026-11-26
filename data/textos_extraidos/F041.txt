@@ -1,0 +1,18 @@
+=== FUENTE F041 | CATEGORÍA: CAT-02 | NIVEL: resumen_abstract | IDIOMA: en ===
+TÍTULO: Lindhiem, O., y Dozier, M. (2007). Caregiver commitment to foster children: The role of child behavior. Child Abuse & Neglect, 31(4), 361–374. https://doi.org/10.1016/j.chiabu.2006.12.003
+AUTOR: Lindhiem, O., y Dozier, M (2007)
+DOI: 10.1016/j.chiabu.2006.12.003
+URL: https://doi.org/10.1016/j.chiabu.2006.12.003
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Lindhiem, O., y Dozier, M. (2007). Caregiver commitment to foster children: The role of child behavior. Child Abuse & Neglect, 31(4), 361–374. https://doi.org/10.1016/j.chiabu.2006.12.003
+Autor/Institución: Lindhiem, O., y Dozier, M (2007) | País: Internacional
+Sección: Familias de acogida: compromiso, duelo y acompañamiento
+Objetivo / Aporte: Factores del niño asociados al compromiso de quienes acogen.
+Muestra y Metodología:  | Documento/estudio según fuente
+Hallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.
+Burnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.
+Recomendaciones Prácticas FAE: Factores del niño asociados al compromiso de quienes acogen.
+
+--- CONTENIDO EXTRAÍDO (RESUMEN_ABSTRACT) ---
+<h4>Objective</h4>This study aimed to examine the association between child behavior problems and caregiver commitment to their child in a group of young foster children.<h4>Method</h4>The sample consisted of 102 caregiver-child dyads from the greater Baltimore area. Child behavior was assessed using the Child Behavior Checklist [CBCL; Achenbach, T. M. (1991). Manual for the Child Behavior Checklist/4-8 and 1991 profile. Burlington, VT: University of Vermont, Department of Psychiatry; Achenbach, T. M. (1992). Manual for the Child Behavior Checklist/2-3 and 1992 profile. Burlington, VT: University of Vermont, Department of Psychiatry], and caregiver commitment was assessed using a semi-structured interview known as the "This is My Baby" Interview [Bates, B., & Dozier, M. (1998). "This Is My Baby"coding manual. Unpublished manuscript, University of Delaware, Newark]. For a sub-sample of the dyads (N=76), we examined caregiver commitment and parent-reported child behavior at two time points in order to examine the stability of a caregiver's commitment over time and to examine the direction of the association between the two variables.<h4>Results</h4>Overall, caregiver reported child behavior was significantly associated with caregiver commitment. Both caregiver reported child behavior and caregiver commitment were highly stable over an 11-month period. When we examined the data over time, the effect of caregiver reported child behavior at time 1 on caregiver commitment at time 2 was not significantly larger than the effect of caregiver commitment at time 1 on caregiver reported child behavior at time 2. As a result, we were not able to determine the direction of the association between caregiver reported child behavior and caregiver commitment.<h4>Conclusions</h4>Our results indicate that caregiver reported child behavior is significantly associated with caregiver commitment to their foster children, even after controlling for factors including age of entry into foster care and time in placement.

@@ -1,0 +1,16 @@
+=== FUENTE F080 | CATEGORÍA: CAT-02 | NIVEL: solo_metadatos | IDIOMA: en ===
+TÍTULO: Points of foster parent stress in the system: A qualitative interpretive meta-synthesis
+AUTOR: Findley, E. & Praetorius, R. T. (2023)
+DOI: 10.1016/j.childyouth.2023.106966
+URL: https://doi.org/10.1016/j.childyouth.2023.106966
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Points of foster parent stress in the system: A qualitative interpretive meta-synthesis
+Autor/Institución: Findley, E. & Praetorius, R. T. (2023) | País: Internacional
+Sección: Autocuidado y Bienestar (Internacional)
+Objetivo / Aporte: Sintetizar cualitativamente puntos de estrés de padres de acogida dentro del sistema.
+Muestra y Metodología: 21 estudios cualitativos; 572 padres de acogida | Meta-síntesis interpretativa cualitativa
+Hallazgos y Bienestar: Cuatro focos: reconocimiento/inclusión, falta de apoyo, falta de información y estrés de crianza.
+Burnout / Trauma Secundario: No ETS específico; estrés sistémico como foco directo.
+Recomendaciones Prácticas FAE: FAE debe reducir estresores sistémicos: información, inclusión en decisiones, respuesta profesional y soporte.
+

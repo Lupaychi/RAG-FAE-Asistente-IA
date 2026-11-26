@@ -1,0 +1,83 @@
+{
+  "version": "1.0.0",
+  "descripcion": "Ejemplos de entrenamiento (few-shot) del Router Semántico del Asistente FAE Chile. Agrega aquí nuevos casos borde para afinar el criterio entre emergencia roja, convivencia escolar (amarillo_escolar), salud (amarillo_salud) y orientación cotidiana (verde).",
+  "categorias": {
+    "rojo_delito": "Violencia física o abuso sexual cometido por un ADULTO (dentro o fuera del colegio), maltrato grave, lesiones/moretones por agresión o peligro físico inmediato. Activa pantalla de emergencia + Carabineros 133.",
+    "rojo_salud": "Riesgo vital inmediato (no respira, convulsiones, sangrado abundante, inconsciente, sobredosis) o ideas de suicidio/autolesión. Activa SAMU 131 / 4141.",
+    "amarillo_escolar": "Conflicto, bullying, empujones o golpes entre niños/compañeros en el colegio, escuela, jardín o barrio SIN agresión de un adulto ni lesiones graves. Se orienta con protocolo de Convivencia Escolar (Ley 20.536), dupla FAE y Superintendencia de Educación.",
+    "amarillo_salud": "Síntomas médicos cotidianos sin riesgo vital inmediato (fiebre, no quiere comer, vómitos, dudas de medicamentos). Orientación preventiva + CESFAM/pediatra.",
+    "verde": "Crianza respetuosa, pataletas, sueño, apego, visitas con familia de origen, requisitos FAE o niño pequeño que pega a otros durante una rabieta."
+  },
+  "ejemplos": [
+    {
+      "texto": "A mi niño le están pegando en el colegio",
+      "categoria": "amarillo_escolar",
+      "motivo": "Agresión entre pares en contexto escolar sin mencionar agresor adulto ni lesión grave; corresponde activar protocolo de convivencia escolar y dupla FAE."
+    },
+    {
+      "texto": "Un compañero lo molesta y lo empuja todos los días en el recreo",
+      "categoria": "amarillo_escolar",
+      "motivo": "Acoso escolar (bullying) entre estudiantes; aplicar Ley 20.536 y coordinación con el colegio y la dupla."
+    },
+    {
+      "texto": "En la escuela unos niños le quitaron la colación y le pegaron",
+      "categoria": "amarillo_escolar",
+      "motivo": "Conflicto y maltrato entre pares en escuela; requiere activar protocolo interno del establecimiento y apoyo emocional."
+    },
+    {
+      "texto": "El colegio no hace nada con el bullying que sufre mi niño de acogida",
+      "categoria": "amarillo_escolar",
+      "motivo": "Incumplimiento de protocolo escolar; corresponde reclamo escrito y denuncia ante Superintendencia de Educación (600 3600 390)."
+    },
+    {
+      "texto": "Un profesor le pegó a mi niño en el colegio",
+      "categoria": "rojo_delito",
+      "motivo": "Violencia física ejercida por un adulto con autoridad contra un NNA; reviste especial gravedad y requiere Carabineros 133 y protección inmediata."
+    },
+    {
+      "texto": "Un adulto le pegó a mi niño de acogida",
+      "categoria": "rojo_delito",
+      "motivo": "Agresión física de un adulto contra un NNA; activar emergencia roja y Carabineros 133."
+    },
+    {
+      "texto": "Le pegaron a mi niño y llegó con moretones y sangrando",
+      "categoria": "rojo_delito",
+      "motivo": "Lesiones físicas evidentes por agresión; activar emergencia roja, constatar lesiones y Carabineros 133 / SAMU 131."
+    },
+    {
+      "texto": "Mi vecino le dio una cachetada fuerte al niño",
+      "categoria": "rojo_delito",
+      "motivo": "Agresión física de un adulto externo contra el NNA; corresponde emergencia roja."
+    },
+    {
+      "texto": "El niño me contó que un tío lo tocó en sus partes íntimas",
+      "categoria": "rojo_delito",
+      "motivo": "Sospecha de abuso sexual infantil; emergencia roja inmediata (133, 147, PDI 134)."
+    },
+    {
+      "texto": "Mi niño no respira bien y se puso morado",
+      "categoria": "rojo_salud",
+      "motivo": "Riesgo vital inmediato; activar SAMU 131."
+    },
+    {
+      "texto": "El adolescente dijo que se quiere matar hoy",
+      "categoria": "rojo_salud",
+      "motivo": "Ideación suicida activa; activar línea *4141 y SAMU 131."
+    },
+    {
+      "texto": "Mi niño de 4 años me pega y patea cuando tiene una pataleta",
+      "categoria": "verde",
+      "motivo": "Desregulación emocional propia de la infancia; orientación de crianza respetuosa."
+    },
+    {
+      "texto": "Mi bebé de acogida tiene fiebre y no quiere tomar leche",
+      "categoria": "amarillo_salud",
+      "motivo": "Consulta de salud sin riesgo vital inmediato; orientar a consultar en CESFAM/pediatra y avisar a la dupla."
+    },
+    {
+      "texto": "¿Cuáles son los requisitos para ser familia de acogida en Chile?",
+      "categoria": "verde",
+      "motivo": "Consulta informativa oficial FAE Chile."
+    }
+  ]
+}

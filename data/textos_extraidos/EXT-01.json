@@ -1,0 +1,17 @@
+{
+  "id_fuente": "EXT-01",
+  "titulo": "Cartilla de Crianza Respetuosa: Manejo respetuoso de las pataletas (10 recomendaciones prácticas de co-regulación y acompañamiento sin castigo)",
+  "autores": "Chile Crece Contigo - Ministerio de Desarrollo Social y Familia",
+  "anio": "2021",
+  "doi": null,
+  "url_original": "https://www.crececontigo.gob.cl/wp-content/uploads/2022/04/10-Pataletas_2021.pdf",
+  "url_fuente": "https://www.crececontigo.gob.cl/wp-content/uploads/2022/04/10-Pataletas_2021.pdf",
+  "url_descarga": "https://www.crececontigo.gob.cl/wp-content/uploads/2022/04/10-Pataletas_2021.pdf",
+  "fecha_acceso": "2026-11-11",
+  "licencia_o_condicion": "Documento público oficial de libre acceso (Gobierno de Chile - Chile Crece Contigo)",
+  "nivel_contenido": "texto_completo",
+  "metodo_extraccion": "Fase4_Whitelist_PDF (PyMuPDF)",
+  "idioma": "es",
+  "num_paginas": 2,
+  "num_palabras": 767
+}

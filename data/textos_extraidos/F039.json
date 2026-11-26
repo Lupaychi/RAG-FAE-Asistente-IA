@@ -1,0 +1,27 @@
+{
+  "id_fuente": "F039",
+  "categoria_id": "CAT-02",
+  "seccion": "Familias de acogida: compromiso, duelo y acompañamiento",
+  "titulo": "Dozier, M., y Lindhiem, O. (2006). This is my child: Differences among foster parents in commitment to their young children. Child Maltreatment, 11(4), 338–345.",
+  "autores": "Dozier, M., y Lindhiem, O",
+  "anio": "2006",
+  "pais": "Internacional",
+  "doi": "10.1177/1077559506291263",
+  "url_original": "https://pubmed.ncbi.nlm.nih.gov/17043318/",
+  "url_final": "https://doi.org/10.1177/1077559506291263",
+  "tipo_acceso": "PUBMED",
+  "metodo_extraccion": "API_Official_Abstract (Crossref/OpenAlex/EuropePMC)",
+  "licencia_o_condicion": "https://journals.sagepub.com/page/policies/text-and-data-mining-license",
+  "idioma": "en",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 158,
+  "origenes_matriz": [
+    "Matriz_FAE_transiciones_USS(Transiciones)",
+    "Matriz_referencias_virtuales",
+    "Referencias_virtuales_DOCX"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Dozier, M., y Lindhiem, O. (2006). This is my child: Differences among foster parents in commitment to their young children. Child Maltreatment, 11(4), 338–345.\nAutor/Institución: Dozier, M., y Lindhiem, O (2006) | País: Internacional\nSección: Familias de acogida: compromiso, duelo y acompañamiento\nObjetivo / Aporte: El compromiso de la familia acogedora predice estabilidad; tensiona la idea de “no vincularse” en el acogimiento transitorio.\nMuestra y Metodología:  | Documento/estudio según fuente\nHallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.\nBurnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.\nRecomendaciones Prácticas FAE: El compromiso de la familia acogedora predice estabilidad; tensiona la idea de “no vincularse” en el acogimiento transitorio.",
+  "texto_extraido": "In this study, the authors examined variables associated with foster mothers’ level of commitment to their young foster children, who ranged in age from 5 months to 5 years. Commitment was assessed using a semistructured interview known as the “This Is My Baby” interview (TIMB; Bates &amp; Dozier, 1998). Among 84 foster parent-child dyads, foster mothers who had fostered more children previously showed lower levels of commitment than did foster mothers who had fostered fewer children. Commitment also was associated with child age at placement, with foster parents showing higher levels of commitment to children who were placed at younger ages than to children who were placed at older ages. Commitment predicted the stability of the relationship, with higher levels of commitment associated with a greater likelihood of adoption or long-term placement. These results suggest the importance of designing a child welfare system that will enhance caregivers’ ability to commit to the children for whom they provide care.",
+  "bibliografia_documento": ""
+}

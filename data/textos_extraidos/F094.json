@@ -1,0 +1,25 @@
+{
+  "id_fuente": "F094",
+  "categoria_id": "CAT-04",
+  "seccion": "USS / recurso técnico",
+  "titulo": "¿Cómo abordar crisis emocionales? Apoyo para familias de acogida de niños y niñas de entre 0 a 5 años considerando el contexto de acogimiento",
+  "autores": "Sabat Agurto, C.",
+  "anio": "2023",
+  "pais": "Chile",
+  "doi": "",
+  "url_original": "https://www.researchgate.net/publication/377076132_COMO_ABORDAR_CRISIS_EMOCIONALES_APOYO_PARA_FAMILIAS_DE_ACOGIDA_DE_NINOS_Y_NINAS_DE_ENTRE_0_A_5_ANOS_CONSIDERANDO_EL_CONTEXTO_DE_ACOGIMIENTO_COMO_ABORDAR_CRISIS_EMOCIONALES",
+  "url_final": "https://www.researchgate.net/publication/377076132_COMO_ABORDAR_CRISIS_EMOCIONALES_APOYO_PARA_FAMILIAS_DE_ACOGIDA_DE_NINOS_Y_NINAS_DE_ENTRE_0_A_5_ANOS_CONSIDERANDO_EL_CONTEXTO_DE_ACOGIMIENTO_COMO_ABORDAR_CRISIS_EMOCIONALES",
+  "tipo_acceso": "OTRO",
+  "metodo_extraccion": "OpenAlex_Alternative_Search",
+  "licencia_o_condicion": "Resumen Académico Abierto",
+  "idioma": "es",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 263,
+  "origenes_matriz": [
+    "Matriz_FAE_transiciones_USS(USS_preparacion_previa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: ¿Cómo abordar crisis emocionales? Apoyo para familias de acogida de niños y niñas de entre 0 a 5 años considerando el contexto de acogimiento\nAutor/Institución: Sabat Agurto, C. (2023) | País: Chile\nSección: USS / recurso técnico\nObjetivo / Aporte: Entregar herramientas a familias de acogida para comprender y abordar crisis emocionales en niños y niñas de 0 a 5 años.\nMuestra y Metodología: Guía técnica; no aplica muestra | Guía de apoyo elaborada en proyecto IPSUSS-USS\nHallazgos y Bienestar: Fortalece competencias del cuidador y anticipación de crisis, reduciendo incertidumbre en la etapa inicial.\nBurnout / Trauma Secundario: No mide burnout/ETS; puede operar como recurso preventivo frente a estrés del cuidador.\nRecomendaciones Prácticas FAE: Entregar la guía antes del ingreso del NNA y practicar estrategias de co-regulación, comprensión del trauma y respuesta a crisis como parte de la preparación.",
+  "texto_extraido": "La presente investigación, analiza las experiencias de familias de origen que lograron la reunificación familiar con sus hijos/as durante su participación en Programas Familia de Acogida (FAE) de la provincia de Concepción en años 2023 y 2024, mediante el reconocimiento de las problemáticas familiares que originaron el cuidado alternativo de los niños, niñas y/o adolescentes (NNA); comprendiendo los procesos de resiliencia familiar e identificando, los factores que contribuyeron al logro de una reunificación familiar exitosa de niños, niñas y/o adolescentes durante el proceso de intervención del Programa FAE, realizando finalmente, una descripción del proceso de adaptación familiar tras el retorno de los niños/as y/o adolescentes a vivir bajo el cuidado de su familia de origen. Se utilizó el método cualitativo desde un diseño fenomenológico, para conocer las experiencias de las familias de origen en primera persona, mediante la entrevista semiestructurada como técnica de recolección de la información. Los/las participantes del estudio se escogieron previamente a través de criterios de selección, correspondientes a padres/madres que mantienen el cuidado personal de sus hijos/as, posterior a un mínimo de seis meses de egreso de programas FAE de la provincia de Concepción, por causal de reunificación familiar. El análisis de datos se llevó a cabo con la ayuda del software informático ATLAS.Ti., cuya interpretación mediante el análisis de contenido permitió dar respuesta a los objetivos propuestos. Dentro de las limitaciones del presente estudio cualitativo, se encuentra el tamaño de la muestra siendo un grupo reducido en términos de alcance del programa, pudiendo acceder en futuras investigaciones a una muestra mayor que permita enriquecer la diversidad de resultados.",
+  "bibliografia_documento": ""
+}

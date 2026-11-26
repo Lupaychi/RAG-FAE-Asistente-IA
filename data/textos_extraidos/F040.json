@@ -1,0 +1,27 @@
+{
+  "id_fuente": "F040",
+  "categoria_id": "CAT-02",
+  "seccion": "Familias de acogida: compromiso, duelo y acompañamiento",
+  "titulo": "Edelstein, S. B., Burge, D., y Waterman, J. (2001). Helping foster parents cope with separation, loss, and grief. Child Welfare, 80(1), 5–25.",
+  "autores": "Edelstein, S. B., Burge, D., y Waterman, J",
+  "anio": "2001",
+  "pais": "Internacional",
+  "doi": "",
+  "url_original": "https://pubmed.ncbi.nlm.nih.gov/11197061/",
+  "url_final": "https://pubmed.ncbi.nlm.nih.gov/11197061/",
+  "tipo_acceso": "PUBMED",
+  "metodo_extraccion": "EuropePMC_PubMed_Abstract",
+  "licencia_o_condicion": "PubMed Public Abstract",
+  "idioma": "en",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 103,
+  "origenes_matriz": [
+    "Matriz_FAE_transiciones_USS(Transiciones)",
+    "Matriz_referencias_virtuales",
+    "Referencias_virtuales_DOCX"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Edelstein, S. B., Burge, D., y Waterman, J. (2001). Helping foster parents cope with separation, loss, and grief. Child Welfare, 80(1), 5–25.\nAutor/Institución: Edelstein, S. B., Burge, D., y Waterman, J (2001) | País: Internacional\nSección: Familias de acogida: compromiso, duelo y acompañamiento\nObjetivo / Aporte: Orientaciones para acompañar el duelo de las familias acogedoras (momento post acogimiento de la guía).\nMuestra y Metodología:  | Documento/estudio según fuente\nHallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.\nBurnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.\nRecomendaciones Prácticas FAE: Orientaciones para acompañar el duelo de las familias acogedoras (momento post acogimiento de la guía).",
+  "texto_extraido": "Major changes in planning for children in foster care have resulted in significant changes in the roles of and expectations for foster parents, accompanied by even less attention to the issues of foster families' grief and loss. This article focuses on (1) the many ways foster parents encounter loss and grief on a continuous basis; (2) factors that affect the intensity of the loss and the healthy expression and resolution of grief; (3) problems that can result when the grief of foster parents is not adequately addressed; and (4) ways in which professionals can be helpful to these caregivers around loss and grief.",
+  "bibliografia_documento": ""
+}

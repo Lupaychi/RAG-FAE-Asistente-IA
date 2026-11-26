@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F075",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Internacional)",
+  "titulo": "Exploration of factors associated with secondary traumatic stress in foster parents",
+  "autores": "Whitt-Woosley, A., Sprang, G. & Eslinger, J.",
+  "anio": "2020",
+  "pais": "EE.UU.",
+  "doi": "10.1016/j.childyouth.2020.105361",
+  "url_original": "https://doi.org/10.1016/j.childyouth.2020.105361",
+  "url_final": "https://doi.org/10.1016/j.childyouth.2020.105361",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "Solo_Ficha_Matriz_Original",
+  "licencia_o_condicion": "Metadatos Bibliográficos",
+  "idioma": "en",
+  "nivel_contenido": "solo_metadatos",
+  "num_paginas": 0,
+  "num_palabras_texto_extraido": 0,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Exploration of factors associated with secondary traumatic stress in foster parents\nAutor/Institución: Whitt-Woosley, A., Sprang, G. & Eslinger, J. (2020) | País: EE.UU.\nSección: Autocuidado y Bienestar (Internacional)\nObjetivo / Aporte: Analizar ETS y factores de riesgo/protección en padres de acogida.\nMuestra y Metodología: 1.213 participantes | Encuesta cuantitativa; regresión jerárquica\nHallazgos y Bienestar: ETS significativo; dosis de exposición al trauma infantil predice síntomas; impacto en relaciones y trabajo.\nBurnout / Trauma Secundario: Mide directamente ETS; vinculado a burnout y exposición secundaria.\nRecomendaciones Prácticas FAE: Prevención y tamizaje de ETS, formación informada en trauma y soporte continuo.",
+  "texto_extraido": "",
+  "bibliografia_documento": ""
+}

@@ -1,0 +1,28 @@
+{
+  "id_fuente": "F048",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Chile)",
+  "titulo": "Estrés parental y apoyo social en familias extensas acogedoras chilenas y españolas",
+  "autores": "Jiménez, J. M. & Zavala, M. I.",
+  "anio": "2011",
+  "pais": "Chile/España",
+  "doi": "10.1174/021037011797898458",
+  "url_original": "https://doi.org/10.1174/021037011797898458",
+  "url_final": "https://doi.org/10.1174/021037011797898458",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "API_Official_Abstract (Crossref/OpenAlex/EuropePMC)",
+  "licencia_o_condicion": "other-oa",
+  "idioma": "es",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 174,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)",
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Estrés parental y apoyo social en familias extensas acogedoras chilenas y españolas\nAutor/Institución: Jiménez, J. M. & Zavala, M. I. (2011) | País: Chile/España\nSección: Autocuidado y Bienestar (Chile)\nObjetivo / Aporte: Analizar estrés parental y apoyo social en acogimiento por familia extensa en ambos países.\nMuestra y Metodología: 54 familias/NNA en Chile; 124 en España | Cuantitativo comparativo; PSI-SF y Arizona Social Support Interview Schedule\nHallazgos y Bienestar: Las familias chilenas presentan significativamente más estrés y redes de apoyo más pequeñas/menos satisfactorias.\nBurnout / Trauma Secundario: No mide burnout/ETS; el estrés parental y bajo apoyo son factores de vulnerabilidad del cuidador.\nRecomendaciones Prácticas FAE: Fortalecer redes formales e informales; seguimiento del estrés; apoyo psicosocial diferenciado para familias chilenas.",
+  "texto_extraido": "Este artículo se centra en el análisis del estrés parental y el apoyo social en una muestra de familias acogedoras extensas chilenas y españolas. Estas variables se analizan teniendo en cuenta las principales características de los acogedores, de los menores acogidos y de los acogimientos. La muestra estuvo formada por 54 menores y sus familias acogedoras en Chile y por 124 niños y familias en España. Los instrumentos utilizados fueron una entrevista para acogedores creada al efecto, el Parenting Stress Index (SF) y la Entrevista de Apoyo Social de Arizona. Los resultados muestran un perfil diferenciado en los acogedores y en los acogidos en ambos países que tiende a acentuar la presencia de aspectos negativos en la muestra chilena. Aunque los resultados ponen de relieve niveles normalizados de estrés parental, también indican que las familias chilenas realizan su labor en presencia de niveles de estrés significativamente mayores que las españolas. Así mismo, las familias chilenas tienen una red de apoyo social más pequeña y se muestran menos satisfechas con el apoyo social que reciben.",
+  "bibliografia_documento": ""
+}

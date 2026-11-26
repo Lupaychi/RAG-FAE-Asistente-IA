@@ -1,0 +1,38 @@
+# Variables de entorno y secretos (NUNCA versionar)
+.env
+.env.*
+.env*
+!.env.example
+data/.runtime_accounts.json
+.vercel/
+.vercel
+
+# Dependencias Node.js y builds generados
+node_modules/
+frontend/node_modules/
+dist/
+public/
+
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Cachés locales y temporales
+*.npz
+cache_embeddings_meta.json
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores e IDEs
+.vscode/
+.idea/
+.agents/

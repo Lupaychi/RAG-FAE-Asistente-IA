@@ -1,0 +1,27 @@
+{
+  "id_fuente": "F029",
+  "categoria_id": "CAT-05",
+  "seccion": "Experiencia de NNA, transiciones y estabilidad",
+  "titulo": "Boswell, S., y Cudmore, L. (2014). ‘The children were fine’: Acknowledging complex feelings in the move from foster care into adoption. Adoption & Fostering, 38(1), 5–21.",
+  "autores": "Boswell, S., y Cudmore, L",
+  "anio": "2014",
+  "pais": "Internacional",
+  "doi": "10.1177/0308575914522558",
+  "url_original": "https://scholar.google.com/scholar?q=%E2%80%98The+children+were+fine%E2%80%99%3A+Acknowledging+complex+feelings+in+the+move+from+foster+care+into+adoption",
+  "url_final": "https://doi.org/10.1177/0308575914522558",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "API_Official_Abstract (Crossref/OpenAlex/EuropePMC)",
+  "licencia_o_condicion": "https://journals.sagepub.com/page/policies/text-and-data-mining-license",
+  "idioma": "en",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 209,
+  "origenes_matriz": [
+    "Matriz_FAE_transiciones_USS(Transiciones)",
+    "Matriz_referencias_virtuales",
+    "Referencias_virtuales_DOCX"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Boswell, S., y Cudmore, L. (2014). ‘The children were fine’: Acknowledging complex feelings in the move from foster care into adoption. Adoption & Fostering, 38(1), 5–21.\nAutor/Institución: Boswell, S., y Cudmore, L (2014) | País: Internacional\nSección: Experiencia de NNA, transiciones y estabilidad\nObjetivo / Aporte: Estudio pionero: en la transición, la experiencia emocional del niño (la pérdida de la familia acogedora) se vuelve invisible para los adultos.\nMuestra y Metodología:  | Documento/estudio según fuente\nHallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.\nBurnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.\nRecomendaciones Prácticas FAE: Estudio pionero: en la transición, la experiencia emocional del niño (la pérdida de la familia acogedora) se vuelve invisible para los adultos.",
+  "texto_extraido": "When children move from foster care into adoption the transition tends to take place within a tight timeframe, usually between seven and 14 days, with no contact between the child and the foster carer for several months after the move, if at all. Very little attention or research has been aimed at understanding the rationale for these procedures. Together with social work colleagues in a Looked After Children’s team, two child psychotherapists carried out a piece of qualitative research, interviewing foster carers, adopters and social workers to analyse in detail five children’s moves into adoption. We found that the emotional experience of the child, particularly their experience of losing their foster carer, became less prominent in people’s minds during this transition. It is a highly anxious time for the adults and in the grip of these anxieties they can lose sight of what is happening emotionally for the child. The child’s outward compliance with the move and lack of obvious emotion at losing her or his carers can be interpreted as signs that they are ‘fine’. These research findings are explored in the light of our understanding of attachment and loss in childhood, and of individual and organisational defences against pain and loss. Implications for future practice are discussed.",
+  "bibliografia_documento": ""
+}

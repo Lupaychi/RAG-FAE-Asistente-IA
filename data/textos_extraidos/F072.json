@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F072",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Internacional)",
+  "titulo": "Foster parent self-care: A conceptual model",
+  "autores": "Miller, A. E., Green, T. D. & Lambros, K. M.",
+  "anio": "2019",
+  "pais": "EE.UU.",
+  "doi": "10.1016/j.childyouth.2019.01.014",
+  "url_original": "https://doi.org/10.1016/j.childyouth.2019.01.014",
+  "url_final": "https://doi.org/10.1016/j.childyouth.2019.01.014",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "Solo_Ficha_Matriz_Original",
+  "licencia_o_condicion": "Metadatos Bibliográficos",
+  "idioma": "es",
+  "nivel_contenido": "solo_metadatos",
+  "num_paginas": 0,
+  "num_palabras_texto_extraido": 0,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Foster parent self-care: A conceptual model\nAutor/Institución: Miller, A. E., Green, T. D. & Lambros, K. M. (2019) | País: EE.UU.\nSección: Autocuidado y Bienestar (Internacional)\nObjetivo / Aporte: Proponer un modelo conceptual de autocuidado específico para familias de acogida.\nMuestra y Metodología: No aplica; artículo conceptual | Revisión conceptual/integrativa\nHallazgos y Bienestar: El autocuidado surge de factores internos y externos; no debe reducirse a conductas individuales.\nBurnout / Trauma Secundario: Relaciona autocuidado con prevención de estrés, burnout y enfermedad.\nRecomendaciones Prácticas FAE: Agencias deben asumir responsabilidad en crear condiciones para autocuidado, respiro y apoyo.",
+  "texto_extraido": "",
+  "bibliografia_documento": ""
+}

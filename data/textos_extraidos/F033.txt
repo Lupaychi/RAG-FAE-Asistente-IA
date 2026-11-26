@@ -1,0 +1,42 @@
+=== FUENTE F033 | CATEGORÍA: CAT-05 | NIVEL: texto_completo | IDIOMA: en ===
+TÍTULO: Meakings, S., Ottaway, H., Coffey, A., Palmer, C., Doughty, J., y Shelton, K. (2018). The support needs and experiences of newly formed adoptive families: Findings from the Wales Adoption Study. Adoption & Fostering, 42(1), 58–75. https://doi.org/10.1177/0308575917750824
+AUTOR: Meakings, S., Ottaway, H., Coffey, A., Palmer, C., Doughty, J., y Shelton, K (2018)
+DOI: 10.1177/0308575917750824
+URL: https://research-information.bris.ac.uk/en/publications/the-support-needs-and-experiences-of-newly-formed-adoptive-famili/
+
+--- FICHA BIBLIOGRÁFICA DE MATRIZ ---
+Referencia: Meakings, S., Ottaway, H., Coffey, A., Palmer, C., Doughty, J., y Shelton, K. (2018). The support needs and experiences of newly formed adoptive families: Findings from the Wales Adoption Study. Adoption & Fostering, 42(1), 58–75. https://doi.org/10.1177/0308575917750824
+Autor/Institución: Meakings, S., Ottaway, H., Coffey, A., Palmer, C., Doughty, J., y Shelton, K (2018) | País: Internacional
+Sección: Experiencia de NNA, transiciones y estabilidad
+Objetivo / Aporte: Necesidades de apoyo de familias adoptivas recién formadas y contacto con la familia de acogida previa.
+Muestra y Metodología:  | Documento/estudio según fuente
+Hallazgos y Bienestar: Aporta a preparación, transición, estabilidad, duelo o permanencia; revisar aporte específico.
+Burnout / Trauma Secundario: No siempre evalúa burnout/ETS de forma directa; se incorpora por su relación con carga emocional, pérdidas y transiciones.
+Recomendaciones Prácticas FAE: Necesidades de apoyo de familias adoptivas recién formadas y contacto con la familia de acogida previa.
+
+--- CONTENIDO EXTRAÍDO (TEXTO_COMPLETO) ---
+This article reports on findings from the Wales Adoption Study which used a sequential, mixed-method design to explore the early support needs and experiences of newly formed adoptive families. Ninety-six adoptive parents completed a questionnaire four months post-placement and a sub-sample of 40 parents was interviewed in-depth five months thereafter. The main support needs of the families fell within five key domains: promoting children's health and development; strengthening family relationships; fostering children's identity; managing contact with birth parents and significant others; and financial and legal assistance. While the age and developmental stage of the child placed for adoption often influenced the nature of the support required across the various domains, the need for some form of support in every family was universal. Most, however, were not facing insurmountable difficulties. Arguably, many of the support needs identified could have been anticipated as they illustrate the complexities of ‘normal’ adoptive family life. The implications for social work practice are discussed.
+This is the author accepted manuscript (AAM). The final published version (version of record) is available online via SAGE at http://journals.sagepub.com/doi/10.1177/0308575917750824. Please refer to any applicable terms of use of the publisher.
+Dive into the research topics of 'The support needs and experiences of newly formed adoptive families: findings from the Wales Adoption Study'. Together they form a unique fingerprint.
+title = "The support needs and experiences of newly formed adoptive families: findings from the Wales Adoption Study",
+abstract = "This article reports on findings from the Wales Adoption Study which used a sequential, mixed-method design to explore the early support needs and experiences of newly formed adoptive families. Ninety-six adoptive parents completed a questionnaire four months post-placement and a sub-sample of 40 parents was interviewed in-depth five months thereafter. The main support needs of the families fell within five key domains: promoting children's health and development; strengthening family relationships; fostering children's identity; managing contact with birth parents and significant others; and financial and legal assistance. While the age and developmental stage of the child placed for adoption often influenced the nature of the support required across the various domains, the need for some form of support in every family was universal. Most, however, were not facing insurmountable difficulties. Arguably, many of the support needs identified could have been anticipated as they illustrate the complexities of {\textquoteleft}normal{\textquoteright} adoptive family life. The implications for social work practice are discussed.",
+keywords = "Adoption, support, Wales",
+author = "Sarah Meakings and Heather Ottaway and Amanda Coffey and Claire Palmer and Julie Doughty and Katherine Shelton",
+Research output: Contribution to journal › Article (Academic Journal) › peer-review
+TY - JOUR
+T1 - The support needs and experiences of newly formed adoptive families
+T2 - findings from the Wales Adoption Study
+AU - Meakings, Sarah
+AU - Ottaway, Heather
+AU - Coffey, Amanda
+AU - Palmer, Claire
+AU - Doughty, Julie
+AU - Shelton, Katherine
+PY - 2018/3/1
+Y1 - 2018/3/1
+N2 - This article reports on findings from the Wales Adoption Study which used a sequential, mixed-method design to explore the early support needs and experiences of newly formed adoptive families. Ninety-six adoptive parents completed a questionnaire four months post-placement and a sub-sample of 40 parents was interviewed in-depth five months thereafter. The main support needs of the families fell within five key domains: promoting children's health and development; strengthening family relationships; fostering children's identity; managing contact with birth parents and significant others; and financial and legal assistance. While the age and developmental stage of the child placed for adoption often influenced the nature of the support required across the various domains, the need for some form of support in every family was universal. Most, however, were not facing insurmountable difficulties. Arguably, many of the support needs identified could have been anticipated as they illustrate the complexities of ‘normal’ adoptive family life. The implications for social work practice are discussed.
+AB - This article reports on findings from the Wales Adoption Study which used a sequential, mixed-method design to explore the early support needs and experiences of newly formed adoptive families. Ninety-six adoptive parents completed a questionnaire four months post-placement and a sub-sample of 40 parents was interviewed in-depth five months thereafter. The main support needs of the families fell within five key domains: promoting children's health and development; strengthening family relationships; fostering children's identity; managing contact with birth parents and significant others; and financial and legal assistance. While the age and developmental stage of the child placed for adoption often influenced the nature of the support required across the various domains, the need for some form of support in every family was universal. Most, however, were not facing insurmountable difficulties. Arguably, many of the support needs identified could have been anticipated as they illustrate the complexities of ‘normal’ adoptive family life. The implications for social work practice are discussed.
+KW - Adoption
+KW - support
+KW - Wales
+UR - https://www.scopus.com/pages/publications/85044435554

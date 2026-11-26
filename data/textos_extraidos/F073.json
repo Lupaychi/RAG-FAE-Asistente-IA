@@ -1,0 +1,26 @@
+{
+  "id_fuente": "F073",
+  "categoria_id": "CAT-02",
+  "seccion": "Autocuidado y Bienestar (Internacional)",
+  "titulo": "Placement disruption in foster care: Children's behavior, foster parent support, and parenting experiences",
+  "autores": "Leathers, S. J., Spielfogel, J. E., Geiger, J., Barnett, J. & Vande Voort, B. L.",
+  "anio": "2019",
+  "pais": "EE.UU.",
+  "doi": "10.1016/j.chiabu.2019.03.012",
+  "url_original": "https://doi.org/10.1016/j.chiabu.2019.03.012",
+  "url_final": "https://doi.org/10.1016/j.chiabu.2019.03.012",
+  "tipo_acceso": "DOI",
+  "metodo_extraccion": "API_Official_Abstract (Crossref/OpenAlex/EuropePMC)",
+  "licencia_o_condicion": "https://www.elsevier.com/tdm/userlicense/1.0/",
+  "idioma": "en",
+  "nivel_contenido": "resumen_abstract",
+  "num_paginas": 1,
+  "num_palabras_texto_extraido": 253,
+  "origenes_matriz": [
+    "Matriz_autocuidado_2026",
+    "Matriz_FAE_transiciones_USS(Matriz_completa)"
+  ],
+  "ficha_bibliografica_matriz": "Referencia: Placement disruption in foster care: Children's behavior, foster parent support, and parenting experiences\nAutor/Institución: Leathers, S. J., Spielfogel, J. E., Geiger, J., Barnett, J. & Vande Voort, B. L. (2019) | País: EE.UU.\nSección: Autocuidado y Bienestar (Internacional)\nObjetivo / Aporte: Identificar factores asociados a experiencias parentales difíciles y ruptura de acogimiento.\nMuestra y Metodología: 139 cuidadores de NNA de 8–14 años con múltiples movimientos previos | Seguimiento prospectivo 2 años; regresiones\nHallazgos y Bienestar: Problemas conductuales, riesgo a otros, bajo apoyo y estrés se asocian con experiencias más difíciles y ruptura.\nBurnout / Trauma Secundario: No ETS; estrés y bajo apoyo son factores centrales.\nRecomendaciones Prácticas FAE: Intervenir en estrés del cuidador, soporte social/profesional y manejo de conductas complejas.",
+  "texto_extraido": "<h4>Background</h4>The majority of children in foster care 24 months or longer experience three or more placements. Children's behavior problems are a primary contributor to multiple moves, but little is known about how behavior problems and other stressors lead to disruptions. This study focused on foster parents' experiences of parenting a child at risk for moves using the determinants of parenting model (Belsky, 1984) to identify potential correlates of difficult parenting experiences and placement disruption.<h4>Objective</h4>To identify factors associated with difficult parenting experiences and placement disruption.<h4>Participants</h4>Foster parents (N = 139) caring for children age 8-14 in long term foster care with a history of two or more moves were randomly selected in a large Midwestern state in the U.S.<h4>Methods</h4>Participants completed a 90-minute telephone interview (86% response rate). Placement moves were tracked prospectively for two years. Parenting experiences and disruption were analyzed using multiple and logistic regression.<h4>Results</h4>Results support aspects of the determinants of parenting model. Behavior problems, children's risk to others, low support, and stress were significantly associated with more difficult parenting experiences (βs = .28, .22, .18, .19, respectively, ps < .05), and more difficult parenting experiences strongly predicted placement disruption (p < .01). Risk to others also predicted disruption before including parenting experiences, with this association becoming nonsignificant after including parenting experiences. Unexpectedly, African American foster parents had a higher risk for disruption, despite more positive parenting experiences.<h4>Conclusions</h4>These findings support attending to foster parents' parenting experiences, children's risk to others, social support and stress to better support placements of children at risk for disruption.",
+  "bibliografia_documento": ""
+}
