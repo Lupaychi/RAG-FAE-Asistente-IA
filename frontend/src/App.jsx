@@ -115,20 +115,9 @@ function getConvStorageKey(session) {
   return `fae_convs_${session.email || session.name || 'familia'}`;
 }
 
-function loadGuestSessionMessages() {
+function clearLegacyGuestStorage() {
   try {
-    const raw = sessionStorage.getItem(GUEST_SESSION_STORAGE_KEY);
-    const parsed = raw ? JSON.parse(raw) : [];
-    return Array.isArray(parsed) ? parsed : [];
-  } catch {
-    return [];
-  }
-}
-
-function saveGuestSessionMessages(msgs) {
-  try {
-    if (!msgs || msgs.length === 0) sessionStorage.removeItem(GUEST_SESSION_STORAGE_KEY);
-    else sessionStorage.setItem(GUEST_SESSION_STORAGE_KEY, JSON.stringify(msgs));
+    sessionStorage.removeItem(GUEST_SESSION_STORAGE_KEY);
   } catch {}
 }
 
@@ -165,6 +154,7 @@ export default function App() {
 
   useEffect(() => {
     try { localStorage.removeItem(STORAGE_SESSION_KEY); } catch {}
+    clearLegacyGuestStorage();
     const rawSlug =
       typeof window !== 'undefined'
         ? window.location.pathname.replace(/^\/+|\/+$/g, '')
@@ -355,8 +345,7 @@ export default function App() {
     if (session?.mode === 'familia') {
       syncFamilyConversationsFromServer();
     } else if (session?.mode === 'abierto') {
-      const guestMsgs = loadGuestSessionMessages();
-      if (guestMsgs.length > 0) setMessages(guestMsgs);
+      clearLegacyGuestStorage();
     }
   }, [session?.mode, session?.email]);
 
@@ -366,10 +355,8 @@ export default function App() {
       setConversations([]);
       setMessages([]);
       syncFamilyConversationsFromServer();
-    } else if (nextSession.mode === 'abierto') {
-      setConversations([]);
-      setMessages(loadGuestSessionMessages());
     } else {
+      clearLegacyGuestStorage();
       setConversations([]);
       setMessages([]);
     }
@@ -379,14 +366,9 @@ export default function App() {
 
   // Sincronizar la conversación activa:
   // - Modo familia: cifrada en servidor (/api/familia/conversaciones/:id, 90 días) + caché local
-  // - Modo invitado: solo en sessionStorage del navegador (ADR-10, jamás al servidor)
+  // - Modo invitado (sin cuenta): jamás guarda información ni en servidor ni en storage del navegador
   const persistThread = (convId, nextMessages, firstTitle) => {
-    if (!session) return;
-    if (session.mode === 'abierto') {
-      saveGuestSessionMessages(nextMessages);
-      return;
-    }
-    if (session.mode !== 'familia') return;
+    if (!session || session.mode !== 'familia') return;
 
     const title = firstTitle.slice(0, 64);
     setConversations((prev) => {
@@ -421,11 +403,22 @@ export default function App() {
     setMobileMenuOpen(false);
   };
 
-  // HU-56: Botón «Inicio» persistente — vuelve a temas sugeridos sin perder la conversación en curso
+  // HU-56: Botón «Inicio» persistente
+  // - Con cuenta (familia): vuelve a temas sugeridos sin perder la conversación guardada
+  // - Sin cuenta (invitado): no guarda información; limpia la pantalla y vuelve al inicio
   const handleGoHome = () => {
     if (voiceMode) stopVoiceConversation();
     setVoiceMode(false);
-    setShowHomeView(true);
+    if (session?.mode !== 'familia') {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+      setSpeakingId(null);
+      clearLegacyGuestStorage();
+      setMessages([]);
+      setActiveConvId(null);
+      setShowHomeView(false);
+    } else {
+      setShowHomeView(true);
+    }
     setMobileMenuOpen(false);
   };
 
@@ -457,11 +450,11 @@ export default function App() {
   const handleClearGuestConversation = () => {
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
     setSpeakingId(null);
-    saveGuestSessionMessages([]);
+    clearLegacyGuestStorage();
     setMessages([]);
     setActiveConvId(null);
     setShowHomeView(false);
-    showToast('Conversación borrada de este navegador.');
+    showToast('Conversación limpiada.');
   };
 
   // HU-25: Descargar todas las conversaciones y datos propios en JSON (PRI-04)
@@ -1094,7 +1087,7 @@ export default function App() {
 
   const puenteWordCount = puenteDraft.trim().split(/\s+/).filter(Boolean).length;
   const isEmpty = messages.length === 0 || showHomeView;
-  const hasPausedConversation = showHomeView && messages.length > 0;
+  const hasPausedConversation = session?.mode === 'familia' && showHomeView && messages.length > 0;
   const stageSuggestions = useMemo(() => {
     if (session?.mode !== 'familia' || !session?.perfil?.tramo_edad) return [];
     const tramo = String(session.perfil.tramo_edad).trim();
@@ -1110,7 +1103,7 @@ export default function App() {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ portal: isAdminRoute ? 'admin' : 'familia' }),
     }).catch(() => {});
-    saveGuestSessionMessages([]);
+    clearLegacyGuestStorage();
     setSpeakingId(null);
     setActiveConvId(null);
     setMessages([]);
@@ -1209,11 +1202,11 @@ export default function App() {
               {session.mode !== 'familia' ? (
                 <div>
                   <p className="recent-empty">
-                    Solo en esta pestaña. Al cerrarla, el chat se borra automáticamente.
+                    Sin cuenta no se guarda historial ni información. Crea una cuenta si deseas conservar tus conversaciones.
                   </p>
                   {messages.length > 0 && (
                     <button type="button" className="sidebar-mini-btn" onClick={handleClearGuestConversation}>
-                      Borrar conversación
+                      Limpiar pantalla
                     </button>
                   )}
                 </div>
