@@ -170,10 +170,6 @@ export default function App() {
         ? window.location.pathname.replace(/^\/+|\/+$/g, '')
         : '';
 
-    const checkSession = fetch('/api/auth/me', { credentials: 'include' })
-      .then((r) => (r.ok ? r.json() : null))
-      .catch(() => null);
-
     const checkPortal =
       rawSlug && !rawSlug.includes('/') && rawSlug !== 'admin' && rawSlug !== 'backoffice'
         ? fetch(`/api/auth/portal-access?slug=${encodeURIComponent(rawSlug)}`, { credentials: 'include' })
@@ -181,9 +177,10 @@ export default function App() {
             .catch(() => ({ allowed: false }))
         : Promise.resolve({ allowed: false });
 
-    Promise.all([checkSession, checkPortal])
-      .then(([d, portalRes]) => {
-        if (portalRes?.allowed) {
+    checkPortal
+      .then((portalRes) => {
+        const isAdminPortal = Boolean(portalRes?.allowed);
+        if (isAdminPortal) {
           setIsAdminRoute(true);
           setAdminPortalSlug(rawSlug);
           // Inyectar meta robots noindex en la ruta privada de administración
@@ -198,10 +195,21 @@ export default function App() {
           window.history.replaceState(null, '', '/');
         }
 
+        // Consultar EXCLUSIVAMENTE la sesión del portal actual (aísla pestaña pública de pestaña admin)
+        const portalParam = isAdminPortal ? 'admin' : 'familia';
+        return fetch(`/api/auth/me?portal=${portalParam}`, { credentials: 'include' })
+          .then((r) => (r.ok ? r.json() : null))
+          .catch(() => null)
+          .then((d) => ({ d, isAdminPortal }));
+      })
+      .then(({ d, isAdminPortal }) => {
         if (d?.authenticated && d.user) {
           const u = d.user;
+          const isBackofficeUser = u.rol !== 'familia';
+          // Defensa en profundidad: jamás cargar sesión backoffice en la web pública ni familia en la ruta admin
+          if (isAdminPortal !== isBackofficeUser) return;
           setSession({
-            mode: u.rol === 'familia' ? 'familia' : 'backoffice',
+            mode: isBackofficeUser ? 'backoffice' : 'familia',
             id: u.id,
             rol: u.rol,
             name: u.nombre,
@@ -1096,7 +1104,12 @@ export default function App() {
 
   const handleExitDemo = () => {
     if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-    fetch('/api/auth/logout', { method: 'POST', credentials: 'include' }).catch(() => {});
+    fetch('/api/auth/logout', {
+      method: 'POST',
+      credentials: 'include',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ portal: isAdminRoute ? 'admin' : 'familia' }),
+    }).catch(() => {});
     saveGuestSessionMessages([]);
     setSpeakingId(null);
     setActiveConvId(null);
@@ -1130,7 +1143,7 @@ export default function App() {
             onOpenHelp={() => openSereneEmergency('general_rojo', 'general')}
           />
         )
-      ) : session.mode === 'backoffice' ? (
+      ) : isAdminRoute && session.mode === 'backoffice' ? (
         <BackofficePanel
           session={session}
           theme={theme}

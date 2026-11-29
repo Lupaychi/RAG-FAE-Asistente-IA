@@ -90,7 +90,7 @@ async function httpReq(method, urlPath, { body = null, cookie = '' } = {}) {
 
 function extractSessionCookie(setCookieArr) {
   for (const c of setCookieArr || []) {
-    if (c.startsWith('fae_session=')) return c.split(';')[0];
+    if (c.startsWith('fae_session=') || c.startsWith('fae_admin_session=')) return c.split(';')[0];
   }
   return '';
 }
@@ -434,6 +434,30 @@ test('4. [RNF-11 / RNF-12 / PRI-09] Matriz RBAC con cuentas reales, 2FA TOTP est
   assert.equal((await httpReq('GET', '/api/auth/auditoria', { cookie: admCookie })).status, 200);
   assert.equal((await httpReq('PUT', '/api/backoffice/parametros', { cookie: admCookie, body: { radio_busqueda_km: 2 } })).status, 200);
   assert.equal((await httpReq('GET', '/api/familia/conversaciones', { cookie: admCookie })).status, 403, 'Admin jamás puede leer chats');
+
+  // Aislamiento de pestañas: con sesión admin activa, la web pública (/api/auth/me?portal=familia) NO debe abrir admin
+  assert.ok(admCookie.startsWith('fae_admin_session='), 'Admin debe usar cookie dedicada fae_admin_session');
+  const pubWithOnlyAdmin = await httpReq('GET', '/api/auth/me?portal=familia', { cookie: admCookie });
+  assert.equal(pubWithOnlyAdmin.json.authenticated, false, 'La web pública jamás debe abrir sesión admin');
+
+  // Coexistencia simultánea en el mismo navegador: pestaña familia + pestaña admin funcionan en paralelo sin pisarse
+  const bothCookies = `${famCookie}; ${admCookie}`;
+  const meFamBoth = await httpReq('GET', '/api/auth/me?portal=familia', { cookie: bothCookies });
+  const meAdmBoth = await httpReq('GET', '/api/auth/me?portal=admin', { cookie: bothCookies });
+  assert.equal(meFamBoth.json.authenticated, true);
+  assert.equal(meFamBoth.json.user.rol, 'familia');
+  assert.equal(meAdmBoth.json.authenticated, true);
+  assert.equal(meAdmBoth.json.user.rol, 'admin_tecnico');
+  assert.equal((await httpReq('GET', '/api/familia/conversaciones', { cookie: bothCookies })).status, 200);
+  assert.equal((await httpReq('GET', '/api/backoffice/nube-palabras', { cookie: bothCookies })).status, 200);
+
+  // Cerrar sesión solo en admin no revoca ni borra la cookie de familia
+  const logoutAdminOnly = await httpReq('POST', '/api/auth/logout', { cookie: bothCookies, body: { portal: 'admin' } });
+  assert.equal(logoutAdminOnly.status, 200);
+  assert.ok(logoutAdminOnly.setCookie.some((c) => c.startsWith('fae_admin_session=;')));
+  assert.equal(logoutAdminOnly.setCookie.some((c) => c.startsWith('fae_session=;')), false);
+  const famStillAlive = await httpReq('GET', '/api/auth/me?portal=familia', { cookie: famCookie });
+  assert.equal(famStillAlive.json.authenticated, true);
 
   // Curador con 2FA válido -> 200 nube, 403 parámetros, 403 conversaciones
   const curLogin = await httpReq('POST', '/api/auth/login', {

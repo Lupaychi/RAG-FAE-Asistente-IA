@@ -70,7 +70,7 @@ router.delete('/cuenta', async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
   try {
     await eliminarCuentaYConversacionesFamiliaPersistente(req.sessionUser.cuentaId);
-    clearSessionCookies(res);
+    clearSessionCookies(res, { scope: 'familia' });
     return res.status(204).end();
   } catch (err) {
     console.error('[familia/cuenta DELETE]', err?.message);

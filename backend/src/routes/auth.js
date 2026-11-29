@@ -39,7 +39,9 @@ router.get('/portal-access', (req, res) => {
 
 router.get('/me', (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
-  const sess = resolveSessionFromRequest(req);
+  const rawPortal = String(req.query?.portal || '').trim().toLowerCase();
+  const scope = rawPortal === 'admin' ? 'admin' : rawPortal === 'familia' ? 'familia' : 'any';
+  const sess = resolveSessionFromRequest(req, Date.now(), { scope });
   if (!sess) {
     return res.json({ ok: true, authenticated: false, user: null });
   }
@@ -130,7 +132,8 @@ router.post('/login', async (req, res) => {
       });
     }
 
-    setSessionCookies(res, result.session.rawToken, result.session.rawCsrf, result.session.ttlMs);
+    const cookieScope = result.account.rol === 'familia' ? 'familia' : 'admin';
+    setSessionCookies(res, result.session.rawToken, result.session.rawCsrf, result.session.ttlMs, { scope: cookieScope });
     return res.json({
       ok: true,
       user: {
@@ -151,8 +154,10 @@ router.post('/login', async (req, res) => {
 });
 
 router.post('/logout', (req, res) => {
-  revokeSessionFromRequest(req);
-  clearSessionCookies(res);
+  const rawPortal = String(req.body?.portal || req.query?.portal || '').trim().toLowerCase();
+  const scope = rawPortal === 'admin' ? 'admin' : rawPortal === 'familia' ? 'familia' : 'all';
+  revokeSessionFromRequest(req, { scope });
+  clearSessionCookies(res, { scope });
   res.setHeader('Cache-Control', 'no-store');
   return res.json({ ok: true });
 });

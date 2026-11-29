@@ -8,6 +8,8 @@ import {
 
 const SESSION_COOKIE_NAME = 'fae_session';
 const CSRF_COOKIE_NAME = 'fae_csrf';
+const ADMIN_SESSION_COOKIE_NAME = 'fae_admin_session';
+const ADMIN_CSRF_COOKIE_NAME = 'fae_admin_csrf';
 const MAX_FAILED_ATTEMPTS = 5;
 const LOCKOUT_MS = 15 * 60 * 1000;
 const RECOVERY_TTL_MS = 60 * 60 * 1000;
@@ -308,19 +310,33 @@ function buildCookieHeader(name, value, { maxAgeSec, httpOnly = true }) {
   return attrs.join('; ');
 }
 
-export function setSessionCookies(res, rawSessionToken, rawCsrfToken, maxAgeMs) {
+export function setSessionCookies(res, rawSessionToken, rawCsrfToken, maxAgeMs, { scope = 'familia' } = {}) {
   const sec = Math.floor(maxAgeMs / 1000);
-  res.setHeader('Set-Cookie', [
-    buildCookieHeader(SESSION_COOKIE_NAME, rawSessionToken, { maxAgeSec: sec, httpOnly: true }),
-    buildCookieHeader(CSRF_COOKIE_NAME, rawCsrfToken, { maxAgeSec: sec, httpOnly: false }),
-  ]);
+  const isAdmin = scope === 'admin';
+  const sessionCookie = isAdmin ? ADMIN_SESSION_COOKIE_NAME : SESSION_COOKIE_NAME;
+  const csrfCookie = isAdmin ? ADMIN_CSRF_COOKIE_NAME : CSRF_COOKIE_NAME;
+  const cookies = [
+    buildCookieHeader(sessionCookie, rawSessionToken, { maxAgeSec: sec, httpOnly: true }),
+    buildCookieHeader(csrfCookie, rawCsrfToken, { maxAgeSec: sec, httpOnly: false }),
+  ];
+  res.setHeader('Set-Cookie', cookies);
 }
 
-export function clearSessionCookies(res) {
-  res.setHeader('Set-Cookie', [
-    buildCookieHeader(SESSION_COOKIE_NAME, '', { maxAgeSec: 0, httpOnly: true }),
-    buildCookieHeader(CSRF_COOKIE_NAME, '', { maxAgeSec: 0, httpOnly: false }),
-  ]);
+export function clearSessionCookies(res, { scope = 'all' } = {}) {
+  const cookies = [];
+  if (scope === 'familia' || scope === 'all') {
+    cookies.push(
+      buildCookieHeader(SESSION_COOKIE_NAME, '', { maxAgeSec: 0, httpOnly: true }),
+      buildCookieHeader(CSRF_COOKIE_NAME, '', { maxAgeSec: 0, httpOnly: false }),
+    );
+  }
+  if (scope === 'admin' || scope === 'all') {
+    cookies.push(
+      buildCookieHeader(ADMIN_SESSION_COOKIE_NAME, '', { maxAgeSec: 0, httpOnly: true }),
+      buildCookieHeader(ADMIN_CSRF_COOKIE_NAME, '', { maxAgeSec: 0, httpOnly: false }),
+    );
+  }
+  res.setHeader('Set-Cookie', cookies);
 }
 
 function signTokenPayload(payloadB64) {
@@ -371,9 +387,7 @@ export function createSessionForAccount(account, { mfaVerificado = false, nowMs 
   return { rawToken, rawCsrf, record, ttlMs };
 }
 
-export function resolveSessionFromRequest(req, nowMs = Date.now()) {
-  const cookies = parseCookies(req);
-  const rawToken = cookies[SESSION_COOKIE_NAME];
+function resolveRawSessionToken(rawToken, nowMs = Date.now()) {
   if (!rawToken || typeof rawToken !== 'string') return null;
 
   // 1. Verificar firma criptográfica HMAC-SHA256 antes de aceptar cualquier cookie (evita falsificación)
@@ -439,9 +453,29 @@ export function resolveSessionFromRequest(req, nowMs = Date.now()) {
   return sess;
 }
 
-export function revokeSessionFromRequest(req) {
+export function resolveSessionFromRequest(req, nowMs = Date.now(), { scope = 'any' } = {}) {
   const cookies = parseCookies(req);
-  const rawToken = cookies[SESSION_COOKIE_NAME];
+
+  if (scope === 'familia') {
+    const famSess = resolveRawSessionToken(cookies[SESSION_COOKIE_NAME], nowMs);
+    return famSess && famSess.rol === 'familia' ? famSess : null;
+  }
+
+  if (scope === 'admin') {
+    const adminSess = resolveRawSessionToken(cookies[ADMIN_SESSION_COOKIE_NAME], nowMs);
+    if (adminSess && BACKOFFICE_ROLES.has(adminSess.rol)) return adminSess;
+    // Compatibilidad con cookies previas o tests que inyectan token backoffice en fae_session
+    const legacySess = resolveRawSessionToken(cookies[SESSION_COOKIE_NAME], nowMs);
+    return legacySess && BACKOFFICE_ROLES.has(legacySess.rol) ? legacySess : null;
+  }
+
+  return (
+    resolveRawSessionToken(cookies[SESSION_COOKIE_NAME], nowMs) ||
+    resolveRawSessionToken(cookies[ADMIN_SESSION_COOKIE_NAME], nowMs)
+  );
+}
+
+function revokeRawToken(rawToken) {
   if (!rawToken) return;
   const dotIdx = rawToken.indexOf('.');
   if (dotIdx > 0) {
@@ -451,6 +485,16 @@ export function revokeSessionFromRequest(req) {
     } catch {}
   }
   sessionsByHash.delete(sha256Hex(rawToken));
+}
+
+export function revokeSessionFromRequest(req, { scope = 'all' } = {}) {
+  const cookies = parseCookies(req);
+  if (scope === 'familia' || scope === 'all') {
+    revokeRawToken(cookies[SESSION_COOKIE_NAME]);
+  }
+  if (scope === 'admin' || scope === 'all') {
+    revokeRawToken(cookies[ADMIN_SESSION_COOKIE_NAME]);
+  }
 }
 
 function validateStrongPassword(password) {
@@ -762,8 +806,22 @@ export function attachSession(req, _res, next) {
 }
 
 export function requireRoles(...allowedRoles) {
+  const wantsBackoffice = allowedRoles.some((r) => BACKOFFICE_ROLES.has(r));
+  const wantsFamily = allowedRoles.includes('familia');
+
   return (req, res, next) => {
-    const user = req.sessionUser || resolveSessionFromRequest(req);
+    let user = null;
+    if (wantsBackoffice && !wantsFamily) {
+      user =
+        resolveSessionFromRequest(req, Date.now(), { scope: 'admin' }) ||
+        resolveSessionFromRequest(req, Date.now(), { scope: 'familia' });
+    } else if (wantsFamily && !wantsBackoffice) {
+      user =
+        resolveSessionFromRequest(req, Date.now(), { scope: 'familia' }) ||
+        resolveSessionFromRequest(req, Date.now(), { scope: 'admin' });
+    } else {
+      user = req.sessionUser || resolveSessionFromRequest(req);
+    }
     if (!user) {
       return res.status(401).json({ ok: false, error: 'Debes iniciar sesión para acceder a este recurso.' });
     }
