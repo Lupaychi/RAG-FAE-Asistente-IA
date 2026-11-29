@@ -204,6 +204,43 @@ test('1. [PRI-13 / HU-55] Georreferenciación 2 km: 0 coordenadas en tráfico HT
       limite: 3,
     });
     assert.ok(paCarab.principales[0].distancia_km < 2.0, `Esperaba comisaría < 2 km, llegó ${paCarab.principales[0].distancia_km}`);
+
+    // Filtro estricto por categoría (Carabineros vs Urgencias vs CESFAM vs Mejor Niñez) sin mezclar rubros
+    const soloCarabPa = filtrarYOrdenarEstablecimientos({
+      registros: rmData.registros,
+      userLat: null,
+      userLon: null,
+      comunaFiltro: 'Puente Alto',
+      categoriaFiltro: 'carabineros',
+    }).resultados;
+    assert.ok(soloCarabPa.length > 0 && soloCarabPa.every((r) => r.tipo === 'comisaria' || r.tipo === 'pdi'));
+
+    const soloCesfamPa = filtrarYOrdenarEstablecimientos({
+      registros: rmData.registros,
+      userLat: null,
+      userLon: null,
+      comunaFiltro: 'Puente Alto',
+      categoriaFiltro: 'cesfam',
+    }).resultados;
+    assert.ok(soloCesfamPa.length > 0 && soloCesfamPa.every((r) => r.tipo === 'cesfam' || r.tipo === 'cecosf'));
+
+    const soloUrgPa = filtrarYOrdenarEstablecimientos({
+      registros: rmData.registros,
+      userLat: null,
+      userLon: null,
+      comunaFiltro: 'Puente Alto',
+      categoriaFiltro: 'urgencias',
+    }).resultados;
+    assert.ok(soloUrgPa.length > 0 && soloUrgPa.every((r) => ['hospital', 'sar', 'sapu', 'sur'].includes(r.tipo)));
+
+    const soloProtPa = filtrarYOrdenarEstablecimientos({
+      registros: rmData.registros,
+      userLat: null,
+      userLon: null,
+      comunaFiltro: 'Puente Alto',
+      categoriaFiltro: 'proteccion',
+    }).resultados;
+    assert.ok(soloProtPa.length === 1 && soloProtPa[0].tipo === 'servicio_proteccion');
   } finally {
     globalThis.fetch = originalFetch;
   }

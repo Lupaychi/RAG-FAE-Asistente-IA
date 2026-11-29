@@ -1,7 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
+  CATEGORIAS_FILTRO_GEO,
   ETIQUETA_TIPO,
-  buscarEstablecimientoDirecto,
+  calcularDistanciaHaversineKm,
   cargarEstablecimientosRegion,
   cargarIndiceRegiones,
   cargarRegistrosPorCoordenada,
@@ -10,20 +11,38 @@ import {
   filtrarYOrdenarEstablecimientos,
 } from '../utils/geoClient.js';
 
+function categoriaInicialPorContexto(contexto) {
+  if (contexto === 'delito') return 'carabineros';
+  if (contexto === 'salud') return 'urgencias';
+  return 'urgencias';
+}
+
+const FILTROS_PANEL = [
+  CATEGORIAS_FILTRO_GEO.carabineros,
+  CATEGORIAS_FILTRO_GEO.urgencias,
+  CATEGORIAS_FILTRO_GEO.cesfam,
+  CATEGORIAS_FILTRO_GEO.proteccion,
+];
+
 /**
  * Buscador local de ayuda cercana a 2 km (HU-55, HU-54, PRI-13, ADR-09).
- * - Solicita ubicación al tocar «Usar mi ubicación ahora» (o al activarse una emergencia roja en curso).
+ * - Filtra estrictamente por necesidad/urgencia (Carabineros, Urgencias, CESFAM, Mejor Niñez)
+ *   sin mezclar establecimientos ajenos al tipo seleccionado.
  * - Calcula distancia con Haversine en el navegador y descarta la coordenada al instante.
- * - Muestra 131 y 133 siempre antes que cualquier listado o mapa.
- * - Nunca queda vacío en zonas rurales (muestra el más cercano + selector región/comuna).
+ * - Muestra 131, 132 y 133 siempre antes que cualquier listado o mapa.
  */
 export default function NearbyHelpPanel({ radioKm = 2, contexto = 'general', autoLocate = false, onClose }) {
   const [indice, setIndice] = useState(null);
+  const [categoriaSel, setCategoriaSel] = useState(() => categoriaInicialPorContexto(contexto));
   const [regionSlug, setRegionSlug] = useState('');
   const [regionNombre, setRegionNombre] = useState('');
   const [comunas, setComunas] = useState([]);
   const [comunaSel, setComunaSel] = useState('');
   const [registrosRegion, setRegistrosRegion] = useState([]);
+  // Si el usuario usó GPS, conservamos los registros ya con distancia_km calculada localmente
+  // (sin guardar jamás las coordenadas del usuario — PRI-13) para poder cambiar de filtro al instante.
+  const [registrosConDistLocal, setRegistrosConDistLocal] = useState([]);
+  const [modoUbicacion, setModoUbicacion] = useState(false);
   const [resultados, setResultados] = useState([]);
   const [fallbackRural, setFallbackRural] = useState(false);
   const [estado, setEstado] = useState('inicial'); // inicial | ubicando | listo | error
@@ -31,22 +50,46 @@ export default function NearbyHelpPanel({ radioKm = 2, contexto = 'general', aut
   const autoTriggeredRef = useRef(false);
 
   useEffect(() => {
+    setCategoriaSel(categoriaInicialPorContexto(contexto));
+  }, [contexto]);
+
+  useEffect(() => {
     cargarIndiceRegiones()
       .then((idx) => setIndice(idx))
       .catch(() => setMensaje('No se pudo cargar el índice regional sin conexión.'));
   }, []);
 
+  const recalcularDesdeDistancias = (itemsConDist, categoria) => {
+    const tipos = CATEGORIAS_FILTRO_GEO[categoria]?.tipos || null;
+    const filtrados = (itemsConDist || [])
+      .filter((r) => !tipos || tipos.includes(r.tipo))
+      .sort((a, b) => (a.distancia_km ?? 9999) - (b.distancia_km ?? 9999));
+
+    const dentroRadio = filtrados.filter((r) => r.distancia_km != null && r.distancia_km <= radioKm);
+    if (dentroRadio.length > 0) {
+      setResultados(dentroRadio.slice(0, 8));
+      setFallbackRural(false);
+    } else {
+      const top = filtrados.slice(0, categoria === 'proteccion' ? 1 : 3);
+      setResultados(top);
+      setFallbackRural(top.length > 0);
+    }
+  };
+
   useEffect(() => {
     if (autoLocate && !autoTriggeredRef.current) {
       autoTriggeredRef.current = true;
-      handleLocateLocal();
+      handleLocateLocal(categoriaInicialPorContexto(contexto));
     }
   }, [autoLocate]);
 
-  const aplicarListaManual = async (slug, comuna = '') => {
+  const aplicarListaManual = async (slug, comuna = '', categoriaOverride = null) => {
     if (!slug) return;
+    const catActiva = categoriaOverride || categoriaSel;
     setEstado('ubicando');
     setMensaje('');
+    setModoUbicacion(false);
+    setRegistrosConDistLocal([]);
     try {
       const data = await cargarEstablecimientosRegion(slug);
       setRegionSlug(slug);
@@ -61,17 +104,19 @@ export default function NearbyHelpPanel({ radioKm = 2, contexto = 'general', aut
         radioKm,
         contexto,
         comunaFiltro: comuna,
+        categoriaFiltro: catActiva,
       });
       setResultados(res);
       setFallbackRural(false);
       setEstado('listo');
     } catch {
       setEstado('error');
-      setMensaje('No fue posible cargar el listado de esta región. Usa los botones 131 o 133 arriba.');
+      setMensaje('No fue posible cargar el listado de esta región. Usa los botones 131, 132 o 133 arriba.');
     }
   };
 
-  const handleLocateLocal = () => {
+  const handleLocateLocal = (categoriaOverride = null) => {
+    const catActiva = typeof categoriaOverride === 'string' ? categoriaOverride : categoriaSel;
     if (!('geolocation' in navigator)) {
       setEstado('error');
       setMensaje('Tu navegador no admite ubicación. Elige tu región en la lista de abajo.');
@@ -89,44 +134,21 @@ export default function NearbyHelpPanel({ radioKm = 2, contexto = 'general', aut
           const idx = indice || (await cargarIndiceRegiones());
           if (!indice) setIndice(idx);
           const geoData = await cargarRegistrosPorCoordenada(lat, lon, idx);
-          let listaResultados = [];
-          let esFallbackRural = false;
 
-          if (contexto === 'delito') {
-            // En casos de violencia/abuso infantil priorizar siempre Cuarteles de Carabineros más cercanos
-            const { principales } = buscarEstablecimientoDirecto({
-              registros: geoData.registrosCombinados,
-              tipoPreferido: 'comisaria',
-              userLat: lat,
-              userLon: lon,
-              limite: 5,
-            });
-            const dentroRadio = principales.filter((p) => p.distancia_km != null && p.distancia_km <= radioKm);
-            if (dentroRadio.length > 0) {
-              listaResultados = dentroRadio;
-              esFallbackRural = false;
-            } else {
-              listaResultados = principales.slice(0, 3);
-              esFallbackRural = listaResultados.length > 0;
-            }
-          } else {
-            const calc = filtrarYOrdenarEstablecimientos({
-              registros: geoData.registrosCombinados,
-              userLat: lat,
-              userLon: lon,
-              radioKm,
-              contexto,
-            });
-            listaResultados = calc.resultados;
-            esFallbackRural = calc.fallbackRural;
-          }
+          // Precalcular solo la distancia numérica en RAM (0 coordenadas guardadas — PRI-13)
+          const distList = geoData.registrosCombinados.map((r) => ({
+            ...r,
+            distancia_km: calcularDistanciaHaversineKm(lat, lon, Number(r.latitud), Number(r.longitud)),
+          }));
+
           setRegionSlug(geoData.regionSlug);
           setRegionNombre(geoData.regionNombre);
           setComunas(geoData.comunas);
           setComunaSel('');
           setRegistrosRegion(geoData.registrosRegion);
-          setResultados(listaResultados);
-          setFallbackRural(esFallbackRural);
+          setRegistrosConDistLocal(distList);
+          setModoUbicacion(true);
+          recalcularDesdeDistancias(distList, catActiva);
           setEstado('listo');
           setMensaje('');
         } catch {
@@ -147,6 +169,7 @@ export default function NearbyHelpPanel({ radioKm = 2, contexto = 'general', aut
 
   const handleChangeComuna = (nuevaComuna) => {
     setComunaSel(nuevaComuna);
+    setModoUbicacion(false);
     const { resultados: res } = filtrarYOrdenarEstablecimientos({
       registros: registrosRegion,
       userLat: null,
@@ -154,24 +177,47 @@ export default function NearbyHelpPanel({ radioKm = 2, contexto = 'general', aut
       radioKm,
       contexto,
       comunaFiltro: nuevaComuna,
+      categoriaFiltro: categoriaSel,
+    });
+    setResultados(res);
+    setFallbackRural(false);
+  };
+
+  const handleChangeCategoria = (nuevaCat) => {
+    setCategoriaSel(nuevaCat);
+    if (estado !== 'listo') return;
+    if (modoUbicacion && registrosConDistLocal.length > 0) {
+      recalcularDesdeDistancias(registrosConDistLocal, nuevaCat);
+      return;
+    }
+    const { resultados: res } = filtrarYOrdenarEstablecimientos({
+      registros: registrosRegion,
+      userLat: null,
+      userLon: null,
+      radioKm,
+      contexto,
+      comunaFiltro: comunaSel,
+      categoriaFiltro: nuevaCat,
     });
     setResultados(res);
     setFallbackRural(false);
   };
 
   const zonaLabel = [comunaSel, regionNombre].filter(Boolean).join(', ') || 'Chile';
+  const tituloPanel =
+    categoriaSel === 'carabineros'
+      ? 'Cuarteles de Carabineros cercanos'
+      : categoriaSel === 'urgencias'
+        ? `Urgencias (Hospital / SAR / SAPU) — ${radioKm} km`
+        : categoriaSel === 'cesfam'
+          ? 'CESFAM y CECOSF cercanos'
+          : 'Oficina Regional Mejor Niñez';
 
   return (
     <section className="nearby-panel" aria-label="Ayuda cercana en tu dispositivo">
       <div className="nearby-head">
         <div>
-          <h3 className="nearby-title">
-            {contexto === 'delito'
-              ? 'Cuarteles de Carabineros cercanos a tu ubicación'
-              : contexto === 'salud'
-                ? `Urgencias y salud cercanas (radio ${radioKm} km)`
-                : `Ayuda cercana (radio ${radioKm} km)`}
-          </h3>
+          <h3 className="nearby-title">{tituloPanel}</h3>
           <p className="nearby-privacy-note">
             El cálculo se hace solo en tu navegador. Tu ubicación nunca se envía ni guarda en el servidor.
           </p>
@@ -191,11 +237,27 @@ export default function NearbyHelpPanel({ radioKm = 2, contexto = 'general', aut
         <a href="tel:133"><strong>133</strong> (Carabineros)</a>.
       </div>
 
+      {/* Filtro explícito por necesidad/urgencia: muestra únicamente el tipo seleccionado */}
+      <div className="nearby-filter-pills" role="tablist" aria-label="Filtrar por tipo de ayuda">
+        {FILTROS_PANEL.map((f) => (
+          <button
+            key={f.id}
+            type="button"
+            role="tab"
+            aria-selected={categoriaSel === f.id}
+            className={`nearby-filter-pill${categoriaSel === f.id ? ' active' : ''}`}
+            onClick={() => handleChangeCategoria(f.id)}
+          >
+            {f.label}
+          </button>
+        ))}
+      </div>
+
       <div className="nearby-controls">
         <button
           type="button"
           className="btn-resume-conv nearby-locate-btn"
-          onClick={handleLocateLocal}
+          onClick={() => handleLocateLocal()}
           disabled={estado === 'ubicando'}
         >
           {estado === 'ubicando' ? 'Calculando en tu dispositivo...' : 'Usar mi ubicación ahora'}

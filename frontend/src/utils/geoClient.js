@@ -351,10 +351,34 @@ export async function cargarRegistrosPorCoordenada(lat, lon, regionesIndex) {
   };
 }
 
+export const CATEGORIAS_FILTRO_GEO = {
+  carabineros: {
+    id: 'carabineros',
+    label: 'Carabineros',
+    tipos: ['comisaria', 'pdi'],
+  },
+  urgencias: {
+    id: 'urgencias',
+    label: 'Urgencias',
+    tipos: ['hospital', 'sar', 'sapu', 'sur'],
+  },
+  cesfam: {
+    id: 'cesfam',
+    label: 'CESFAM',
+    tipos: ['cesfam', 'cecosf'],
+  },
+  proteccion: {
+    id: 'proteccion',
+    label: 'Mejor Niñez',
+    tipos: ['servicio_proteccion', 'opd', 'programa_fae'],
+  },
+};
+
 /**
- * Ordena establecimientos según contexto (salud vs. delito) y distancia real.
+ * Ordena y filtra establecimientos según necesidad/urgencia (categoriaFiltro),
+ * contexto (salud vs. delito) y distancia real.
  * Si ninguno cae dentro de radioKm (zonas rurales), retorna fallbackRural=true
- * con el más cercano disponible para que la pantalla nunca quede vacía (HU-55).
+ * con el más cercano disponible de esa misma categoría para que nunca mezcle rubros distintos (HU-55).
  */
 export function filtrarYOrdenarEstablecimientos({
   registros,
@@ -363,17 +387,30 @@ export function filtrarYOrdenarEstablecimientos({
   radioKm = 2,
   contexto = 'general',
   comunaFiltro = '',
+  categoriaFiltro = '',
 }) {
   const pesos = PRIORIDAD_TIPO[contexto] || PRIORIDAD_TIPO.general;
-  const conDistancia = (registros || [])
-    .filter((r) => !comunaFiltro || String(r.comuna || '').toLowerCase() === comunaFiltro.toLowerCase())
-    .map((r) => {
-      const dist =
-        typeof userLat === 'number' && typeof userLon === 'number'
-          ? calcularDistanciaHaversineKm(userLat, userLon, Number(r.latitud), Number(r.longitud))
-          : null;
-      return { ...r, distancia_km: dist };
-    });
+  const tiposPermitidos = CATEGORIAS_FILTRO_GEO[categoriaFiltro]?.tipos || null;
+  const normComuna = normalizarTextoGeo(comunaFiltro);
+
+  const filtrarBase = (ignorarComuna = false) =>
+    (registros || [])
+      .filter((r) => !tiposPermitidos || tiposPermitidos.includes(r.tipo))
+      .filter((r) => ignorarComuna || !normComuna || normalizarTextoGeo(r.comuna) === normComuna)
+      .map((r) => {
+        const dist =
+          typeof userLat === 'number' && typeof userLon === 'number'
+            ? calcularDistanciaHaversineKm(userLat, userLon, Number(r.latitud), Number(r.longitud))
+            : null;
+        return { ...r, distancia_km: dist };
+      });
+
+  let conDistancia = filtrarBase(false);
+  // Para Mejor Niñez (sede regional única por región), si la comuna elegida no tiene sede propia,
+  // mostrar la Dirección Regional correspondiente a esa región en lugar de vacío.
+  if (conDistancia.length === 0 && normComuna && categoriaFiltro === 'proteccion') {
+    conDistancia = filtrarBase(true);
+  }
 
   const ordenar = (a, b) => {
     const pa = pesos[a.tipo] ?? 99;
