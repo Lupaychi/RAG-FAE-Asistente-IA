@@ -10,6 +10,7 @@
  *   node scripts/ingestar_europe_pmc.js --pmc PMC11155225 PMC12345678
  */
 import 'dotenv/config';
+import OpenAI from 'openai';
 import { config } from '../backend/src/config.js';
 import {
   normalizarPmcId,
@@ -18,6 +19,34 @@ import {
 } from '../backend/src/services/europePmcService.js';
 
 const PINECONE_API_VERSION = '2026-07';
+
+async function generarResumenBilingueEs(articulo) {
+  const groqKey = process.env.GROQ_API_KEY?.trim() || config.groqApiKey;
+  if (!groqKey) return '';
+  try {
+    const client = new OpenAI({ apiKey: groqKey, baseURL: config.groqBaseUrl });
+    const completion = await client.chat.completions.create({
+      model: config.groqModel,
+      temperature: 0.1,
+      max_tokens: 260,
+      reasoning_effort: 'low',
+      messages: [
+        {
+          role: 'system',
+          content:
+            'Resume en 3 líneas claras en español de Chile (sin viñetas ni Markdown) de qué trata este artículo científico en inglés, incluyendo sinónimos cotidianos en español para búsqueda semántica (ej. familias de acogida, agotamiento, burnout, fatiga por compasión, estrés traumático secundario, autocuidado).',
+        },
+        {
+          role: 'user',
+          content: `Título: ${articulo.titulo}\nAbstract:\n${(articulo.secciones.resumen || '').slice(0, 2000)}`,
+        },
+      ],
+    });
+    return completion.choices?.[0]?.message?.content?.trim() || '';
+  } catch {
+    return '';
+  }
+}
 
 function parseArgs(argv) {
   const ids = [];
@@ -81,7 +110,12 @@ async function main() {
       throw new Error(res?.error || `Fallo al descargar ${pmcId}`);
     }
     const { articulo } = res;
-    const chunks = trocearArticuloEuropePmc(articulo, { maxCharsPorChunk: 1450, overlapChars: 150 });
+    const resumenEs = await generarResumenBilingueEs(articulo);
+    const chunks = trocearArticuloEuropePmc(articulo, { maxCharsPorChunk: 1450, overlapChars: 150 }).map((c) => ({
+      ...c,
+      resumen_es_generado: resumenEs,
+      chunk_text: resumenEs ? `Resumen en español: ${resumenEs}\n\n${c.chunk_text}` : c.chunk_text,
+    }));
     console.log(
       `  Título: ${articulo.titulo}\n  Secciones: resumen=${articulo.secciones.resumen.length}c, metodos=${articulo.secciones.metodos.length}c, resultados=${articulo.secciones.resultados.length}c, conclusiones=${articulo.secciones.conclusiones.length}c -> ${chunks.length} chunks`
     );
