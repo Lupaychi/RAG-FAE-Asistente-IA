@@ -183,10 +183,11 @@ export default function NearbyHelpPanel({ radioKm = 2, contexto = 'general', aut
         )}
       </div>
 
-      {/* HU-54: 131 y 133 SIEMPRE visibles antes que cualquier listado o mapa */}
+      {/* HU-54: 131, 132 y 133 SIEMPRE visibles antes que cualquier listado o mapa */}
       <div className="nearby-quick-emergency" role="note">
         <strong>¿Urgencia ahora?</strong> Llama primero al{' '}
-        <a href="tel:131"><strong>131</strong> (SAMU)</a> o al{' '}
+        <a href="tel:131"><strong>131</strong> (SAMU)</a>,{' '}
+        <a href="tel:132"><strong>132</strong> (Bomberos)</a> o{' '}
         <a href="tel:133"><strong>133</strong> (Carabineros)</a>.
       </div>
 

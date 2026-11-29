@@ -1,6 +1,11 @@
 import OpenAI from 'openai';
 import { config } from '../config.js';
 import { clasificarSemaforoDeterminista, construirPayloadEmergencia } from './emergencyService.js';
+import {
+  extraerPmcIdsDeTexto,
+  obtenerArticuloEuropePmc,
+  trocearArticuloEuropePmc,
+} from './europePmcService.js';
 
 const PINECONE_API_VERSION = '2026-07';
 const UMBRAL_SIMILITUD_MINIMO = 0.42;
@@ -66,7 +71,8 @@ REGLAS ESTRICTAS DE CALIDAD Y HONESTIDAD:
 6. CITAS LIMPIAS Y SIN ETIQUETAS INTERNAS:
    - **JAMÁS** escribas etiquetas internas como \`(Fuente #1)\`, \`(Fuente #4)\` ni IDs de chunks en el cuerpo de la respuesta.
    - Si los fragmentos incluyen un enlace oficial del Gobierno de Chile (por ejemplo, \`https://servicioproteccion.gob.cl/portal/Familias-de-Acogida/Requisitos/\`) o un canal oficial verificado en los fragmentos (como el call center \`*6141\`), SÍ inclúyelo de forma limpia y útil para que la persona pueda hacer el trámite.
-   - **NUNCA inventes teléfonos** (por ejemplo, jamás inventes «600 600 6000»). Los únicos teléfonos chilenos de referencia fuera de los fragmentos son SAMU \`131\`, Carabineros \`133\`, Salud Responde \`600 360 7777\` y Mejor Niñez \`*6141\`.
+   - **NUNCA inventes teléfonos** (por ejemplo, jamás inventes «600 600 6000»). Los únicos teléfonos chilenos de referencia fuera de los fragmentos son SAMU \`131\`, Bomberos \`132\` (ante incendio, humo, fuga de gas o rescate), Carabineros \`133\`, Salud Responde \`600 360 7777\` y Mejor Niñez \`*6141\`.
+   - **FUENTES CIENTÍFICAS EN INGLÉS (Europe PMC u otros estudios internacionales):** Cuando te apoyes en un fragmento cuyo idioma original sea inglés (\`idioma: en\` o \`PMCxxxxxxx\`), redacta **siempre en español claro y cotidiano**, traduciendo y explicando los conceptos técnicos con palabras sencillas (por ejemplo, *burnout* = agotamiento profundo del cuidador; *secondary traumatic stress* = desgaste emocional por acompañar el trauma de otro; *compassion satisfaction* = satisfacción de sentir que tu cuidado ayuda), **sin copiar párrafos extensos en inglés**. Indica claramente la fuente y avisa con un enlace directo que **el documento original está en inglés** (ej. *Fuente: «Título del estudio» — documento original en inglés: https://europepmc.org/article/PMC/PMC11155225*). Si el estudio no contiene datos suficientes para responder un punto concreto, dilo con honestidad sin inventar información.
    - Menciona brevemente la fuente al final en una línea discreta en cursiva (ej. *Basado en: Requisitos Familias de Acogida, Servicio Nacional de Protección Especializada a la Niñez y Adolescencia*). Nunca inventes teléfonos ni enlaces que no estén en los fragmentos.
 7. CIERRE CONVERSACIONAL Y GUÍA DE SEGUIMIENTO: Cuando entregues una orientación (y no sea alerta roja), cierra con una pregunta cercana que invite a continuar y ofrezca **2 o 3 caminos concretos** (por ejemplo: profundizar en el paso a paso, adaptar según la edad, o ver guías/manuales). Si el usuario pide manuales o profundizar, enumera los documentos pertinentes de los fragmentos (título, autor/institución, año y qué aporta cada uno) sin inventar títulos.`;
 
@@ -362,6 +368,41 @@ export async function buscarSemanticaPinecone({ query, categoria = null, limite 
     }
   }
 
+  // Integración dinámica y cacheada de Europe PMC si el usuario menciona explícitamente un ID PMCxxxxxxx
+  // aún no recuperado desde Pinecone (generalizable a cualquier artículo científico de Europe PMC).
+  const pmcIdsMencionados = extraerPmcIdsDeTexto(queryOriginalLimpia);
+  if (pmcIdsMencionados.length > 0) {
+    const yaPresente = new Set(resultados.map((r) => r.metadata_json?.id_fuente || ''));
+    for (const pmcId of pmcIdsMencionados.slice(0, 2)) {
+      if (yaPresente.has(`EUROPEPMC-${pmcId}`)) continue;
+      const pmcRes = await obtenerArticuloEuropePmc(pmcId, { timeoutMs: 6500 });
+      if (pmcRes.ok && pmcRes.articulo) {
+        const chunks = trocearArticuloEuropePmc(pmcRes.articulo, { maxCharsPorChunk: 1400, overlapChars: 120 });
+        const seleccionados = chunks.slice(0, 2).map((c) => ({
+          chunk_id: c._id,
+          categoria_id: c.categoria_id,
+          seccion: c.seccion,
+          fuente: c.fuente,
+          page_content: c.chunk_text,
+          similitud_coseno: 0.78,
+          metadata_json: {
+            id_fuente: c.id_fuente,
+            titulo: c.titulo,
+            autores: c.autores,
+            anio: c.anio,
+            url_fuente: c.url_fuente,
+            nivel_contenido: c.nivel_contenido,
+            tipo_documento: c.tipo_documento,
+            idioma: 'en',
+            pagina_o_articulo: c.pagina_o_articulo,
+            resumen_es_generado: '',
+          },
+        }));
+        resultados = [...seleccionados, ...resultados].slice(0, Math.max(topK, 5));
+      }
+    }
+  }
+
   return resultados;
 }
 
@@ -445,9 +486,13 @@ export async function generarRespuestaGroq(query, resultados, historial = [], pe
         ? `\nResumen en español: ${m.resumen_es_generado}`
         : '';
       const metaAutor = [m.autores, m.anio, m.tipo_documento].filter(Boolean).join(' · ');
+      const avisoIdioma =
+        String(m.idioma || '').toLowerCase() === 'en'
+          ? `\n[DOCUMENTO ORIGINAL EN INGLÉS — traducir y explicar en español sencillo, citar fuente y enlace: ${m.url_fuente || ''}]`
+          : '';
       return (
         `Documento de referencia ${idx + 1} (${r.categoria_id}):\n` +
-        `Título: ${m.titulo || r.fuente} (${m.pagina_o_articulo || 's/p'})${metaAutor ? ` — ${metaAutor}` : ''}\n` +
+        `Título: ${m.titulo || r.fuente} (${m.pagina_o_articulo || 's/p'})${metaAutor ? ` — ${metaAutor}` : ''}${avisoIdioma}\n` +
         `Contenido:\n${r.page_content}${extraEs}`
       );
     })

@@ -76,7 +76,7 @@ export default function AdminLoginGate({ portalSlug = '', onEnter, onOpenHelp, t
             {theme === 'sand' ? '☾' : '☀'}
           </button>
           <button type="button" className="btn btn-help" onClick={onOpenHelp}>
-            <span>Ayuda <span className="hide-xs">131 / 133</span></span>
+            <span>Ayuda <span className="hide-xs">131 / 132 / 133</span></span>
           </button>
         </nav>
       </header>

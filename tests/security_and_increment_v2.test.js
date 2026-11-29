@@ -41,6 +41,15 @@ import {
   cargarEjemplosRouter,
 } from '../backend/src/services/semanticRouterService.js';
 import {
+  construirUrlLecturaEuropePmc,
+  extraerPmcIdsDeTexto,
+  limpiarCacheEuropePmcParaPrueba,
+  normalizarPmcId,
+  obtenerArticuloEuropePmc,
+  parsearXmlEuropePmc,
+  trocearArticuloEuropePmc,
+} from '../backend/src/services/europePmcService.js';
+import {
   detectLocalRedSubtype,
 } from '../frontend/src/utils/emergencyClient.js';
 import {
@@ -529,4 +538,84 @@ test('8. [ROUTER SEMÁNTICO + GOLDEN SET] Distingue bullying escolar (amarillo_e
       assert.equal(cli.subtipo, caso.esperado_subtipo, `Subtipo cliente incorrecto para "${caso.q}"`);
     }
   }
+});
+
+test('9. [MEJORAS v2.1] Prioridad Bomberos 132, toggle contraseña accesible, logos USS reales y servicio Europe PMC XML con caché', async () => {
+  // 9.1 Bomberos 132 prioritario en emergencias generales e incendios/gas
+  const incRes = await httpReq('POST', '/api/query', { body: { query: 'Hay una fuga de gas fuerte e incendio en la casa' } });
+  assert.equal(incRes.status, 200);
+  assert.equal(incRes.json.nivel_semaforo, 'rojo');
+  assert.equal(incRes.json.subtipo_emergencia, 'incendio_rescate');
+  const numsInc = incRes.json.emergencia.canales_prioritarios.map((c) => c.numero);
+  assert.equal(numsInc[0], '132', 'Bomberos 132 debe aparecer primero ante incendio/gas');
+  assert.ok(numsInc.includes('131') && numsInc.includes('132') && numsInc.includes('133'));
+
+  const emSrc = fs.readFileSync(path.join(ROOT, 'frontend', 'src', 'components', 'EmergencyScreen.jsx'), 'utf8');
+  assert.ok(emSrc.includes("canal.numero === '132'"), 'EmergencyScreen debe destacar visualmente el 132 igual que 131 y 133');
+
+  // 9.2 Toggle mostrar/ocultar contraseña accesible en creación de cuenta
+  const authGateSrc = fs.readFileSync(path.join(ROOT, 'frontend', 'src', 'components', 'DemoAuthGate.jsx'), 'utf8');
+  assert.ok(authGateSrc.includes('Mostrar contraseña') && authGateSrc.includes('Ocultar contraseña'));
+  assert.ok(authGateSrc.includes('Mostrar confirmación de contraseña') && authGateSrc.includes('aria-pressed'));
+
+  // 9.3 Logos reales oficiales USS presentes en assets/branding/
+  assert.equal(fs.existsSync(path.join(ROOT, 'assets', 'branding', 'logo-uss.png')), true);
+  assert.equal(fs.existsSync(path.join(ROOT, 'assets', 'branding', 'logo-uss-seal.png')), true);
+  assert.equal(fs.existsSync(path.join(ROOT, 'assets', 'branding', 'favicon-uss.png')), true);
+
+  // 9.4 Parser XML Europe PMC: extrae solo secciones útiles, descarta referencias/tablas/etiquetas y usa caché
+  assert.equal(normalizarPmcId('pmc11155225'), 'PMC11155225');
+  assert.deepEqual(extraerPmcIdsDeTexto('Revisa PMC11155225 y pmc9999999 por favor'), ['PMC11155225', 'PMC9999999']);
+  assert.equal(construirUrlLecturaEuropePmc('PMC11155225'), 'https://europepmc.org/article/PMC/PMC11155225');
+
+  const sampleXml = `<?xml version="1.0"?>
+  <article>
+    <front><article-meta>
+      <article-id pub-id-type="pmcid">PMC11155225</article-id>
+      <title-group><article-title>Professional Quality of Life of Foster Carers</article-title></title-group>
+      <contrib-group><contrib contrib-type="author"><name><surname>Smith</surname><given-names>Jane</given-names></name></contrib></contrib-group>
+      <pub-date><year>2023</year></pub-date>
+      <abstract><p>Compassion satisfaction and burnout affect foster carers.</p></abstract>
+    </article-meta></front>
+    <body>
+      <sec><title>Methods</title><p>A scoping review of peer-reviewed studies was conducted across three countries.</p></sec>
+      <sec><title>Results</title><p>Carers reported high compassion satisfaction alongside secondary traumatic stress.</p><table-wrap><p>TABLA_DESCARTADA_123</p></table-wrap></sec>
+      <sec><title>Conclusion</title><p>Targeted training and psychosocial support reduce burnout in foster families.</p></sec>
+      <sec sec-type="bio"><title>Author Biographies</title><p>BIO_DESCARTADA_999</p></sec>
+    </body>
+    <back><ref-list><ref><mixed-citation>REFERENCIA_DESCARTADA_777</mixed-citation></ref></ref-list></back>
+  </article>`;
+
+  const parsed = parsearXmlEuropePmc(sampleXml, 'PMC11155225');
+  assert.equal(parsed.pmcId, 'PMC11155225');
+  assert.ok(parsed.titulo.includes('Foster Carers'));
+  assert.ok(parsed.secciones.resumen.includes('Compassion satisfaction'));
+  assert.ok(parsed.secciones.metodos.includes('scoping review'));
+  assert.ok(parsed.secciones.resultados.includes('secondary traumatic stress'));
+  assert.ok(parsed.secciones.conclusiones.includes('reduce burnout'));
+  const unido = JSON.stringify(parsed);
+  assert.equal(unido.includes('REFERENCIA_DESCARTADA_777'), false, 'No debe incluir referencias');
+  assert.equal(unido.includes('TABLA_DESCARTADA_123'), false, 'No debe incluir tablas masivas');
+  assert.equal(unido.includes('BIO_DESCARTADA_999'), false, 'No debe incluir biografías');
+  assert.equal(/<p>|<sec>|<article>/i.test(unido), false, 'No deben quedar etiquetas XML');
+
+  const chunks = trocearArticuloEuropePmc(parsed);
+  assert.ok(chunks.length >= 3);
+  assert.equal(chunks[0].idioma, 'en');
+  assert.equal(chunks[0].url_fuente, 'https://europepmc.org/article/PMC/PMC11155225');
+
+  // Caché TTL: segunda llamada no debe volver a consultar la red
+  limpiarCacheEuropePmcParaPrueba();
+  let fetchCalls = 0;
+  const mockFetch = async () => {
+    fetchCalls += 1;
+    return { ok: true, status: 200, text: async () => sampleXml };
+  };
+  const r1 = await obtenerArticuloEuropePmc('PMC11155225', { fetchImpl: mockFetch });
+  const r2 = await obtenerArticuloEuropePmc('PMC11155225', { fetchImpl: mockFetch });
+  assert.equal(r1.ok, true);
+  assert.equal(r1.fromCache, false);
+  assert.equal(r2.ok, true);
+  assert.equal(r2.fromCache, true);
+  assert.equal(fetchCalls, 1, 'La segunda consulta debe resolverse desde caché');
 });

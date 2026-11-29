@@ -24,6 +24,9 @@ const PATRON_AUTOLESION =
 const PATRON_RIESGO_VITAL =
   /\b(no respira|dejo de respirar|convulsion\w*|sangrando mucho|hemorragia|sobredosis|inconsciente|no reacciona|desmayad[oa]|se esta ahogando|se ahogo|intoxicacion grave|quemadura grave)\b/i;
 
+const PATRON_INCENDIO_RESCATE =
+  /\b(incendio|se esta quemando|fuego en la casa|humo denso|fuga de gas|escape de gas|olor a gas fuerte|atrapad[oa] en|rescate urgente|derrumbe|explosion en la casa)\b/i;
+
 const PATRON_DELITO_NNA =
   /\b(abuso sexual|abuso infantil|abuso fisico|abusaron de|me toco|lo tocaron|la tocaron|tocamientos|violacion|violo|maltrato grave|maltrato infantil|maltrato fisico|lo maltratan|la maltratan|lo maltrato|la maltrato|le pegaron|le pego|lo pegaron|la pegaron|le estan pegando|lo estan pegando|la estan pegando|pego a mi nino|pego a mi nina|pego al nino|pego a la nina|pegaron al nino|pegaron a la nina|pegaron a mi nino|pegaron a mi nina|un adulto le pego|adulto le pego|lo golpearon|la golpearon|le golpearon|lo golpeo|la golpeo|le golpeo|lo estan golpeando|la estan golpeando|golpeo al nino|golpeo a la nina|golpearon al nino|golpearon a la nina|golpes al nino|golpes a la nina|lo agredieron|la agredieron|agresion fisica|agresion sexual|violencia infantil|violencia contra el nino|violencia contra la nina|violencia intrafamiliar|tiene moretones|tiene hematomas|marcas? de golpes|lo quemaron|la quemaron|lo ahorcaron|la ahorcaron|lo amarraron|la amarraron|explotacion sexual|pornografia infantil)\b/i;
 
@@ -48,10 +51,11 @@ const PATRON_AMARILLO_EMOCIONAL =
   /\b(no puedo mas|estoy colapsad[oa]|desbordad[oa]|fuga del hogar|se escapo de la casa|amenaza con irse|audiencia judicial|tribunal de familia)\b/i;
 
 const CANALES_PRIORITARIOS_POR_SUBTIPO = {
-  riesgo_vital: ['samu-131', 'carabineros-133', 'bomberos-132'],
-  posible_delito_contra_nna: ['carabineros-133', 'fono-ninos-147', 'pdi-134', 'samu-131'],
-  ideas_de_hacerse_dano: ['prevencion-suicidio-4141', 'samu-131', 'carabineros-133'],
-  general_rojo: ['carabineros-133', 'samu-131', 'fono-ninos-147', 'pdi-134', 'fono-familia-149'],
+  riesgo_vital: ['samu-131', 'bomberos-132', 'carabineros-133'],
+  incendio_rescate: ['bomberos-132', 'samu-131', 'carabineros-133'],
+  posible_delito_contra_nna: ['carabineros-133', 'samu-131', 'bomberos-132', 'fono-ninos-147', 'pdi-134'],
+  ideas_de_hacerse_dano: ['prevencion-suicidio-4141', 'samu-131', 'bomberos-132', 'carabineros-133'],
+  general_rojo: ['samu-131', 'bomberos-132', 'carabineros-133', 'fono-ninos-147', 'pdi-134'],
 };
 
 export function cargarSemillaEmergencia() {
@@ -134,9 +138,12 @@ export function clasificarSemaforoDeterminista(query, historial = []) {
   );
   const queryNorm = normalizarEmergencia(query);
 
-  // Prioridad de severidad en rojo: riesgo vital / autolesión / delito NNA / general rojo
+  // Prioridad de severidad en rojo: riesgo vital / incendio-rescate / autolesión / delito NNA / general rojo
   if (PATRON_RIESGO_VITAL.test(textoUsuario)) {
     return { nivel: 'rojo', subtipo: 'riesgo_vital', contextoGeo: 'salud' };
+  }
+  if (PATRON_INCENDIO_RESCATE.test(textoUsuario)) {
+    return { nivel: 'rojo', subtipo: 'incendio_rescate', contextoGeo: 'salud' };
   }
   if (PATRON_AUTOLESION.test(textoUsuario)) {
     return { nivel: 'rojo', subtipo: 'ideas_de_hacerse_dano', contextoGeo: 'salud' };
@@ -176,7 +183,22 @@ export function clasificarSemaforoDeterminista(query, historial = []) {
  */
 export function construirPayloadEmergencia(subtipo = 'general_rojo', contextoGeo = 'general') {
   const contenidos = obtenerContenidosEmergenciaPublicos();
-  const guion = contenidos.guiones[subtipo] || contenidos.guiones.general_rojo;
+  const guionBase =
+    subtipo === 'incendio_rescate'
+      ? {
+          codigo: 'incendio_rescate',
+          titulo: 'Emergencia de incendio, fuga de gas o rescate',
+          texto:
+            'Tu seguridad y la del niño o niña están primero. Salgan de inmediato a un lugar seguro al aire libre y llama a Bomberos (132).',
+          pasos: [
+            'Evacúa de inmediato junto al niño o niña hacia una zona despejada sin volver por objetos.',
+            'Llama a Bomberos al 132 e indica la dirección exacta; si hay personas heridas o inhalación de humo, llama también al 131 (SAMU).',
+            'Una vez a salvo, avisa a tu dupla psicosocial cuando puedas.',
+          ],
+          canales_prioritarios: CANALES_PRIORITARIOS_POR_SUBTIPO.incendio_rescate,
+        }
+      : contenidos.guiones[subtipo] || contenidos.guiones.general_rojo;
+  const guion = guionBase;
   const mapaCanales = new Map(contenidos.canales.map((c) => [c.id, c]));
   const idsPrioritarios = guion.canales_prioritarios || CANALES_PRIORITARIOS_POR_SUBTIPO.general_rojo;
 
@@ -184,8 +206,8 @@ export function construirPayloadEmergencia(subtipo = 'general_rojo', contextoGeo
     .map((id) => mapaCanales.get(id))
     .filter(Boolean);
 
-  // Invariante HU-54: 131 y 133 siempre garantizados en los canales prioritarios
-  for (const requerido of ['samu-131', 'carabineros-133']) {
+  // Invariante HU-54 + prioridad Bomberos: 131, 132 y 133 siempre garantizados como canales principales
+  for (const requerido of ['samu-131', 'bomberos-132', 'carabineros-133']) {
     if (!canalesPrioritarios.some((c) => c.id === requerido) && mapaCanales.has(requerido)) {
       canalesPrioritarios.push(mapaCanales.get(requerido));
     }

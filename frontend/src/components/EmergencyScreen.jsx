@@ -22,11 +22,18 @@ export default function EmergencyScreen({
   const { subtipo = 'general_rojo', guion, prioritarios = [], otros = [], radioKm = 2, contextoGeo = 'general' } = viewModel;
   const duplaContacto = session?.mode === 'familia' ? session?.duplaContacto || null : null;
   const esDelitoViolencia = subtipo === 'posible_delito_contra_nna' || contextoGeo === 'delito';
+  const esIncendioRescate = subtipo === 'incendio_rescate';
   const canalCarabineros = prioritarios.find((c) => c.numero === '133') || {
     id: 'carabineros-133',
     numero: '133',
     nombre: 'Carabineros de Chile',
     descripcion: 'Emergencias policiales y protección inmediata 24/7.',
+  };
+  const canalBomberos = prioritarios.find((c) => c.numero === '132') || {
+    id: 'bomberos-132',
+    numero: '132',
+    nombre: 'Bomberos de Chile',
+    descripcion: 'Incendios, fugas de gas, rescates y emergencias 24/7.',
   };
 
   const handleCall = (canal) => {
@@ -62,7 +69,9 @@ export default function EmergencyScreen({
               <a
                 key={canal.id}
                 href={`tel:${String(canal.numero).replace(/\s+/g, '')}`}
-                className={`emergency-call-btn${canal.numero === '131' || canal.numero === '133' ? ' primary' : ''}`}
+                className={`emergency-call-btn${
+                  canal.numero === '131' || canal.numero === '132' || canal.numero === '133' ? ' primary' : ''
+                }`}
                 onClick={(e) => {
                   // En entorno de escritorio/prototipo muestra simulación clara además de tel:
                   if (!/Mobi|Android|iPhone/i.test(navigator.userAgent || '')) {
@@ -79,6 +88,18 @@ export default function EmergencyScreen({
               </a>
             ))}
           </div>
+
+          {esIncendioRescate && !calledChannel && (
+            <div className="emergency-sim-bar">
+              <button
+                type="button"
+                className="btn btn-primary"
+                onClick={() => handleCall(canalBomberos)}
+              >
+                Poner en contacto con Bomberos 132 (simulación)
+              </button>
+            </div>
+          )}
 
           {esDelitoViolencia && !calledChannel && (
             <div className="emergency-sim-bar">

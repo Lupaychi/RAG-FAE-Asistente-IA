@@ -13,6 +13,9 @@ export default function DemoAuthGate({ onEnter, onOpenHelp, theme, onToggleTheme
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [confirmPassword, setConfirmPassword] = useState('');
+  const [showLoginPassword, setShowLoginPassword] = useState(false);
+  const [showRegPassword, setShowRegPassword] = useState(false);
+  const [showRegConfirm, setShowRegConfirm] = useState(false);
   const [nombre, setNombre] = useState('');
   const [tramoEdad, setTramoEdad] = useState('');
   const [codigoInvitacion, setCodigoInvitacion] = useState('');
@@ -28,7 +31,24 @@ export default function DemoAuthGate({ onEnter, onOpenHelp, theme, onToggleTheme
     setInfoMsg('');
     setPassword('');
     setConfirmPassword('');
+    setShowLoginPassword(false);
+    setShowRegPassword(false);
+    setShowRegConfirm(false);
   };
+
+  const renderEyeIcon = (visible) =>
+    visible ? (
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94" />
+        <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19" />
+        <line x1="1" y1="1" x2="23" y2="23" />
+      </svg>
+    ) : (
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+        <circle cx="12" cy="12" r="3" />
+      </svg>
+    );
 
   const handleLoginSubmit = async (e) => {
     e.preventDefault();
@@ -183,7 +203,7 @@ export default function DemoAuthGate({ onEnter, onOpenHelp, theme, onToggleTheme
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
             </svg>
-            <span>Ayuda <span className="hide-xs">131 / 133</span></span>
+            <span>Ayuda <span className="hide-xs">131 / 132 / 133</span></span>
           </button>
         </nav>
       </header>
@@ -272,15 +292,27 @@ export default function DemoAuthGate({ onEnter, onOpenHelp, theme, onToggleTheme
                 </div>
                 <div className="ed-field">
                   <label htmlFor="fam-login-pass">Contraseña</label>
-                  <input
-                    id="fam-login-pass"
-                    type="password"
-                    placeholder="••••••••••"
-                    value={password}
-                    onChange={(e) => setPassword(e.target.value)}
-                    autoComplete="current-password"
-                    required
-                  />
+                  <div className="password-input-wrap">
+                    <input
+                      id="fam-login-pass"
+                      type={showLoginPassword ? 'text' : 'password'}
+                      placeholder="••••••••••"
+                      value={password}
+                      onChange={(e) => setPassword(e.target.value)}
+                      autoComplete="current-password"
+                      required
+                    />
+                    <button
+                      type="button"
+                      className="password-toggle-btn"
+                      onClick={() => setShowLoginPassword((prev) => !prev)}
+                      aria-label={showLoginPassword ? 'Ocultar contraseña' : 'Mostrar contraseña'}
+                      aria-pressed={showLoginPassword}
+                      title={showLoginPassword ? 'Ocultar contraseña' : 'Mostrar contraseña'}
+                    >
+                      {renderEyeIcon(showLoginPassword)}
+                    </button>
+                  </div>
                 </div>
                 {errorMsg && <p className="auth-err" role="alert">{errorMsg}</p>}
                 {infoMsg && <p className="auth-info" role="status">{infoMsg}</p>}
@@ -330,28 +362,52 @@ export default function DemoAuthGate({ onEnter, onOpenHelp, theme, onToggleTheme
 
               <div className="ed-field">
                 <label htmlFor="fam-reg-pass">Contraseña (mín. 10 caracteres, 1 mayúscula y 1 número)</label>
-                <input
-                  id="fam-reg-pass"
-                  type="password"
-                  placeholder="Ej. FamiliaSegura2026"
-                  value={password}
-                  onChange={(e) => setPassword(e.target.value)}
-                  autoComplete="new-password"
-                  required
-                />
+                <div className="password-input-wrap">
+                  <input
+                    id="fam-reg-pass"
+                    type={showRegPassword ? 'text' : 'password'}
+                    placeholder="Ej. FamiliaSegura2026"
+                    value={password}
+                    onChange={(e) => setPassword(e.target.value)}
+                    autoComplete="new-password"
+                    required
+                  />
+                  <button
+                    type="button"
+                    className="password-toggle-btn"
+                    onClick={() => setShowRegPassword((prev) => !prev)}
+                    aria-label={showRegPassword ? 'Ocultar contraseña' : 'Mostrar contraseña'}
+                    aria-pressed={showRegPassword}
+                    title={showRegPassword ? 'Ocultar contraseña' : 'Mostrar contraseña'}
+                  >
+                    {renderEyeIcon(showRegPassword)}
+                  </button>
+                </div>
               </div>
 
               <div className="ed-field">
                 <label htmlFor="fam-reg-pass2">Confirmar contraseña</label>
-                <input
-                  id="fam-reg-pass2"
-                  type="password"
-                  placeholder="Repite tu contraseña"
-                  value={confirmPassword}
-                  onChange={(e) => setConfirmPassword(e.target.value)}
-                  autoComplete="new-password"
-                  required
-                />
+                <div className="password-input-wrap">
+                  <input
+                    id="fam-reg-pass2"
+                    type={showRegConfirm ? 'text' : 'password'}
+                    placeholder="Repite tu contraseña"
+                    value={confirmPassword}
+                    onChange={(e) => setConfirmPassword(e.target.value)}
+                    autoComplete="new-password"
+                    required
+                  />
+                  <button
+                    type="button"
+                    className="password-toggle-btn"
+                    onClick={() => setShowRegConfirm((prev) => !prev)}
+                    aria-label={showRegConfirm ? 'Ocultar confirmación de contraseña' : 'Mostrar confirmación de contraseña'}
+                    aria-pressed={showRegConfirm}
+                    title={showRegConfirm ? 'Ocultar confirmación de contraseña' : 'Mostrar confirmación de contraseña'}
+                  >
+                    {renderEyeIcon(showRegConfirm)}
+                  </button>
+                </div>
               </div>
 
               <div className="ed-field">
