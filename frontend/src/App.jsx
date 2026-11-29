@@ -1158,10 +1158,7 @@ export default function App() {
         >
           <div className="sidebar-top">
             <div className="sidebar-brand">
-              <div className="brand-spark" aria-hidden="true">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/></svg>
-              </div>
-              <span className="brand-name">Asistente FAE</span>
+              <BrandLogo variant="dark" onGoHome={handleGoHome} />
             </div>
             <button
               type="button"
@@ -1278,17 +1275,19 @@ export default function App() {
           <header className="stage-header" role="banner">
             <div className="stage-left">
               {showOpenSidebarBtn && (
-                <button
-                  type="button"
-                  className="icon-btn"
-                  title="Mostrar barra lateral"
-                  aria-label="Mostrar barra lateral"
-                  onClick={() => (isMobile ? setMobileMenuOpen(true) : setSidebarCollapsed(true && false))}
-                >
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
-                </button>
+                <>
+                  <button
+                    type="button"
+                    className="icon-btn"
+                    title="Mostrar barra lateral"
+                    aria-label="Mostrar barra lateral"
+                    onClick={() => (isMobile ? setMobileMenuOpen(true) : setSidebarCollapsed(false))}
+                  >
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="3" x2="9" y2="21"/></svg>
+                  </button>
+                  <BrandLogo compact onGoHome={handleGoHome} />
+                </>
               )}
-              <BrandLogo compact onGoHome={handleGoHome} />
               <button
                 type="button"
                 className={`btn-home-nav${isEmpty && !voiceMode ? ' active' : ''}`}

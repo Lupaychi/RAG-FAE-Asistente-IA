@@ -1054,28 +1054,45 @@
       line-height: 1;
     }
     .uss-logo-img {
-      height: 36px;
+      height: 38px;
       width: auto;
-      max-width: 190px;
+      max-width: 196px;
       object-fit: contain;
       display: block;
       flex-shrink: 0;
     }
     .uss-logo-media.compact .uss-logo-full {
-      height: 30px;
-      max-width: 155px;
+      height: 34px;
+      max-width: 170px;
+    }
+    .sidebar-brand .uss-brand-link {
+      padding: 2px 4px;
+      min-height: 40px;
+    }
+    .sidebar-brand .uss-brand-link:hover {
+      background: var(--sidebar-surface);
+    }
+    .sidebar-brand .uss-logo-full {
+      height: 36px;
+      max-width: 186px;
+    }
+    /* Intercambio automático claro/oscuro manteniendo EXACTAMENTE el mismo tamaño */
+    .uss-logo-dark {
+      display: none;
+    }
+    [data-theme="navy"] .uss-logo-light,
+    .uss-logo-media.on-dark .uss-logo-light {
+      display: none;
+    }
+    [data-theme="navy"] .uss-logo-dark,
+    .uss-logo-media.on-dark .uss-logo-dark {
+      display: block;
     }
     .uss-logo-seal {
       display: none;
       height: 34px;
       width: 34px;
       object-fit: contain;
-    }
-    [data-theme="navy"] .uss-logo-full {
-      background: rgba(255, 255, 255, 0.94);
-      padding: 4px 10px;
-      border-radius: 10px;
-      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.22);
     }
     /* Contraseña con botón accesible de mostrar/ocultar (ojo) */
     .password-input-wrap {
@@ -3418,7 +3435,9 @@
       .uss-logo-text {
         display: none;
       }
-      .uss-logo-media.compact .uss-logo-full {
+      .uss-logo-media.compact .uss-logo-full,
+      [data-theme="navy"] .uss-logo-media.compact .uss-logo-full,
+      .uss-logo-media.compact.on-dark .uss-logo-full {
         display: none;
       }
       .uss-logo-media.compact .uss-logo-seal {
@@ -3427,8 +3446,12 @@
         width: 32px;
       }
       .uss-logo-media:not(.compact) .uss-logo-full {
-        height: 30px;
-        max-width: 148px;
+        height: 32px;
+        max-width: 164px;
+      }
+      .sidebar-brand .uss-logo-media:not(.compact) .uss-logo-full {
+        height: 34px;
+        max-width: 176px;
       }
       .btn-home-nav {
         min-width: 36px;
