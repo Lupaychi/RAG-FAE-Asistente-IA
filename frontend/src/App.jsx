@@ -266,6 +266,9 @@ export default function App() {
   const voiceRecRef = useRef(null);
   const voiceModeRef = useRef(false);
   const toastTimerRef = useRef(null);
+  const navStateRef = useRef({});
+  const handlingPopstateRef = useRef(false);
+  const lastHistoryViewRef = useRef(null);
 
   useEffect(() => {
     voiceModeRef.current = voiceMode;
@@ -310,6 +313,172 @@ export default function App() {
       window.removeEventListener('resize', onResize);
       document.removeEventListener('keydown', onKeyDown);
     };
+  }, []);
+
+  // Sincronización del historial del navegador (PC y gesto/botón "Atrás" en celular):
+  // Evita salir bruscamente de la app al presionar Atrás y navega de vuelta al menú de Inicio.
+  navStateRef.current = {
+    authChecked,
+    isAdminRoute,
+    session,
+    helpOpen,
+    nearbyOpen,
+    accountModalOpen,
+    puenteOpen,
+    mobileMenuOpen,
+    voiceMode,
+    hasActiveChat: messages.length > 0 && !showHomeView,
+  };
+
+  useEffect(() => {
+    if (!authChecked || isAdminRoute || typeof window === 'undefined') return;
+    const currentUrl = window.location.pathname + window.location.search;
+    const hasOverlayOrSub =
+      helpOpen ||
+      nearbyOpen ||
+      accountModalOpen ||
+      puenteOpen ||
+      mobileMenuOpen ||
+      voiceMode ||
+      (messages.length > 0 && !showHomeView);
+    const currentView = !session
+      ? helpOpen
+        ? 'gate-overlay'
+        : 'gate'
+      : hasOverlayOrSub
+        ? 'subview'
+        : 'home';
+
+    if (handlingPopstateRef.current) {
+      handlingPopstateRef.current = false;
+      lastHistoryViewRef.current = currentView;
+      return;
+    }
+
+    if (lastHistoryViewRef.current === null) {
+      if (currentView === 'home') {
+        window.history.replaceState({ faeView: 'home-guard' }, '', currentUrl);
+        window.history.pushState({ faeView: 'home' }, '', currentUrl);
+      } else {
+        window.history.replaceState({ faeView: currentView }, '', currentUrl);
+      }
+      lastHistoryViewRef.current = currentView;
+      return;
+    }
+
+    if (currentView !== lastHistoryViewRef.current) {
+      if (
+        (lastHistoryViewRef.current === 'gate' && (currentView === 'gate-overlay' || currentView === 'home' || currentView === 'subview')) ||
+        (lastHistoryViewRef.current === 'home' && currentView === 'subview')
+      ) {
+        window.history.pushState({ faeView: currentView }, '', currentUrl);
+      }
+      lastHistoryViewRef.current = currentView;
+    }
+  }, [
+    authChecked,
+    isAdminRoute,
+    session,
+    helpOpen,
+    nearbyOpen,
+    accountModalOpen,
+    puenteOpen,
+    mobileMenuOpen,
+    voiceMode,
+    messages.length,
+    showHomeView,
+  ]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return undefined;
+    const onPopState = () => {
+      const s = navStateRef.current;
+      if (!s.authChecked || s.isAdminRoute) return;
+      if (!s.session) {
+        if (s.helpOpen) {
+          handlingPopstateRef.current = true;
+          setHelpOpen(false);
+        }
+        return;
+      }
+
+      const currentUrl = window.location.pathname + window.location.search;
+      handlingPopstateRef.current = true;
+
+      // 1. Si hay un modal, emergencia, mapa cercano, menú móvil o modo voz abierto -> cerrarlo y quedarse en la app
+      if (s.accountModalOpen) {
+        setAccountModalOpen(false);
+        if (s.hasActiveChat) window.history.pushState({ faeView: 'subview' }, '', currentUrl);
+        return;
+      }
+      if (s.puenteOpen) {
+        setPuenteOpen(false);
+        if (s.hasActiveChat) window.history.pushState({ faeView: 'subview' }, '', currentUrl);
+        return;
+      }
+      if (s.helpOpen) {
+        setHelpOpen(false);
+        if (s.hasActiveChat) window.history.pushState({ faeView: 'subview' }, '', currentUrl);
+        return;
+      }
+      if (s.nearbyOpen) {
+        setNearbyOpen(false);
+        if (s.hasActiveChat) window.history.pushState({ faeView: 'subview' }, '', currentUrl);
+        return;
+      }
+      if (s.mobileMenuOpen) {
+        setMobileMenuOpen(false);
+        if (s.hasActiveChat) window.history.pushState({ faeView: 'subview' }, '', currentUrl);
+        return;
+      }
+      if (s.voiceMode) {
+        if (voiceRecRef.current) {
+          try { voiceRecRef.current.stop(); } catch {}
+          voiceRecRef.current = null;
+        }
+        if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+        setVoiceListening(false);
+        setVoiceInterim('');
+        setSpeakingId(null);
+        setVoiceMode(false);
+        if (s.hasActiveChat) window.history.pushState({ faeView: 'subview' }, '', currentUrl);
+        return;
+      }
+
+      // 2. Si está dentro de una conversación activa -> volver al menú de Inicio sin salir de la página
+      if (s.hasActiveChat) {
+        if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+        setSpeakingId(null);
+        if (s.session.mode !== 'familia') {
+          clearLegacyGuestStorage();
+          setMessages([]);
+          setActiveConvId(null);
+          setShowHomeView(false);
+        } else {
+          setShowHomeView(true);
+        }
+        return;
+      }
+
+      // 3. Si ya está en Inicio en modo invitado -> volver a la pantalla de acceso/bienvenida (sin salir del sitio)
+      if (s.session.mode === 'abierto') {
+        if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+        clearLegacyGuestStorage();
+        setSpeakingId(null);
+        setActiveConvId(null);
+        setMessages([]);
+        setShowHomeView(false);
+        setSession(null);
+        return;
+      }
+
+      // 4. Si ya está en Inicio con cuenta iniciada -> mantenerse en Inicio sin sacar de la página
+      window.history.pushState({ faeView: 'home' }, '', currentUrl);
+      showToast('Ya estás en el menú de inicio.');
+    };
+
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
   }, []);
 
   useEffect(() => {
