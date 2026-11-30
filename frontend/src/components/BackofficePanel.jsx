@@ -215,7 +215,9 @@ export default function BackofficePanel({ session, theme, onToggleTheme, onLogou
         <div className="adm-sidebar-foot">
           <div className="adm-user-box">
             <span className="adm-user-email">{session?.email}</span>
-            <span className="adm-user-meta">2FA activo · PRI-09 · 30 min</span>
+            <span className="adm-user-meta">
+              {session?.mfaVerificado ? '2FA activo' : '2FA temporalmente desactivado'} · PRI-09 · 30 min
+            </span>
           </div>
           <div className="adm-foot-actions">
             <button type="button" className="adm-ghost-btn" onClick={onToggleTheme}>

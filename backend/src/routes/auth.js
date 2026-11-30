@@ -7,6 +7,7 @@ import {
   getAdminPortalSlug,
   getAuditLog,
   hydrateAccountByEmailFromDb,
+  isBackoffice2faRequired,
   issueInvitation,
   registerFamilyAccount,
   requestPasswordRecovery,
@@ -34,7 +35,7 @@ router.get('/portal-access', (req, res) => {
   if (!verifyAdminPortalSlug(slug)) {
     return res.status(404).json({ ok: false, allowed: false });
   }
-  return res.json({ ok: true, allowed: true });
+  return res.json({ ok: true, allowed: true, require2fa: isBackoffice2faRequired() });
 });
 
 router.get('/me', (req, res) => {

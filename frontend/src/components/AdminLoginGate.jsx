@@ -7,18 +7,25 @@ import BrandLogo from './BrandLogo.jsx';
  * - Exige correo institucional, contraseña y código 2FA TOTP de 6 dígitos (RFC 6238).
  * - Enruta automáticamente según rol (admin_tecnico, curador o dupla) bajo matriz RBAC.
  */
-export default function AdminLoginGate({ portalSlug = '', onEnter, onOpenHelp, theme, onToggleTheme }) {
+export default function AdminLoginGate({ portalSlug = '', require2fa = false, onEnter, onOpenHelp, theme, onToggleTheme }) {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [totpCode, setTotpCode] = useState('');
+  const [show2faField, setShow2faField] = useState(Boolean(require2fa));
   const [busy, setBusy] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
+
+  const needs2fa = Boolean(require2fa || show2faField);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     setErrorMsg('');
-    if (!email.trim() || !password || totpCode.trim().length !== 6) {
-      setErrorMsg('Completa tu correo institucional, contraseña y código 2FA de 6 dígitos.');
+    if (!email.trim() || !password || (needs2fa && totpCode.trim().length !== 6)) {
+      setErrorMsg(
+        needs2fa
+          ? 'Completa tu correo institucional, contraseña y código 2FA de 6 dígitos.'
+          : 'Completa tu correo institucional y contraseña.',
+      );
       return;
     }
     setBusy(true);
@@ -32,12 +39,16 @@ export default function AdminLoginGate({ portalSlug = '', onEnter, onOpenHelp, t
           password,
           portal: 'admin',
           portalSlug,
-          totpCode: totpCode.trim(),
+          ...(needs2fa ? { totpCode: totpCode.trim() } : {}),
         }),
       });
       const data = await resp.json();
       if (!resp.ok || !data.ok) {
-        setErrorMsg(data.error || 'Credenciales o código 2FA inválidos.');
+        if (data.require2fa) setShow2faField(true);
+        setErrorMsg(
+          data.error ||
+            (needs2fa ? 'Credenciales o código 2FA inválidos.' : 'Correo o contraseña incorrectos.'),
+        );
         return;
       }
       const u = data.user;
@@ -49,6 +60,7 @@ export default function AdminLoginGate({ portalSlug = '', onEnter, onOpenHelp, t
         email: u.correo,
         context: null,
         perfil: null,
+        mfaVerificado: Boolean(u.mfaVerificado),
       });
     } catch {
       setErrorMsg('Error de conexión con el servicio de autenticación.');
@@ -89,7 +101,9 @@ export default function AdminLoginGate({ portalSlug = '', onEnter, onOpenHelp, t
               Administración FAE Chile
             </h1>
             <p className="ed-form-sub">
-              Ingreso exclusivo para equipo autorizado (administrador técnico, curador del Observatorio y dupla psicosocial) con verificación en dos pasos (2FA).
+              {needs2fa
+                ? 'Ingreso exclusivo para equipo autorizado (administrador técnico, curador del Observatorio y dupla psicosocial) con verificación en dos pasos (2FA).'
+                : 'Ingreso exclusivo para equipo autorizado (administrador técnico, curador del Observatorio y dupla psicosocial).'}
             </p>
           </div>
 
@@ -120,25 +134,31 @@ export default function AdminLoginGate({ portalSlug = '', onEnter, onOpenHelp, t
               />
             </div>
 
-            <div className="ed-field">
-              <label htmlFor="admin-totp">Código 2FA (6 dígitos de tu app autenticadora)</label>
-              <input
-                id="admin-totp"
-                type="text"
-                inputMode="numeric"
-                autoComplete="one-time-code"
-                maxLength={6}
-                placeholder="000000"
-                value={totpCode}
-                onChange={(e) => setTotpCode(e.target.value.replace(/\D/g, '').slice(0, 6))}
-                required
-              />
-            </div>
+            {needs2fa && (
+              <div className="ed-field">
+                <label htmlFor="admin-totp">Código 2FA (6 dígitos de tu app autenticadora)</label>
+                <input
+                  id="admin-totp"
+                  type="text"
+                  inputMode="numeric"
+                  autoComplete="one-time-code"
+                  maxLength={6}
+                  placeholder="000000"
+                  value={totpCode}
+                  onChange={(e) => setTotpCode(e.target.value.replace(/\D/g, '').slice(0, 6))}
+                  required
+                />
+              </div>
+            )}
 
             {errorMsg && <p className="auth-err" role="alert">{errorMsg}</p>}
 
             <button type="submit" className="ed-submit guest-primary-btn" disabled={busy}>
-              {busy ? 'Verificando credenciales y 2FA...' : 'Ingresar a Administración'}
+              {busy
+                ? needs2fa
+                  ? 'Verificando credenciales y 2FA...'
+                  : 'Verificando credenciales...'
+                : 'Ingresar a Administración'}
             </button>
           </form>
 

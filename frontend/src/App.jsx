@@ -147,6 +147,7 @@ export default function App() {
   // Jamás exponer la ruta secreta de administración en el bundle JS: se valida en servidor (/api/auth/portal-access)
   const [isAdminRoute, setIsAdminRoute] = useState(false);
   const [adminPortalSlug, setAdminPortalSlug] = useState('');
+  const [adminRequire2fa, setAdminRequire2fa] = useState(false);
   // Jamás confiar en sesiones falsificables desde localStorage: verificar siempre cookie HttpOnly con /api/auth/me
   const [session, setSession] = useState(null);
   const [authChecked, setAuthChecked] = useState(false);
@@ -173,6 +174,7 @@ export default function App() {
         if (isAdminPortal) {
           setIsAdminRoute(true);
           setAdminPortalSlug(rawSlug);
+          setAdminRequire2fa(Boolean(portalRes?.require2fa));
           // Inyectar meta robots noindex en la ruta privada de administración
           let meta = document.querySelector('meta[name="robots"]');
           if (!meta) {
@@ -207,6 +209,7 @@ export default function App() {
             context: u.context,
             perfil: u.perfil,
             duplaContacto: u.duplaContacto,
+            mfaVerificado: Boolean(u.mfaVerificado),
           });
         }
       })
@@ -1292,6 +1295,7 @@ export default function App() {
         isAdminRoute ? (
           <AdminLoginGate
             portalSlug={adminPortalSlug}
+            require2fa={adminRequire2fa}
             theme={theme}
             onToggleTheme={() => setTheme((prev) => (prev === 'sand' ? 'navy' : 'sand'))}
             onEnter={handleEnterSession}
@@ -1316,6 +1320,7 @@ export default function App() {
       ) : isAdminRoute ? (
         <AdminLoginGate
           portalSlug={adminPortalSlug}
+          require2fa={adminRequire2fa}
           theme={theme}
           onToggleTheme={() => setTheme((prev) => (prev === 'sand' ? 'navy' : 'sand'))}
           onEnter={handleEnterSession}

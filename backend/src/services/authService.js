@@ -22,6 +22,12 @@ export function getBackofficeIdleTimeoutMs() {
   return (Number.isFinite(min) && min >= 1 ? min : 30) * 60 * 1000;
 }
 
+export function isBackoffice2faRequired() {
+  // Temporalmente deshabilitado por defecto mientras ingresan colaboradores.
+  // Para reactivarlo sin cambiar código: definir REQUIRE_BACKOFFICE_2FA="true".
+  return process.env.REQUIRE_BACKOFFICE_2FA === 'true';
+}
+
 function getSessionSecret() {
   return (
     process.env.SESSION_SECRET?.trim() ||
@@ -202,13 +208,15 @@ function loadConfiguredStaffFromEnv() {
     { prefix: 'DUPLA', rol: 'dupla', nombre: 'Dupla Psicosocial' },
   ];
 
+  const require2fa = isBackoffice2faRequired();
+
   for (const s of specs) {
     const correo = String(process.env[`${s.prefix}_EMAIL`] || '').trim().toLowerCase();
     const passHashEnv = String(process.env[`${s.prefix}_PASSWORD_HASH`] || '').trim();
     const passPlainEnv = String(process.env[`${s.prefix}_PASSWORD`] || '').trim();
     const totpSecret = String(process.env[`${s.prefix}_TOTP_SECRET`] || '').trim();
 
-    if (!correo || (!passHashEnv && !passPlainEnv) || !totpSecret) continue;
+    if (!correo || (!passHashEnv && !passPlainEnv) || (require2fa && !totpSecret)) continue;
     const password = passHashEnv.startsWith('scrypt$') ? passHashEnv : hashPassword(passPlainEnv);
 
     accountsByEmail.set(correo, {
@@ -220,8 +228,8 @@ function loadConfiguredStaffFromEnv() {
       context: null,
       perfil: null,
       duplaContacto: null,
-      mfaHabilitado: true,
-      mfaSecret: totpSecret,
+      mfaHabilitado: Boolean(require2fa && totpSecret),
+      mfaSecret: totpSecret || null,
       intentosFallidos: 0,
       bloqueadaHasta: null,
       activa: true,
@@ -410,7 +418,7 @@ function resolveRawSessionToken(rawToken, nowMs = Date.now()) {
   if (revokedSessionIds.has(payload.sid) || nowMs > payload.exp) return null;
 
   const isBackoffice = BACKOFFICE_ROLES.has(payload.rol);
-  if (isBackoffice && !payload.mfa) return null;
+  if (isBackoffice && isBackoffice2faRequired() && !payload.mfa) return null;
 
   const hash = sha256Hex(rawToken);
   const idleLimit = getBackofficeIdleTimeoutMs();
@@ -665,7 +673,8 @@ export function authenticateCredentials({ correo, password, portal = 'familia', 
   account.bloqueadaHasta = null;
   persistFallbackAccounts();
 
-  if (esBackoffice) {
+  const require2fa = esBackoffice && isBackoffice2faRequired();
+  if (require2fa) {
     if (!totpCode || typeof totpCode !== 'string') {
       return {
         ok: false,
@@ -680,7 +689,7 @@ export function authenticateCredentials({ correo, password, portal = 'familia', 
     }
   }
 
-  const session = createSessionForAccount(account, { mfaVerificado: esBackoffice, nowMs });
+  const session = createSessionForAccount(account, { mfaVerificado: require2fa, nowMs });
   recordAudit({ actorId: account.id, actorRol: account.rol, accion: 'login_exitoso', recurso: portal, resultado: 'ok' });
   return { ok: true, account, session };
 }
@@ -825,7 +834,7 @@ export function requireRoles(...allowedRoles) {
     if (!user) {
       return res.status(401).json({ ok: false, error: 'Debes iniciar sesión para acceder a este recurso.' });
     }
-    if (BACKOFFICE_ROLES.has(user.rol) && !user.mfaVerificado) {
+    if (BACKOFFICE_ROLES.has(user.rol) && isBackoffice2faRequired() && !user.mfaVerificado) {
       return res.status(401).json({ ok: false, error: 'Se requiere verificación 2FA activa.' });
     }
     if (!allowedRoles.includes(user.rol)) {

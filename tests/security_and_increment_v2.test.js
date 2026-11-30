@@ -413,74 +413,88 @@ test('4. [RNF-11 / RNF-12 / PRI-09] Matriz RBAC con cuentas reales, 2FA TOTP est
   assert.equal((await httpReq('GET', '/api/backoffice/nube-palabras', { cookie: famCookie })).status, 403);
   assert.equal((await httpReq('PUT', '/api/backoffice/parametros', { cookie: famCookie, body: { radio_busqueda_km: 3 } })).status, 403);
 
-  // Admin sin 2FA o con código 2FA falso -> 401
-  assert.equal((await httpReq('POST', '/api/auth/login', { body: { correo: 'admin.real@uss.cl', password: 'AdminReal2026!', portal: 'admin' } })).status, 401);
-  assert.equal((await httpReq('POST', '/api/auth/login', { body: { correo: 'admin.real@uss.cl', password: 'AdminReal2026!', portal: 'admin', totpCode: '000000' } })).status, 401);
-
-  // Admin intentando entrar en portal familia -> 401 genérico sin filtrar que es admin ni mencionar /admin
-  const admOnFam = await httpReq('POST', '/api/auth/login', {
-    body: { correo: 'admin@test.cl', password: 'AdminClave2026!', portal: 'familia' },
+  // Con 2FA temporalmente deshabilitado por defecto, admin puede ingresar solo con correo y contraseña
+  const prevRequire2fa = process.env.REQUIRE_BACKOFFICE_2FA;
+  delete process.env.REQUIRE_BACKOFFICE_2FA;
+  const admNo2faOk = await httpReq('POST', '/api/auth/login', {
+    body: { correo: 'admin.real@uss.cl', password: 'AdminReal2026!', portal: 'admin' },
   });
-  assert.equal(admOnFam.status, 401);
-  assert.equal(/admin|administraci/i.test(admOnFam.json.error || ''), false, 'No debe revelar que la cuenta es de administración');
+  assert.equal(admNo2faOk.status, 200, 'Con REQUIRE_BACKOFFICE_2FA desactivado debe permitir login sin 2FA');
 
-  // Admin con 2FA válido -> 200 en backoffice, 403 en conversaciones de familia (PRI-09)
-  const admLogin = await httpReq('POST', '/api/auth/login', {
-    body: { correo: 'admin.real@uss.cl', password: 'AdminReal2026!', portal: 'admin', totpCode: generateTotpCode(adminSecret) },
-  });
-  assert.equal(admLogin.status, 200);
-  const admCookie = extractSessionCookie(admLogin.setCookie);
-  assert.equal((await httpReq('GET', '/api/backoffice/nube-palabras', { cookie: admCookie })).status, 200);
-  assert.equal((await httpReq('GET', '/api/auth/auditoria', { cookie: admCookie })).status, 200);
-  assert.equal((await httpReq('PUT', '/api/backoffice/parametros', { cookie: admCookie, body: { radio_busqueda_km: 2 } })).status, 200);
-  assert.equal((await httpReq('GET', '/api/familia/conversaciones', { cookie: admCookie })).status, 403, 'Admin jamás puede leer chats');
+  // Con REQUIRE_BACKOFFICE_2FA="true": admin sin 2FA o con código 2FA falso -> 401
+  process.env.REQUIRE_BACKOFFICE_2FA = 'true';
+  try {
+    assert.equal((await httpReq('POST', '/api/auth/login', { body: { correo: 'admin.real@uss.cl', password: 'AdminReal2026!', portal: 'admin' } })).status, 401);
+    assert.equal((await httpReq('POST', '/api/auth/login', { body: { correo: 'admin.real@uss.cl', password: 'AdminReal2026!', portal: 'admin', totpCode: '000000' } })).status, 401);
 
-  // Aislamiento de pestañas: con sesión admin activa, la web pública (/api/auth/me?portal=familia) NO debe abrir admin
-  assert.ok(admCookie.startsWith('fae_admin_session='), 'Admin debe usar cookie dedicada fae_admin_session');
-  const pubWithOnlyAdmin = await httpReq('GET', '/api/auth/me?portal=familia', { cookie: admCookie });
-  assert.equal(pubWithOnlyAdmin.json.authenticated, false, 'La web pública jamás debe abrir sesión admin');
+    // Admin intentando entrar en portal familia -> 401 genérico sin filtrar que es admin ni mencionar /admin
+    const admOnFam = await httpReq('POST', '/api/auth/login', {
+      body: { correo: 'admin@test.cl', password: 'AdminClave2026!', portal: 'familia' },
+    });
+    assert.equal(admOnFam.status, 401);
+    assert.equal(/admin|administraci/i.test(admOnFam.json.error || ''), false, 'No debe revelar que la cuenta es de administración');
 
-  // Coexistencia simultánea en el mismo navegador: pestaña familia + pestaña admin funcionan en paralelo sin pisarse
-  const bothCookies = `${famCookie}; ${admCookie}`;
-  const meFamBoth = await httpReq('GET', '/api/auth/me?portal=familia', { cookie: bothCookies });
-  const meAdmBoth = await httpReq('GET', '/api/auth/me?portal=admin', { cookie: bothCookies });
-  assert.equal(meFamBoth.json.authenticated, true);
-  assert.equal(meFamBoth.json.user.rol, 'familia');
-  assert.equal(meAdmBoth.json.authenticated, true);
-  assert.equal(meAdmBoth.json.user.rol, 'admin_tecnico');
-  assert.equal((await httpReq('GET', '/api/familia/conversaciones', { cookie: bothCookies })).status, 200);
-  assert.equal((await httpReq('GET', '/api/backoffice/nube-palabras', { cookie: bothCookies })).status, 200);
+    // Admin con 2FA válido -> 200 en backoffice, 403 en conversaciones de familia (PRI-09)
+    const admLogin = await httpReq('POST', '/api/auth/login', {
+      body: { correo: 'admin.real@uss.cl', password: 'AdminReal2026!', portal: 'admin', totpCode: generateTotpCode(adminSecret) },
+    });
+    assert.equal(admLogin.status, 200);
+    const admCookie = extractSessionCookie(admLogin.setCookie);
+    assert.equal((await httpReq('GET', '/api/backoffice/nube-palabras', { cookie: admCookie })).status, 200);
+    assert.equal((await httpReq('GET', '/api/auth/auditoria', { cookie: admCookie })).status, 200);
+    assert.equal((await httpReq('PUT', '/api/backoffice/parametros', { cookie: admCookie, body: { radio_busqueda_km: 2 } })).status, 200);
+    assert.equal((await httpReq('GET', '/api/familia/conversaciones', { cookie: admCookie })).status, 403, 'Admin jamás puede leer chats');
 
-  // Cerrar sesión solo en admin no revoca ni borra la cookie de familia
-  const logoutAdminOnly = await httpReq('POST', '/api/auth/logout', { cookie: bothCookies, body: { portal: 'admin' } });
-  assert.equal(logoutAdminOnly.status, 200);
-  assert.ok(logoutAdminOnly.setCookie.some((c) => c.startsWith('fae_admin_session=;')));
-  assert.equal(logoutAdminOnly.setCookie.some((c) => c.startsWith('fae_session=;')), false);
-  const famStillAlive = await httpReq('GET', '/api/auth/me?portal=familia', { cookie: famCookie });
-  assert.equal(famStillAlive.json.authenticated, true);
+    // Aislamiento de pestañas: con sesión admin activa, la web pública (/api/auth/me?portal=familia) NO debe abrir admin
+    assert.ok(admCookie.startsWith('fae_admin_session='), 'Admin debe usar cookie dedicada fae_admin_session');
+    const pubWithOnlyAdmin = await httpReq('GET', '/api/auth/me?portal=familia', { cookie: admCookie });
+    assert.equal(pubWithOnlyAdmin.json.authenticated, false, 'La web pública jamás debe abrir sesión admin');
 
-  // Curador con 2FA válido -> 200 nube, 403 parámetros, 403 conversaciones
-  const curLogin = await httpReq('POST', '/api/auth/login', {
-    body: { correo: 'curador.real@uss.cl', password: 'CuradorReal2026!', portal: 'admin', totpCode: generateTotpCode(curadorSecret) },
-  });
-  const curCookie = extractSessionCookie(curLogin.setCookie);
-  assert.equal((await httpReq('GET', '/api/backoffice/nube-palabras', { cookie: curCookie })).status, 200);
-  assert.equal((await httpReq('PUT', '/api/backoffice/parametros', { cookie: curCookie, body: { radio_busqueda_km: 3 } })).status, 403);
-  assert.equal((await httpReq('GET', '/api/familia/conversaciones', { cookie: curCookie })).status, 403);
+    // Coexistencia simultánea en el mismo navegador: pestaña familia + pestaña admin funcionan en paralelo sin pisarse
+    const bothCookies = `${famCookie}; ${admCookie}`;
+    const meFamBoth = await httpReq('GET', '/api/auth/me?portal=familia', { cookie: bothCookies });
+    const meAdmBoth = await httpReq('GET', '/api/auth/me?portal=admin', { cookie: bothCookies });
+    assert.equal(meFamBoth.json.authenticated, true);
+    assert.equal(meFamBoth.json.user.rol, 'familia');
+    assert.equal(meAdmBoth.json.authenticated, true);
+    assert.equal(meAdmBoth.json.user.rol, 'admin_tecnico');
+    assert.equal((await httpReq('GET', '/api/familia/conversaciones', { cookie: bothCookies })).status, 200);
+    assert.equal((await httpReq('GET', '/api/backoffice/nube-palabras', { cookie: bothCookies })).status, 200);
 
-  // Dupla con 2FA válido -> 201 invitaciones, 403 nube, 403 conversaciones
-  const dupLogin = await httpReq('POST', '/api/auth/login', {
-    body: { correo: 'dupla.real@uss.cl', password: 'DuplaReal2026!', portal: 'admin', totpCode: generateTotpCode(duplaSecret) },
-  });
-  const dupCookie = extractSessionCookie(dupLogin.setCookie);
-  assert.equal((await httpReq('POST', '/api/auth/invitaciones', { cookie: dupCookie, body: { programa: 'FAE Sur' } })).status, 201);
-  assert.equal((await httpReq('GET', '/api/backoffice/nube-palabras', { cookie: dupCookie })).status, 403);
-  assert.equal((await httpReq('GET', '/api/familia/conversaciones', { cookie: dupCookie })).status, 403);
+    // Cerrar sesión solo en admin no revoca ni borra la cookie de familia
+    const logoutAdminOnly = await httpReq('POST', '/api/auth/logout', { cookie: bothCookies, body: { portal: 'admin' } });
+    assert.equal(logoutAdminOnly.status, 200);
+    assert.ok(logoutAdminOnly.setCookie.some((c) => c.startsWith('fae_admin_session=;')));
+    assert.equal(logoutAdminOnly.setCookie.some((c) => c.startsWith('fae_session=;')), false);
+    const famStillAlive = await httpReq('GET', '/api/auth/me?portal=familia', { cookie: famCookie });
+    assert.equal(famStillAlive.json.authenticated, true);
 
-  // Timeout 30 min backoffice + recuperación 60 min un solo uso + bloqueo 5 intentos fuerza bruta
-  const now = Date.now();
-  const okSess = authenticateCredentials({ correo: 'curador.real@uss.cl', password: 'CuradorReal2026!', portal: 'admin', totpCode: generateTotpCode(curadorSecret, now), nowMs: now });
-  assert.equal(resolveSessionFromRequest({ headers: { cookie: `fae_session=${okSess.session.rawToken}` } }, now + 31 * 60 * 1000), null);
+    // Curador con 2FA válido -> 200 nube, 403 parámetros, 403 conversaciones
+    const curLogin = await httpReq('POST', '/api/auth/login', {
+      body: { correo: 'curador.real@uss.cl', password: 'CuradorReal2026!', portal: 'admin', totpCode: generateTotpCode(curadorSecret) },
+    });
+    const curCookie = extractSessionCookie(curLogin.setCookie);
+    assert.equal((await httpReq('GET', '/api/backoffice/nube-palabras', { cookie: curCookie })).status, 200);
+    assert.equal((await httpReq('PUT', '/api/backoffice/parametros', { cookie: curCookie, body: { radio_busqueda_km: 3 } })).status, 403);
+    assert.equal((await httpReq('GET', '/api/familia/conversaciones', { cookie: curCookie })).status, 403);
+
+    // Dupla con 2FA válido -> 201 invitaciones, 403 nube, 403 conversaciones
+    const dupLogin = await httpReq('POST', '/api/auth/login', {
+      body: { correo: 'dupla.real@uss.cl', password: 'DuplaReal2026!', portal: 'admin', totpCode: generateTotpCode(duplaSecret) },
+    });
+    const dupCookie = extractSessionCookie(dupLogin.setCookie);
+    assert.equal((await httpReq('POST', '/api/auth/invitaciones', { cookie: dupCookie, body: { programa: 'FAE Sur' } })).status, 201);
+    assert.equal((await httpReq('GET', '/api/backoffice/nube-palabras', { cookie: dupCookie })).status, 403);
+    assert.equal((await httpReq('GET', '/api/familia/conversaciones', { cookie: dupCookie })).status, 403);
+
+    // Timeout 30 min backoffice + recuperación 60 min un solo uso + bloqueo 5 intentos fuerza bruta
+    const now = Date.now();
+    const okSess = authenticateCredentials({ correo: 'curador.real@uss.cl', password: 'CuradorReal2026!', portal: 'admin', totpCode: generateTotpCode(curadorSecret, now), nowMs: now });
+    assert.equal(resolveSessionFromRequest({ headers: { cookie: `fae_session=${okSess.session.rawToken}` } }, now + 31 * 60 * 1000), null);
+  } finally {
+    if (prevRequire2fa === undefined) delete process.env.REQUIRE_BACKOFFICE_2FA;
+    else process.env.REQUIRE_BACKOFFICE_2FA = prevRequire2fa;
+  }
 
   const rec = requestPasswordRecovery('nueva.familia@ejemplo.cl');
   assert.equal(rec.expiresInMinutes, 60);
