@@ -7,11 +7,11 @@ import BrandLogo from './BrandLogo.jsx';
  * - Exige correo institucional, contraseña y código 2FA TOTP de 6 dígitos (RFC 6238).
  * - Enruta automáticamente según rol (admin_tecnico, curador o dupla) bajo matriz RBAC.
  */
-export default function AdminLoginGate({ portalSlug = '', require2fa = false, onEnter, onOpenHelp, theme, onToggleTheme }) {
+export default function AdminLoginGate({ portalSlug = '', require2fa = true, onEnter, onOpenHelp, theme, onToggleTheme }) {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [totpCode, setTotpCode] = useState('');
-  const [show2faField, setShow2faField] = useState(Boolean(require2fa));
+  const [show2faField, setShow2faField] = useState(false);
   const [busy, setBusy] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
 

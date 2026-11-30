@@ -147,7 +147,7 @@ export default function App() {
   // Jamás exponer la ruta secreta de administración en el bundle JS: se valida en servidor (/api/auth/portal-access)
   const [isAdminRoute, setIsAdminRoute] = useState(false);
   const [adminPortalSlug, setAdminPortalSlug] = useState('');
-  const [adminRequire2fa, setAdminRequire2fa] = useState(false);
+  const [adminRequire2fa, setAdminRequire2fa] = useState(true);
   // Jamás confiar en sesiones falsificables desde localStorage: verificar siempre cookie HttpOnly con /api/auth/me
   const [session, setSession] = useState(null);
   const [authChecked, setAuthChecked] = useState(false);
@@ -174,7 +174,7 @@ export default function App() {
         if (isAdminPortal) {
           setIsAdminRoute(true);
           setAdminPortalSlug(rawSlug);
-          setAdminRequire2fa(Boolean(portalRes?.require2fa));
+          setAdminRequire2fa(portalRes?.require2fa !== false);
           // Inyectar meta robots noindex en la ruta privada de administración
           let meta = document.querySelector('meta[name="robots"]');
           if (!meta) {

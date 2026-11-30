@@ -413,16 +413,16 @@ test('4. [RNF-11 / RNF-12 / PRI-09] Matriz RBAC con cuentas reales, 2FA TOTP est
   assert.equal((await httpReq('GET', '/api/backoffice/nube-palabras', { cookie: famCookie })).status, 403);
   assert.equal((await httpReq('PUT', '/api/backoffice/parametros', { cookie: famCookie, body: { radio_busqueda_km: 3 } })).status, 403);
 
-  // Con 2FA temporalmente deshabilitado por defecto, admin puede ingresar solo con correo y contraseña
+  // Con REQUIRE_BACKOFFICE_2FA="false" permite ingreso sin 2FA; por defecto (sin variable) 2FA es obligatorio
   const prevRequire2fa = process.env.REQUIRE_BACKOFFICE_2FA;
-  delete process.env.REQUIRE_BACKOFFICE_2FA;
+  process.env.REQUIRE_BACKOFFICE_2FA = 'false';
   const admNo2faOk = await httpReq('POST', '/api/auth/login', {
     body: { correo: 'admin.real@uss.cl', password: 'AdminReal2026!', portal: 'admin' },
   });
-  assert.equal(admNo2faOk.status, 200, 'Con REQUIRE_BACKOFFICE_2FA desactivado debe permitir login sin 2FA');
+  assert.equal(admNo2faOk.status, 200, 'Con REQUIRE_BACKOFFICE_2FA="false" debe permitir login sin 2FA');
 
-  // Con REQUIRE_BACKOFFICE_2FA="true": admin sin 2FA o con código 2FA falso -> 401
-  process.env.REQUIRE_BACKOFFICE_2FA = 'true';
+  // Por defecto (sin variable): admin sin 2FA o con código 2FA falso -> 401
+  delete process.env.REQUIRE_BACKOFFICE_2FA;
   try {
     assert.equal((await httpReq('POST', '/api/auth/login', { body: { correo: 'admin.real@uss.cl', password: 'AdminReal2026!', portal: 'admin' } })).status, 401);
     assert.equal((await httpReq('POST', '/api/auth/login', { body: { correo: 'admin.real@uss.cl', password: 'AdminReal2026!', portal: 'admin', totpCode: '000000' } })).status, 401);

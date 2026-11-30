@@ -23,9 +23,9 @@ export function getBackofficeIdleTimeoutMs() {
 }
 
 export function isBackoffice2faRequired() {
-  // Temporalmente deshabilitado por defecto mientras ingresan colaboradores.
-  // Para reactivarlo sin cambiar código: definir REQUIRE_BACKOFFICE_2FA="true".
-  return process.env.REQUIRE_BACKOFFICE_2FA === 'true';
+  // 2FA TOTP obligatorio por defecto en backoffice (HU-46, RNF-12).
+  // Solo se desactiva si explícitamente se define REQUIRE_BACKOFFICE_2FA="false".
+  return process.env.REQUIRE_BACKOFFICE_2FA !== 'false';
 }
 
 function getSessionSecret() {
