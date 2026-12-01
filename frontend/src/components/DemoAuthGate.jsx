@@ -169,7 +169,9 @@ export default function DemoAuthGate({ onEnter, onOpenHelp, theme, onToggleTheme
         body: JSON.stringify({ correo: email.trim() }),
       });
       const data = await resp.json();
-      setInfoMsg(data.mensaje || 'Si el correo está registrado, enviamos un enlace válido por 60 minutos.');
+      setInfoMsg(
+        `${data.mensaje || 'Si el correo está registrado, enviamos un enlace válido por 60 minutos.'} (Esto es una simulación solamente: no se envían correos reales.)`,
+      );
     } catch {
       setErrorMsg('No se pudo procesar la solicitud.');
     } finally {
@@ -457,8 +459,11 @@ export default function DemoAuthGate({ onEnter, onOpenHelp, theme, onToggleTheme
 
           {mode === 'recuperar' && (
             <form className="ed-form" onSubmit={handleRecoverSubmit} noValidate>
+              <p className="auth-info" role="note">
+                <strong>Aviso:</strong> Esto es una simulación solamente (no envía correos reales).
+              </p>
               <p className="ed-form-sub">
-                Ingresa tu correo registrado para solicitar un enlace de recuperación de un solo uso válido por 60 minutos.
+                Ingresa tu correo registrado para simular la solicitud de un enlace de recuperación de un solo uso válido por 60 minutos.
               </p>
               <div className="ed-field">
                 <label htmlFor="rec-email">Correo registrado</label>
